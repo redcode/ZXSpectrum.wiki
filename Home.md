@@ -9,3 +9,27 @@ Hardware topics
 * [[Floating bus]]
 * [[Snow effect]]
 * [[4 brights]]
+
+Tape image formats
+* [[PZX]]
+* [[TAP]]
+* [[TZX]]
+* [[Warajevo TAP]]
+
+Snapshot formats
+* [[+D]]
+* [[ACH]]
+* [[FRZ]]
+* [[PRG]]
+* [[SEM]]
+* [[SIT]]
+* [[SLT]]
+* [[SNA]]
+* [[SNP]]
+* [[SNX]]
+* [[SP]]
+* [[Z80]]
+* [[ZLS]]
+* [[ZX-State]]
+* [[ZX82]]
+* [[ZXS]]
