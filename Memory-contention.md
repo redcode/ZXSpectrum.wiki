@@ -41,8 +41,15 @@
 | `ex (sp),hl`          | 43435    |           | f(pc)     | r(sp)       | r(sp+1):1 | w(sp+1) | w(sp):2   |
 | `ex (sp),XY`          | 443435   | f(pc)     | f(pc+1)   | r(sp)       | r(sp+1):1 | w(sp+1) | w(sp):2   |
 | `ldX`                 | 4435     | f(pc)     | f(pc+1)   | r(hl)       | w(de):2   |         |           |
-| `ldXr`                | 44355    | f(pc)     | f(pc+1)   | r(hl)       | w(de):2   | %:5     |           |
-| `ldXr` (false)        | 4435     | f(pc)     | f(pc+1)   | r(hl)       | w(de):2   |         |           |
+| `ldXr`                | 4435[5]  | f(pc)     | f(pc+1)   | r(hl)       | w(de):2   | [%:5]   |           |
 | `cpX`                 | 4435     | f(pc)     | f(pc+1)   | r(hl)       | %:5       |         |           |
-| `cpXr`                | 44355    | f(pc)     | f(pc+1)   | r(hl)       | %:5       | %:5     |           |
-| `cpXr` (false)        | 4435     | f(pc)     | f(pc+1)   | r(hl)       | %:5       |         |           |
+| `cpXr`                | 4435[5]  | f(pc)     | f(pc+1)   | r(hl)       | %:5       | [%:5]   |           |
+| `U [a,]K`             | 4        |           | f(pc)     |             |           |         |           |
+| `U [a,]P`             | 44       | f(pc)     | f(pc+1)   |             |           |         |           |
+| `U [a,]BYTE`          | 43       |           | f(pc)     | a(pc+1)     |           |         |           |
+| `U [a,]vhl`           | 43       |           | f(pc)     | r(hl)       |           |         |           |
+| `U [a,]vXYpOFFSET`    | 44353    | f(pc)     | f(pc+1)   | a(pc+2)     | %:5       | r(EA)   |           |
+| `V J`                 | 4        |           | f(pc)     |             |           |         |           |
+| `V O`                 | 44       | f(pc)     | f(pc+1)   |             |           |         |           |
+| `V (hl)`              | 443      |           | f(pc)     | r(hl):1     | write(hl) |         |           |
+| `V (XY+OFFSET)`       | 443543   | f(pc)     | f(pc+1)   | a(pc+2)     | %:5       | r(EA):1 | w(EA)     |
