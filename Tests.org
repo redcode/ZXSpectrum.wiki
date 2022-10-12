@@ -1,0 +1,75 @@
+For specific Machine short results are published (if acceptable). For more info check Test specific page.
+
+* ULA Timings
+
+|      Name     |  48   |  128  |   +2  |  +2A  |   +3  |
+|---------------+-------+-------+-------+-------+-------|
+| [[Frametest]] | 69888 | 70908 | 70908 | 70908 | 70908 |
+
+* z80 Instructions
+
+* Interrupts
+
+* TODO
+
+** [[48K NEC Contention Test Suite]]
+** [[Border Time]]
+** [[DRAMfade]]
+** [[ED777F]]
+** [[EI48K]]
+** [[EIHALT]]
+** [[EX]]
+** [[Errors]]
+** [[FDDD]]
+** [[FDDD2]]
+** [[Float128K]]
+** [[Float48K]]
+** [[FloatFFD]]
+** [[Floating Spy]]
+** [[HALT Contention Test]]
+** [[HALT2INT]]
+** [[IFF2 Bug]]
+** [[IN-MEMPTR]]
+** [[IO Contend]]
+** [[IR Contention]]
+** [[Issue 2-3]]
+** [[Keyboard]]
+** [[LDIR LDDR]]
+** [[Latency]]
+** [[Minfo]]
+** [[OTIR OTDR]]
+** [[OUTI Time]]
+** [[Pattern]]
+** [[Prefixes]]
+** [[Quick & Dirty Benchmark]]
+** [[RST 38h]]
+** [[SCF Tests]]
+** [[Screen Time]]
+** [[Snap Test]]
+** [[Snow Contention]]
+** [[Snow Spy]]
+** [[Super HALT Invaders]]
+** [[TSTP3]]
+** [[TSTR]]
+** [[Tape Edge]]
+** [[Tape Test]]
+** [[Test CCF]]
+** [[Timing Test]]
+** [[ULA Snow Crash]]
+** [[ULA Test 2]]
+** [[ULA Test 3]]
+** [[Z80 Block Flags Test]]
+** [[Z80 CCF SCF Outcome Stability]]
+** [[Z80 DDFD3]]
+** [[Z80 Documented Instruction Set Exerciser for Spectrum]]
+** [[Z80 Full Instruction Set Exerciser for Spectrum]]
+** [[Z80 IM1 vs JR]]
+** [[Z80 INT Skip]]
+** [[Z80 Initial Condition Retriever]]
+** [[Z80 Instruction Set Exerciser for Spectrum 2]]
+** [[Z80 Test Program]]
+** [[Z80 Test Suite]]
+** [[Z80 XCF Flavor]]
+** [[ZX Spectrum Timing Tests]]
+** [[ZX Tests 3]]
+** [[Zilog Z80 CPU Test Suite]]
