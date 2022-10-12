@@ -10,31 +10,8 @@ Hardware topics
 * [[Snow effect]]
 * [[4 brights]]
 
-Tape image formats
-* [[PZX]]
-* [[TAP]]
-* [[TZX]]
-* [[Warajevo TAP]]
+Tape image formats: [[PZX]] | [[TAP]] | [[TZX]] | [[Warajevo TAP]]
 
-Disk Formats
-* [[TRD]]
-* [[SCL]]
+Disk Formats: [[TRD]] | [[SCL]]
 
-Snapshot formats
-* [[+D]]
-* [[ACH]]
-* [[FRZ]]
-* [[PRG]]
-* [[SEM]]
-* [[SIT]]
-* [[SLT]]
-* [[SNA]]
-* [[SNP]]
-* [[SNX]]
-* [[SP]]
-* [[SPG]]
-* [[Z80]]
-* [[ZLS]]
-* [[ZX-State]]
-* [[ZX82]]
-* [[ZXS]]
+Snapshot formats: [[+D]] | [[ACH]] | [[FRZ]] | [[PRG]] | [[SEM]] | [[SIT]] | [[SLT]] | [[SNA]] | [[SNP]] | [[SNX]] | [[SP]] | [[SPG]] | [[Z80]] | [[ZLS]] | [[ZX-State]] | [[ZX82]] | [[ZXS]]
