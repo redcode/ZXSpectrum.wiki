@@ -10,7 +10,7 @@
 | `ld (hl),K`           | 43       |            | opcode(pc)     | write(hl) |             |             |               |
 | `ld (XY+OFFSET),K`    | 44353    | prefix(pc) | opcode(pc+1)   | arg(pc+2) | %:5         | write(EA)   |               |
 | `ld (hl),BYTE`        | 433      |            | opcode(pc)     | arg(pc+1) | write(hl)   |             |               |
-| `ld (XY+OFFSET)+BYTE` | 44353    | prefix(pc) | opcode(pc+1)   | arg(pc+2) | arg(pc+3):2 | write(EA)   |               |
+| `ld (XY+OFFSET),BYTE` | 44353    | prefix(pc) | opcode(pc+1)   | arg(pc+2) | arg(pc+3):2 | write(EA)   |               |
 | `ld a,(bc)`           | 3        |            | opcode(pc)     | read(bc)  |             |             |               |
 | `ld a,(de)`           | 3        |            | opcode(pc)     | read(de)  |             |             |               |
 | `ld a,(WORD)`         | 4333     |            | opcode(pc)     | arg(pc+1) | arg(pc+2)   | read(WORD)  |               |
