@@ -1,0 +1,1 @@
+![img](https://zxe.io/software/ZXSpectrum/images/tests/LDIR%20LDDR%20%282021-12-17%29%28Woodmass%2C%20Mark%29.gif)
