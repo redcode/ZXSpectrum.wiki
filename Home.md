@@ -16,6 +16,10 @@ Tape image formats
 * [[TZX]]
 * [[Warajevo TAP]]
 
+Disk Formats
+* [[TRD]]
+* [[SCL]]
+
 Snapshot formats
 * [[+D]]
 * [[ACH]]
@@ -28,6 +32,7 @@ Snapshot formats
 * [[SNP]]
 * [[SNX]]
 * [[SP]]
+* [[SPG]]
 * [[Z80]]
 * [[ZLS]]
 * [[ZX-State]]
