@@ -12,6 +12,6 @@ Hardware topics
 
 Tape image formats: [[PZX]] | [[TAP]] | [[TZX]] | [[Warajevo TAP]]
 
-Disk Formats: [[TRD]] | [[SCL]]
+Disk Formats: [[DSK]] | [[SCL]] | [[TRD]]
 
 Snapshot formats: [[+D]] | [[ACH]] | [[FRZ]] | [[PRG]] | [[SEM]] | [[SIT]] | [[SLT]] | [[SNA]] | [[SNP]] | [[SNX]] | [[SP]] | [[SPG]] | [[Z80]] | [[ZLS]] | [[ZX-State]] | [[ZX82]] | [[ZXS]]
