@@ -47,8 +47,8 @@
 | `U [a,]K`             | 4        |           | f(pc)     |             |           |         |           |
 | `U [a,]P`             | 44       | f(pc)     | f(pc+1)   |             |           |         |           |
 | `U [a,]BYTE`          | 43       |           | f(pc)     | a(pc+1)     |           |         |           |
-| `U [a,]vhl`           | 43       |           | f(pc)     | r(hl)       |           |         |           |
-| `U [a,]vXYpOFFSET`    | 44353    | f(pc)     | f(pc+1)   | a(pc+2)     | %:5       | r(EA)   |           |
+| `U [a,](hl)`          | 43       |           | f(pc)     | r(hl)       |           |         |           |
+| `U [a,](XY+OFFSET)`   | 44353    | f(pc)     | f(pc+1)   | a(pc+2)     | %:5       | r(EA)   |           |
 | `V J`                 | 4        |           | f(pc)     |             |           |         |           |
 | `V O`                 | 44       | f(pc)     | f(pc+1)   |             |           |         |           |
 | `V (hl)`              | 443      |           | f(pc)     | r(hl):1     | write(hl) |         |           |
@@ -65,3 +65,19 @@
 | `im 0`                | 44       | f(pc)     | f(pc+1)   |             |           |         |           |
 | `im 1`                | 44       | f(pc)     | f(pc+1)   |             |           |         |           |
 | `im 2`                | 44       | f(pc)     | f(pc+1)   |             |           |         |           |
+| `add hl,SS`           | 443      |           | f(pc)     | %:4         | %:3       |         |           |
+| `adc hl,SS`           | 4443     | f(pc)     | f(pc+1)   | %:4         | %:3       |         |           |
+| `sbc hl,SS`           | 4443     | f(pc)     | f(pc+1)   | %:4         | %:3       |         |           |
+| `add XY,WW`           | 4443     | f(pc)     | f(pc+1)   | %:4         | %:3       |         |           |
+| `inc SS`              | 6        |           | f(pc):2   |             |           |         |           |
+| `inc XY`              | 46       | f(pc)     | f(pc+1):2 |             |           |         |           |
+| `dec SS`              | 6        |           | f(pc):2   |             |           |         |           |
+| `dec XY`              | 46       | f(pc)     | f(pc+1):2 |             |           |         |           |
+| `rlca`                | 4        |           | f(pc)     |             |           |         |           |
+| `rla`                 | 4        |           | f(pc)     |             |           |         |           |
+| `rrca`                | 4        |           | f(pc)     |             |           |         |           |
+| `rra`                 | 4        |           | f(pc)     |             |           |         |           |
+| `G K`                 | 44       | f(pc)     | f(pc+1)   |             |           |         |           |
+| `G (hl)`              | 4443     | f(pc)     | f(pc+1)   | r(hl):1     | w(hl)     |         |           |
+| `rld`                 | 44343    | f(pc)     | f(pc+1)   | r(hl)       | %:4       | w(hl)   |           |
+| `rrd`                 | 44343    | f(pc)     | f(pc+1)   | r(hl)       | %:4       | w(hl)   |           |
