@@ -81,3 +81,14 @@
 | `G (hl)`              | 4443     | f(pc)     | f(pc+1)   | r(hl):1     | w(hl)     |         |           |
 | `rld`                 | 44343    | f(pc)     | f(pc+1)   | r(hl)       | %:4       | w(hl)   |           |
 | `rrd`                 | 44343    | f(pc)     | f(pc+1)   | r(hl)       | %:4       | w(hl)   |           |
+| `bit N,K`             | 44       | f(pc)     | f(pc+1)   |             |           |         |           |
+| `bit N,(hl)`          | 444      | f(pc)     | f(pc+1)   | r(hl):1     |           |         |           |
+| `M N,K`               | 44       | f(pc)     | f(pc+1)   |             |           |         |           |
+| `M N,(hl)`            | 4443     | f(pc)     | f(pc+1)   | r(hl):1     | w(hl)     |         |           |
+| `jp WORD`             | 433      |           | f(pc)     | a(pc+1)     | a(pc+2)   |         |           |
+| `jp Z,WORD`           | 433      |           | f(pc)     | a(pc+1)     | a(pc+2)   |         |           |
+| `jr OFFSET`           | 435      |           | f(pc)     | a(pc+1)     | %:5       |         |           |
+| `jr Z,OFFSET`         | 43[5]    |           | f(pc)     | a(pc+1)     | [%:5]     |         |           |
+| `jp (hl)`             | 4        |           | f(pc)     |             |           |         |           |
+| `jp (XY)`             | 44       |           | f(pc)     |             |           |         |           |
+| `djnz OFFSET`         | 53[5]    |           | f(pc):1   | a(pc+1)     | [%:5]     |         |           |
