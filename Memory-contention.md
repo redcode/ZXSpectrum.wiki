@@ -98,16 +98,3 @@
 | `ret Z`               | 5[33]     |           | f(pc):1   | [read(sp)]  | [r(sp+1)]   |           |           |
 | `reti/retn`           | 4433      | f(pc)     | f(pc+1)   | r(sp)       | r(sp+1)     |           |           |
 | `rst N`               | 533       |           | f(pc):1   | w(sp-1)     | w(sp-2)     |           |           |
-
-#define in_a_vBYTE           0000,   434 //    11:434      |            | opcode(pc)     | argument(pc+1) | in((a<<8)|BYTE)  |             |               |
-#define in_J_vc               000,    44 //    12:444      | prefix(pc) | opcode(pc+1)   | in(bc)         |                  |             |               |
-#define in_vc                 000,    44 //    12:444      | prefix(pc) | opcode(pc+1)   | in(bc)         |                  |             |               |
-#define inX                  0100,   345 //    16:4543     | prefix(pc) | opcode(pc+1):1 | in(bc)         | write(hl)        |             |               |
-#define inXr                 51F8,   845 //    21:45435    | prefix(pc) | opcode(pc+1):1 | in(bc)         | write(hl) %:5    |             |               |
-#define out_vBYTE_a         00000,   434 //    11:434      |            | opcode(pc)     | argument(pc+1) | out((a<<8)|BYTE) |             |               |
-#define out_vc_J             0000,    44 //    12:444      | prefix(pc) | opcode(pc+1)   | out(bc)        |                  |             |               |
-#define out_vc_0             0000,    44 //    12:444      | prefix(pc) | opcode(pc+1)   | out(bc)        |                  |             |               |
-#define outX                00100,   435 //    16:4534     | prefix(pc) | opcode(pc+1):1 | read(hl)       | out(bc)          |             |               |
-#define otXr                501F8,   935 //    21:45345    | prefix(pc) | opcode(pc+1):1 | read(hl)       | out(bc)          | %:5         |               |
-#define inXr_otXr_false   0x00100        //    16:4543     | prefix(pc) | opcode(pc+1):1 | in(bc)         | write(hl)        |             |               |
-                                         //    16:4534     | prefix(pc) | opcode(pc+1):1 | read(hl)       | out(bc)          |             |               |
