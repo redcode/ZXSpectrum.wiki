@@ -7,6 +7,12 @@
 
 ## Description
 
+Checks if machine code `DD DD E5` does execute as `push ix`.
+
+Green border means the expected `push ix` was executed, red border means the CPU lost `DD` prefix state and executed `push hl` (`E5` machine code).
+
+(some emulators may incorrectly eat two DD prefixes as special kind of "nop", forgetting the prefix completely and execute E5 on its own after that)
+
 ## Expected results
 
 ![img](https://zxe.io/software/ZXSpectrum/images/tests/Z80%20DDFD3%20%282022-06-10%29%28Helcmanovsky%2C%20Peter%29.gif)
