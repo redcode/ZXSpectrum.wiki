@@ -7,6 +7,14 @@
 
 ## Description
 
+Test to verify that IM1 mode will call handler at 0x38 even when interrupt happens during `jr` instruction and never the 0x30 handler (the web simulator "visual Z80 remix" was wrongly landing at 0x30 when IM1 interrupt happened during `jr` instruction).
+
+How it works:
+
+Waits for interrupt with `halt`, prepares values in registers (BC=2, HL=0) and goes into long-enough block of `jr $+2` instructions to hit another interrupt request during `jr`. At the end of the block it returns back to BASIC with zero when IM1 handler at 0x38 was called and some non-zero address when BC_SPACES at 0x30 was called.
+
+Accidentally called 0x30 routine would work as "BC_SPACES", allocating BC bytes of the BASIC work buffer and return address to the new space in HL, while 0x38 IM1 handler does preserve all register, so HL will stay zero, then HL is returned to BASIC as return value and checked by the BASIC part of test to print result.
+
 ## Expected results
 
 ![img](https://zxe.io/software/ZXSpectrum/images/tests/Z80%20IM1%20vs%20JR%20%282022-02-11%29%28Helcmanovsky%2C%20Peter%29.gif)
