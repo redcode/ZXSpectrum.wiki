@@ -1,8 +1,12 @@
 Welcome to the ZXSpectrum wiki!
 
-[[Tests]]
+### Software topics
+
+* [[Tape loaders]]
+* [[Tests]]
 
 ### Hardware topics
+
 * [[Memory map]]
 * [[Memory contention]]
 * [[I/O contention|IO contention]]
@@ -11,6 +15,7 @@ Welcome to the ZXSpectrum wiki!
 * [[4 brights]]
 
 ### Formats
+
 * Tape image: [[PZX]] | [[TAP]] | [[TZX]] | [[Warajevo TAP]]
 * Disk image: [[DSK]] | [[SCL]] | [[TRD]]
 * Snapshot: [[+D]] | [[ACH]] | [[FRZ]] | [[PRG]] | [[SEM]] | [[SIT]] | [[SLT]] | [[SNA]] | [[SNP]] | [[SNX]] | [[SP]] | [[SPG]] | [[Z80]] | [[ZLS]] | [[ZX-State]] | [[ZX82]] | [[ZXS]]
