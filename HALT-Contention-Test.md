@@ -7,7 +7,7 @@
 
 ## Description
 
-It is a prototype of the [[HALT2INT]] test. It does not work properly. It is included in the wiki for historical and preservation reasons.
+It is an early prototype of the [[HALT2INT]] test. It does not work properly. It is included in the wiki for historical and preservation reasons.
 
 ## Expected results
 
