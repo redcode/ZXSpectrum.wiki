@@ -21,6 +21,7 @@ For specific Machine key results are published (if acceptable). For more info ch
 - [[ED777F]]
 - [[FDDD]]
 - [[FDDD2]]
+- [[HALT Contention Test]]
 - [[HALT2INT]]
 - [[IFF2 Bug]]
 - [[IN-MEMPTR]]
@@ -44,7 +45,6 @@ For specific Machine key results are published (if acceptable). For more info ch
 
 - [[EIHALT]]
 - [[EI48K]]
-- [[HALT Contention Test]]
 - [[RST 38h]]
 - [[Time to First INT]]
 
