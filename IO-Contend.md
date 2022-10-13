@@ -7,8 +7,6 @@
 
 ## Description
 
-It is a prototype of the [[HALT2INT]] test. It does not work properly. It is included in the wiki for historical and preservation reasons.
-
 ## Expected results
 
 ![img](https://zxe.io/software/ZXSpectrum/images/tests/IO%20Contend%20%282021-03-02%29%28Woodmass%2C%20Mark%29.gif)
