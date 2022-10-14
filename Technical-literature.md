@@ -1,6 +1,14 @@
 # Articles
 
-| Title                                                                                                                                                                      | Date       | Author        |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------- | ------------- |
-| [The Definitive Programmer’s Guide to Using the Floating Bus Trick on the ZX Spectrum; or, How to Keep Your Bus Afloat](http://sky.relative-path.com/zx/floating_bus.html) | 2019-12-21 | Panov, Astamur|
+| Title | Date | Author |
+| --- | --- | --- |
+| [The Definitive Programmer’s Guide to Using the Floating Bus Trick on the ZX Spectrum; or, How to Keep Your Bus Afloat](http://sky.relative-path.com/zx/floating_bus.html) | 2019-12-21 | Panov, Astamur |
 
+# Documents
+
+| Title | Edition | Date | Author | Download |
+| --- | --- | --- | --- | --- |
+| ZX Spectrum Loaders Guide, The - Volume 1: The ZX Spectrum Normal Speed Tape-Loader | | 1997-09-12 | Ramsoft | [TXT](https://zxe.io/depot/documents/ZX%20Spectrum%20Loaders%20Guide%2C%20The%20-%20Volume%201%20-%20The%20ZX%20Spectrum%20Normal%20Speed%20Tape-Loader%20%281997-09-12%29%28Ramsoft%29%28en%29%5B%21%5D.txt) |
+| ZX Spectrum Loaders Guide, The - Volume 2: The Speedlock 1 Tape-Loader              | | 1997-09-28 | Ramsoft | [TXT](https://zxe.io/depot/documents/ZX%20Spectrum%20Loaders%20Guide%2C%20The%20-%20Volume%202%20-%20The%20Speedlock%201%20Tape-Loader%20%281997-09-28%29%28Ramsoft%29%28en%29%5B%21%5D.txt) |
+| ZX Spectrum Loaders Guide, The - Volume 3: The Speedlock 2 Tape-Loader              | | 1997-10-05 | Ramsoft | [TXT](https://zxe.io/depot/documents/ZX%20Spectrum%20Loaders%20Guide%2C%20The%20-%20Volume%203%20-%20The%20Speedlock%202%20Tape-Loader%20%281997-10-05%29%28Ramsoft%29%28en%29%5B%21%5D.txt) |
+| ZX Spectrum Loaders Guide, The - Volume 4: The Speedlock 3 Tape-Loader              | | 1997-10-09 | Ramsoft | [TXT](https://zxe.io/depot/documents/ZX%20Spectrum%20Loaders%20Guide%2C%20The%20-%20Volume%204%20-%20The%20Speedlock%203%20Tape-Loader%20%281997-10-09%29%28Ramsoft%29%28en%29%5B%21%5D.txt) |
