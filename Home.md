@@ -19,3 +19,7 @@ Welcome to the ZXSpectrum wiki!
 * Tape image: [[PZX]] | [[TAP]] | [[TZX]] | [[Warajevo TAP]]
 * Disk image: [[DSK]] | [[SCL]] | [[TRD]]
 * Snapshot: [[+D]] | [[ACH]] | [[FRZ]] | [[PRG]] | [[SEM]] | [[SIT]] | [[SLT]] | [[SNA]] | [[SNP]] | [[SNX]] | [[SP]] | [[SPG]] | [[Z80]] | [[ZLS]] | [[ZX-State]] | [[ZX82]] | [[ZXS]]
+
+### Other
+
+* [[Technical literature]]
