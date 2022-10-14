@@ -1,5 +1,6 @@
 * **Author:** Rak, Patrik
 * **Release date:** 2012-11-27
+* **License:** GPLv2+
 * **Links:**
 [Forum post 1](https://worldofspectrum.org/forums/discussion/comment/666613/#Comment_666613),
 [Forum post 2](https://worldofspectrum.org/forums/discussion/comment/666805/#Comment_666805)
