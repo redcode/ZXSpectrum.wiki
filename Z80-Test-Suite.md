@@ -15,6 +15,10 @@ This suite performs a series of tests to verify the [[MEMPTR]] documents <sup>_(
 
 <table>
 	<tr>
+		<td align="center">Flags test</td>
+		<td align="center">MEMPTR test</td>
+	</tr>
+	<tr>
 		<td align="center" valign="top"><img src="http://zxe.io/software/Z80/images/tests/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%20-%20Flags.gif"/></td>
 		<td align="center" valign="top"><img src="http://zxe.io/software/Z80/images/tests/Z80%20Test%20Suite%20%282008%29%28Woodmass,%20Mark%29%20-%20MEMPTR.gif"/></td>
 	</tr>
