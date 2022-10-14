@@ -7,7 +7,7 @@
 		<th>Download</th>
 	<tr>
 	<tr>
-		<td>2012-08-16 (unreleased, provided by the author)</td>
+		<td>2012-08-16 _(unreleased, provided by the author)_</td>
 		<td>
 			<a href="https://discord.com/channels/654774470652723220/689220116801650811/817115942260572200">Discord post 1</a>,
 			<a href="https://discord.com/channels/654774470652723220/689220116801650811/887316429458796574">Discord post 2</a>
