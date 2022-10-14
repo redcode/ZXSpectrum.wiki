@@ -1,6 +1,4 @@
 * **Author:** Helcmanovsky, Peter
 * **Release date:** 2022-08-23
 * **Links:** [Discord post](https://discord.com/channels/848534208129138738/975281163901997086/1011561244815265874), [GitHub Gist](https://gist.github.com/ped7g/30a497eda02d3c221eea0b54cf82a721)
-* **Download:**
-	* [7z](https://zxe.io/depot/software/ZX%20Spectrum/Time%20to%20First%20INT%20%282022-08-23%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.7z) (hosted)
-	* [7z](https://cdn.discordapp.com/attachments/975281163901997086/1011561244475531274/rom_first_int.7z) (Discord post)
+* **Download:** [7z](https://zxe.io/depot/software/ZX%20Spectrum/Time%20to%20First%20INT%20%282022-08-23%29%28Helcmanovsky%2C%20Peter%29%5B%21%5D.7z) (hosted) | [7z](https://cdn.discordapp.com/attachments/975281163901997086/1011561244475531274/rom_first_int.7z) (Discord post)
