@@ -10,7 +10,7 @@ Test to verify that IM1 mode will call handler at `38h` even when interrupt happ
 
 How it works:
 
-Waits for interrupt with `halt`, prepares values in registers (BC=2, HL=0) and goes into long-enough block of `jr $+2` instructions to hit another interrupt request during `jr`. At the end of the block it returns back to BASIC with zero when IM1 handler at `38h` was called and some non-zero address when `BC_SPACES` at `30h` was called.
+Waits for interrupt with `halt`, prepares values in registers (BC=2, HL=0) and goes into long-enough block of `jr $+2` instructions to hit another interrupt request during `jr`. At the end of the block it returns back to BASIC with zero when IM1 handler at `38h` was called and some non-zero address when [`BC_SPACES`](https://skoolkid.github.io/rom/asm/0030.html) at `30h` was called.
 
 Accidentally called `30h` routine would work as `BC_SPACES`, allocating BC bytes of the BASIC work buffer and return address to the new space in HL, while `38h` IM1 handler does preserve all register, so HL will stay zero, then HL is returned to BASIC as return value and checked by the BASIC part of test to print result.
 
