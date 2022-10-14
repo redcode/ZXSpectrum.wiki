@@ -9,7 +9,7 @@
 
 <table>
 	<tr>
-		<td align="center">After POWER ON</td>
+		<td align="center">After POWER-ON</td>
 		<td align="center">After RESET</td>
 	</tr>
 	<tr>
