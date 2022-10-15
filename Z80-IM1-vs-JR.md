@@ -6,7 +6,7 @@
 
 ## Description
 
-Test to verify that IM1 mode will call handler at `38h` even when interrupt happens during `jr` instruction and never the `30h` handler (the [Visual Z80 Remix](https://floooh.github.io/visualz80remix) simulator was wrongly landing at `30h` when IM1 interrupt happened during `jr` instruction).
+Test to verify that IM1 mode will call handler at `38h` even when interrupt happens during `jr` instruction and never the `30h` handler (the [Visual Z80 Remix](https://floooh.github.io/visualz80remix) simulator [had a bug](https://github.com/floooh/v6502r/issues/2#issue-1036706422) and was wrongly landing at `30h` when IM1 interrupt happened during `jr` instruction).
 
 How it works:
 
