@@ -107,7 +107,7 @@
 	</tr>
 	<tr>
 		<td>beta 2</td>
-		<td>from beta 3 to v3</td>
+		<td>From beta 3 to v3</td>
 	</tr>
 	<tr>
 		<td><img src="https://zxe.io/software/ZXSpectrum/images/tests/HALT2INT%20%28beta%202%29%20%282021-09-20%29%28Woodmass%2C%20Mark%29.gif"></td>
