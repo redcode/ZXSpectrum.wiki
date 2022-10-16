@@ -8,3 +8,8 @@
 
 [Discord post](https://discord.com/channels/654774470652723220/689220116801650811/1031272403453624400)
 ![](https://cdn.discordapp.com/attachments/689220116801650811/1031272403084517520/vlcsnap-2022-10-16-20h27m43s953.png)
+
+### ZX Spectrum +2 (ES) - 128K mode
+
+[Discord post](https://discord.com/channels/654774470652723220/689220116801650811/1031274064066654319)
+![](https://cdn.discordapp.com/attachments/689220116801650811/1031274063609483294/vlcsnap-2022-10-16-20h34m36s477.png)
