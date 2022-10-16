@@ -3,21 +3,20 @@ For specific Machine key results are published (if acceptable). For more info ch
 :+1: - recommended minimal set
 
 
-** Screen / Basic
+## Screen / Basic
 |        Name       |     48     |     128      |   +2  |  +2A  |  +3   |
-|-------------------+------------+--------------+-------+-------+-------|
+|-------------------|------------|--------------|-------|-------|-------|
 | [[Frametest]]     |      69888 |        70908 | 70908 | 70908 | 70908 |
 | :+1: [[Mark2005]] |            |              |       |       |       |
 | :+1: [[Fusetest]] |            |              |       |       |       |
 
-** Floating BUS / Snow
+## Floating BUS / Snow
 |          Name         |     48     |     128      |   +2  |  +2A  |  +3   |
-|-----------------------+------------+--------------+-------+-------+-------|
+|-----------------------|------------|--------------|-------|-------|-------|
 | [[Floating Spy]]      | 29 / 14347 |   25 / 14368 |       |       |       |
 | :+1: [[ULA Test 3]]   |            | 14362..14489 |       |       |       |
 
-** CPU
-
+## CPU
 - [[ED777F]]
 - [[FDDD]]
 - [[FDDD2]]
@@ -42,14 +41,14 @@ For specific Machine key results are published (if acceptable). For more info ch
 - [[Z80 XCF Flavor]]
 - [[Zilog Z80 CPU Test Suite]]
 
-** Interrupts
+## Interrupts
 
 - [[EIHALT]]
 - [[EI48K]]
 - [[RST 38h]]
 - [[Time to First INT]]
 
-** Memory and I/O contention
+## Memory and I/O contention
 - [[48K NEC Contention Test Suite]]
 - [[EX]]
 - [[IO Contend]]
@@ -59,7 +58,7 @@ For specific Machine key results are published (if acceptable). For more info ch
 - [[ZX Spectrum Timing Tests 48K|]]
 - [[ZX Spectrum Timing Tests 128K|]]
 
-** Unstructured
+## Unstructured
 - [[Border Time]]
 - [[DRAMfade]]
 - [[Errors]]
