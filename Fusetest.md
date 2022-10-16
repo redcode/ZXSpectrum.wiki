@@ -1,3 +1,9 @@
 ## Expected Results
-### +2 (UK)
-![](https://media.discordapp.net/attachments/689220116801650811/1030626305722568745/20221015_014034.jpg?width=400&height=300)
+
+### ZX Spectrum +2
+
+![](https://media.discordapp.net/attachments/689220116801650811/1030626305722568745/20221015_014034.jpg)
+
+### ZX Spectrum +2 (ES) - 48K mode
+
+![](https://cdn.discordapp.com/attachments/689220116801650811/1031272403084517520/vlcsnap-2022-10-16-20h27m43s953.png)
