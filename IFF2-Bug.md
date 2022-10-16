@@ -7,14 +7,11 @@
 		<th>Download</th>
 	<tr>
 	<tr>
-		<td>2012-08-16 <i>(unreleased, provided by the author)</i></td>
+		<td>2021-11-26</td>
+		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/913712318565720074">Discord post</a></td>
 		<td>
-			<a href="https://discord.com/channels/654774470652723220/689220116801650811/817115942260572200">Discord post 1</a>,
-			<a href="https://discord.com/channels/654774470652723220/689220116801650811/887316429458796574">Discord post 2</a>
-		</td>
-		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/IFF2%20Bug%20%282012-08-16%29%28Woodmass%2C%20Mark%29%5B%21%5D.tap">TAP</a> (hosted) |
-			<a href="https://cdn.discordapp.com/attachments/689220116801650811/817115942097518672/iff2bug.tap">ZIP</a> (Discord post)
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/IFF2%20Bug%20%282021-11-26%29%28Woodmass%2C%20Mark%29%5B%21%5D.szx">SZX</a> (hosted) |
+			<a href="https://cdn.discordapp.com/attachments/689220116801650811/913712318368600114/iff2bug.zip">ZIP</a> (Discord post)
 		</td>
 	</tr>
 	<tr>
@@ -26,11 +23,14 @@
 		</td>
 	</tr>
 	<tr>
-		<td>2021-11-26</td>
-		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/913712318565720074">Discord post</a></td>
+		<td>2012-08-16 <i>(unreleased, provided by the author)</i></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/IFF2%20Bug%20%282021-11-26%29%28Woodmass%2C%20Mark%29%5B%21%5D.szx">SZX</a> (hosted) |
-			<a href="https://cdn.discordapp.com/attachments/689220116801650811/913712318368600114/iff2bug.zip">ZIP</a> (Discord post)
+			<a href="https://discord.com/channels/654774470652723220/689220116801650811/817115942260572200">Discord post 1</a>,
+			<a href="https://discord.com/channels/654774470652723220/689220116801650811/887316429458796574">Discord post 2</a>
+		</td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/IFF2%20Bug%20%282012-08-16%29%28Woodmass%2C%20Mark%29%5B%21%5D.tap">TAP</a> (hosted) |
+			<a href="https://cdn.discordapp.com/attachments/689220116801650811/817115942097518672/iff2bug.tap">ZIP</a> (Discord post)
 		</td>
 	</tr>
 </table>
@@ -40,11 +40,11 @@
 
 <table>
 	<tr>
-		<td>2012 version</td>
 		<td>2021 versions</td>
+		<td>2012 version</td>
 	</tr>
 	<tr>
-		<td><img src="https://zxe.io/software/ZXSpectrum/images/tests/IFF2%20Bug%20%282012-08-16%29%28Woodmass%2C%20Mark%29.gif"></td>
 		<td><img src="https://zxe.io/software/ZXSpectrum/images/tests/IFF2%20Bug%20%282021-09-19%29%28Woodmass%2C%20Mark%29.gif"></td>
+		<td><img src="https://zxe.io/software/ZXSpectrum/images/tests/IFF2%20Bug%20%282012-08-16%29%28Woodmass%2C%20Mark%29.gif"></td>
 	</tr>
 </table>
