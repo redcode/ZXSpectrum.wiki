@@ -1,6 +1,6 @@
 ## Expected Results
 
-### ZX Spectrum +2 (UK)
+### ZX Spectrum +2
 ![](https://media.discordapp.net/attachments/689220116801650811/1030625304332484678/20221015_013541.jpg?width=400&height=300)
 
 ### ZX Spectrum +2 (ES)
