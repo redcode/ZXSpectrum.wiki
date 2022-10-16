@@ -4,6 +4,11 @@
 
 ![](https://media.discordapp.net/attachments/689220116801650811/1030626305722568745/20221015_014034.jpg)
 
+### ZX Spectrum +2 - 48K mode
+
+[Discord post](https://discord.com/channels/654774470652723220/689220116801650811/1031274841803857990)
+![](https://cdn.discordapp.com/attachments/689220116801650811/1031274841493487707/vlcsnap-2022-10-16-20h37m08s843.png)
+
 ### ZX Spectrum +2 (ES) - 48K mode
 
 [Discord post](https://discord.com/channels/654774470652723220/689220116801650811/1031272403453624400)
