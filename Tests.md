@@ -6,7 +6,7 @@ For specific Machine key results are published (if acceptable). For more info ch
 ## Screen / Basic
 |        Name       |     48     |     128      |   +2  |  +2A  |  +3   |
 |-------------------|------------|--------------|-------|-------|-------|
-| :+1: [[Mark2005]] |            |              |       |       |       |
+| :+1: [[Z80 Test Program]] |            |              |       |       |       |
 | [[Fusetest]] |            |              |       |       |       |
 
 ## Floating BUS / Snow
@@ -82,5 +82,4 @@ For specific Machine key results are published (if acceptable). For more info ch
 - [[Timing Test]]
 - [[ULA Snow Crash]]
 - [[ULA Test 2]]
-- [[Z80 Test Program]]
 - [[ZX Tests 3]]
