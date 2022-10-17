@@ -82,5 +82,4 @@ For specific Machine key results are published (if acceptable). For more info ch
 - [[Tape Test]]
 - [[Timing Test]]
 - [[ULA Snow Crash]]
-- [[ULA Test 2]]
 - [[ZX Tests 3]]
