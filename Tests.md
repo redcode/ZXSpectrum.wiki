@@ -54,6 +54,7 @@ For specific Machine key results are published (if acceptable). For more info ch
 - [[IR Contention]]
 - [[LDIR LDDR]]
 - [[OTIR OTDR]]
+- [[ULA Test 2]]
 - :+1: [[ZX Spectrum Timing Tests 48K|]]
 - :+1: [[ZX Spectrum Timing Tests 128K|]]
 
