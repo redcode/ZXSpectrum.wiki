@@ -216,6 +216,18 @@
 
 ## Description
 
+This test checks the flags after executing block instructions, when those instructions are repeated and interrupted before counter will reach zero.
+
+The test is using IM2 interrupt to check the state of F register during the block instruction loop, and it is using commonly available ZX I/O ports for keyboard (0xFE) (expecting values with b7=1), Kempston joystick (0x1F) (expecting values with b7=0) and "floating bus" (0xFF) (expecting value 0xFF around interrupt processing).
+
+Expected behaviour: These rules apply only in case the block instruction was already executed at least once, the counter is non-zero (the CPU plans to execute the same instruction again) and instead the interrupt is serviced, so PC points back at the ED byte of the block instruction and flags are set by the extra machine cycle servicing the repeating of instruction and reverting PC back. After return from interrupt handler the block instruction will resume and continue until counter is zero.
+
+In such case, LDxR and CPxR instruction have flags set as LDx/CPx, but bit 5 (YF) is equal to PC.13 and bit 3 (XF) is equal to PC.11.
+
+INxR / OTxR do also modify YF/XF with PC.13/PC.11, but also further modify PF and HF (on top of the flag modifications caused already by the INx / OUTx sub-instruction-part already executed), see source code with larger comment describing calculation of PF/HF in such case.
+
+It's possible the behaviour will be different for different Z80 clones or technology used, like CMOS Z80.
+
 ## Expected results
 
 <table>
