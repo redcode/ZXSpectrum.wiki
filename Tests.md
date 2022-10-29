@@ -59,6 +59,7 @@ For specific Machine key results are published (if acceptable). For more info ch
 - :+1: [[ZX Spectrum Timing Tests 128K|]]
 
 ## Snow effect
+- [[Snow]]
 - [[Snow Contention]]
 - [[Snow Spy]]
 - [[Snow48]]
