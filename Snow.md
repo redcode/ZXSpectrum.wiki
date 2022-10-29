@@ -6,6 +6,7 @@
 * **Download:**
 [TAP](https://zxe.io/depot/software/ZX%20Spectrum/Snow%20%282014-01-16%29%28Hikaru%29%5B%21%5D.tap)
 (hosted) |
+~~[SNA](https://drive.google.com/file/d/0B-KEeni1WXmoblFsdkhGRTRDQ3c/edit?usp=sharing)~~,
 ~~[TAP](https://drive.google.com/file/d/0B-KEeni1WXmoa3dsRzJFQWpCcmc/edit?usp=sharing)~~
 (original URL)
 
