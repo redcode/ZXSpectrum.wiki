@@ -59,6 +59,8 @@ For specific Machine key results are published (if acceptable). For more info ch
 - :+1: [[ZX Spectrum Timing Tests 128K|]]
 
 ## Snow effect
+- [[Snow Contention]]
+- [[Snow Spy]]
 - [[Snow48]]
 
 ## Unstructured
@@ -78,8 +80,6 @@ For specific Machine key results are published (if acceptable). For more info ch
 - [[Quick & Dirty Benchmark]]
 - [[Screen Time]]
 - [[Snap Test]]
-- [[Snow Contention]]
-- [[Snow Spy]]
 - [[TSTP3]]
 - [[Tape Edge]]
 - [[Tape Test]]
