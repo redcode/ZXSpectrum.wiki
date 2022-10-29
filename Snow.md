@@ -1,0 +1,14 @@
+* **Author:** Hikaru
+* **Release date:** 2014-01-16
+* **Links:**
+[Announcement](https://worldofspectrum.org/forums/discussion/46212/),
+[Forum post](https://worldofspectrum.org/forums/discussion/comment/747636/#Comment_747636)
+* **Download:**
+[TAP](https://zxe.io/depot/software/Snow%20%282014-01-16%29%28Hikaru%29%5B%21%5D.tap)
+(hosted) |
+~~[TAP](https://drive.google.com/file/d/0B-KEeni1WXmoa3dsRzJFQWpCcmc/edit?usp=sharing)~~
+(original URL)
+
+## Description
+
+## Expected results
