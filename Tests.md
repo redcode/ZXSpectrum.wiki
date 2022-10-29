@@ -58,6 +58,9 @@ For specific Machine key results are published (if acceptable). For more info ch
 - :+1: [[ZX Spectrum Timing Tests 48K|]]
 - :+1: [[ZX Spectrum Timing Tests 128K|]]
 
+## Snow effect
+- [[Snow48]]
+
 ## Unstructured
 - [[Border Time]]
 - [[DRAMfade]]
