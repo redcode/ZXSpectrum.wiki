@@ -1,4 +1,4 @@
-* **Author:** Woodmass, Mark  
+* **Author:** Woodmass, Mark
 * **License:** GPLv2
 
 <table>
