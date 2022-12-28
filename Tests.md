@@ -37,7 +37,7 @@ All CPU-specific or primarily CPU-oriented tests can be found on the [Z80 Wiki](
 * [[LDIR/LDDR]]
 * [[OTIR/OTDR]]
 * [[ULA Test 2]]
-* [[ZX Spectrum Timing Tests 48K|]] :star:
+* [[ZX Spectrum Timing Tests 48K|]] :star: :bus:
 * [[ZX Spectrum Timing Tests 128K|]] :star:
 
 ## Snow effect
