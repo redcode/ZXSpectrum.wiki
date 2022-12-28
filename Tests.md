@@ -12,7 +12,7 @@ The full collection of ZX Spectrum tests can be downloaded from [here](https://z
 * [[DRAMfade]]
 * [[Errors]]
 * [[EX]] <sup>48K</sup>
-* [[Float128K]]
+* [[Float128K]] <sup>128K</sup>
 * [[Float48K]] <sup>48K</sup>
 * [[FloatFFD]]
 * [[Floating Spy]] :bus:
