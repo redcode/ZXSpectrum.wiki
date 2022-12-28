@@ -3,11 +3,12 @@ The full collection of ZX Spectrum tests can be downloaded from [here](https://z
 |        | Meaning / Topics |
 | ------ | ---------------- |
 | :star: | Recommended minimal set |
+| :watch: | Memory and I/O contention |
 | :bus: | [[Floating bus]] |
 | :snowman_with_snow: | [[Snow effect]] |
 | :joystick: | Input |
 
-* [[48K NEC Contention Test Suite]] <sup>48K</sup> :star:
+* [[48K NEC Contention Test Suite]] <sup>48K</sup> :star: :watch:
 * [[Border Time]]
 * [[DRAMfade]]
 * [[Errors]]
@@ -17,8 +18,8 @@ The full collection of ZX Spectrum tests can be downloaded from [here](https://z
 * [[FloatFFD]]
 * [[Floating Spy]] :bus:
 * [[Fusetest]]
-* [[IO Contend]]
-* [[IR Contention]] <sup>48K</sup> :snowman_with_snow:
+* [[IO Contend]] :watch:
+* [[IR Contention]] <sup>48K</sup> :watch: :snowman_with_snow:
 * [[Issue 2-3]] <sup>48K</sup>
 * [[Keyboard]] :joystick:
 * [[KeyJoyTest]] :joystick:
@@ -44,7 +45,7 @@ The full collection of ZX Spectrum tests can be downloaded from [here](https://z
 * [[ULA Test 2]]
 * [[ULA Test 3]]
 * [[Z80 Test Program]] :star:
-* [[ZX Spectrum Timing Tests 48K|]] <sup>48K</sup> :star: :bus:
+* [[ZX Spectrum Timing Tests 48K|]] <sup>48K</sup> :star: :watch: :bus:
 * [[ZX Spectrum Timing Tests 128K|]] <sup>128K</sup> :star:
 * [[ZX Tests 3]]
 
