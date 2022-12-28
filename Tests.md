@@ -2,7 +2,7 @@ For specific Machine key results are published (if acceptable). For more info ch
 |        | Meaning / Topics |
 | ------ | ---------------- |
 | :star: | Recommended minimal set |
-| :bus: | Floating bus |
+| :bus: | [[Floating bus]] |
 | :snowman_with_snow: | [[Snow effect]] |
 | :joystick: | Input |
 
