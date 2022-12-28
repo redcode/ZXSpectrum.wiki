@@ -25,7 +25,7 @@ All CPU-specific or primarily CPU-oriented tests can be found on the [Z80 Wiki](
 - [[Time to First INT]]
 
 ## Memory and I/O contention
-- [[48K NEC Contention Test Suite]]
+- [[48K NEC Contention Test Suite]] :star:
 - [[EX]]
 - [[IO Contend]]
 - [[IR Contention]]
