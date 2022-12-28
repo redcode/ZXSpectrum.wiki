@@ -30,46 +30,48 @@ All CPU-specific or primarily CPU-oriented tests can be found on the [Z80 Wiki](
 
 ## Memory and I/O contention
 
-- [[48K NEC Contention Test Suite]] :star:
-- [[EX]]
-- [[IO Contend]]
-- [[IR Contention]]
-- [[LDIR/LDDR]]
-- [[OTIR/OTDR]]
-- [[ULA Test 2]]
-- [[ZX Spectrum Timing Tests 48K|]] :star:
-- [[ZX Spectrum Timing Tests 128K|]] :star:
+* [[48K NEC Contention Test Suite]] :star:
+* [[EX]]
+* [[IO Contend]]
+* [[IR Contention]]
+* [[LDIR/LDDR]]
+* [[OTIR/OTDR]]
+* [[ULA Test 2]]
+* [[ZX Spectrum Timing Tests 48K|]] :star:
+* [[ZX Spectrum Timing Tests 128K|]] :star:
 
 ## Snow effect
-- [[Snow]] :snowman_with_snow:
-- [[Snow Contention]]
-- [[Snow Spy]]
-- [[Snow48]] :snowman_with_snow:
+
+* [[Snow]] :snowman_with_snow:
+* [[Snow Contention]]
+* [[Snow Spy]]
+* [[Snow48]] :snowman_with_snow:
 
 ## Unstructured
-- [[Border Time]]
-- [[DRAMfade]]
-- [[Errors]]
-- [[Float128K]]
-- [[Float48K]]
-- [[FloatFFD]]
-- [[Issue 2-3]]
-- [[Keyboard]]
-- [[KeyJoyTest]]
-- [[Latency]]
-- [[Minfo]]
-- [[OUTI Time]]
-- [[Pattern]]
-- [[Prefixes]]
-- [[Quick & Dirty Benchmark]]
-- [[Screen Time]]
-- [[Snap Test]]
-- [[TSTP3]]
-- [[Tape Edge]]
-- [[Tape Test]]
-- [[Timing Test]]
-- [[ULA Snow Crash]]
-- [[ZX Tests 3]]
+
+* [[Border Time]]
+* [[DRAMfade]]
+* [[Errors]]
+* [[Float128K]]
+* [[Float48K]]
+* [[FloatFFD]]
+* [[Issue 2-3]]
+* [[Keyboard]]
+* [[KeyJoyTest]] :joystick:
+* [[Latency]]
+* [[Minfo]]
+* [[OUTI Time]]
+* [[Pattern]]
+* [[Prefixes]]
+* [[Quick & Dirty Benchmark]]
+* [[Screen Time]]
+* [[Snap Test]]
+* [[TSTP3]]
+* [[Tape Edge]]
+* [[Tape Test]]
+* [[Timing Test]]
+* [[ULA Snow Crash]]
+* [[ZX Tests 3]]
 
 ## Download
 
