@@ -56,7 +56,7 @@ All CPU-specific or primarily CPU-oriented tests can be found on the [Z80 Wiki](
 * [[Float48K]]
 * [[FloatFFD]]
 * [[Issue 2-3]]
-* [[Keyboard]]
+* [[Keyboard]] :joystick:
 * [[KeyJoyTest]] :joystick:
 * [[Latency]]
 * [[Minfo]]
