@@ -7,26 +7,26 @@ The full collection of ZX Spectrum tests can be downloaded from [here](https://z
 | :snowman_with_snow: | [[Snow effect]] |
 | :joystick: | Input |
 
-* [[48K NEC Contention Test Suite]] <sub>48K</sub> :star:
+* [[48K NEC Contention Test Suite]] <sup>48K</sup> :star:
 * [[Border Time]]
 * [[DRAMfade]]
 * [[Errors]]
-* [[EX]] <sub>48K</sub>
+* [[EX]] <sup>48K</sup>
 * [[Float128K]]
-* [[Float48K]] <sub>48K</sub>
+* [[Float48K]] <sup>48K</sup>
 * [[FloatFFD]]
 * [[Floating Spy]] :bus:
 * [[Fusetest]]
 * [[IO Contend]]
-* [[IR Contention]] <sub>48K</sub> :snowman_with_snow:
+* [[IR Contention]] <sup>48K</sup> :snowman_with_snow:
 * [[Issue 2-3]]
 * [[Keyboard]] :joystick:
 * [[KeyJoyTest]] :joystick:
 * [[Latency]]
-* [[LDIR/LDDR]] <sub>48K</sub>
+* [[LDIR/LDDR]] <sup>48K</sup>
 * [[Minfo]]
-* [[OUTI Time]] <sub>128K</sub>
-* [[OTIR/OTDR]] <sub>48K</sub>
+* [[OUTI Time]] <sup>128K</sup>
+* [[OTIR/OTDR]] <sup>48K</sup>
 * [[Quick & Dirty Benchmark]]
 * [[Pattern]]
 * [[Prefixes]]
@@ -44,8 +44,8 @@ The full collection of ZX Spectrum tests can be downloaded from [here](https://z
 * [[ULA Test 2]]
 * [[ULA Test 3]]
 * [[Z80 Test Program]] :star:
-* [[ZX Spectrum Timing Tests 48K|]] <sub>48K</sub> :star: :bus:
-* [[ZX Spectrum Timing Tests 128K|]] <sub>128K</sub> :star:
+* [[ZX Spectrum Timing Tests 48K|]] <sup>48K</sup> :star: :bus:
+* [[ZX Spectrum Timing Tests 128K|]] <sup>128K</sup> :star:
 * [[ZX Tests 3]]
 
 The following test programs do not work. They are prototypes and are only included in the wiki for historical preservation reasons:
