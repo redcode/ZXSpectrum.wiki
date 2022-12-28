@@ -1,11 +1,11 @@
-* **Author:** Bobrowski, Jan
-* **Release date:** 2007
-* **Links:** [Website](https://web.archive.org/web/20070702172401/http://wizard.ae.krakow.pl:80/~jb/qaop/tests.html)
-* **Download:**
-[TAP](https://zxe.io/depot/software/ZX%20Spectrum/ULA%20Test%202%20%282007%29%28Bobrowski%2C%20Jan%29%5B%21%5D.tap)
-(hosted) |
-[TAP](https://web.archive.org/web/20070704172257if_/http://wizard.ae.krakow.pl:80/~jb/qaop/ulatest2.tap)
-(original URL)
+**Author:** Bobrowski, Jan  
+**Release date:** 2007  
+**Links:** [Website](https://web.archive.org/web/20070702172401/http://wizard.ae.krakow.pl:80/~jb/qaop/tests.html)  
+**Download:**
+[tap](https://zxe.io/depot/software/ZX%20Spectrum/ULA%20Test%202%20%282007%29%28Bobrowski%2C%20Jan%29%5B%21%5D.tap)
+<sub><sup>(hosted)</sup></sub> —
+[tap](https://web.archive.org/web/20070704172257if_/http://wizard.ae.krakow.pl:80/~jb/qaop/ulatest2.tap)
+<sub><sup>(original URL)</sup></sub>
 
 ## Description
 
