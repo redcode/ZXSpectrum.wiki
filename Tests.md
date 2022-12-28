@@ -73,6 +73,7 @@ For specific Machine key results are published (if acceptable). For more info ch
 - [[FloatFFD]]
 - [[Issue 2-3]]
 - [[Keyboard]]
+- [[KeyJoyTest]]
 - [[Latency]]
 - [[Minfo]]
 - [[OUTI Time]]
