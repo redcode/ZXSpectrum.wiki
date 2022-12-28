@@ -19,7 +19,7 @@ The full collection of ZX Spectrum tests can be downloaded from [here](https://z
 * [[Fusetest]]
 * [[IO Contend]]
 * [[IR Contention]] <sup>48K</sup> :snowman_with_snow:
-* [[Issue 2-3]]
+* [[Issue 2-3]] <sup>48K</sup>
 * [[Keyboard]] :joystick:
 * [[KeyJoyTest]] :joystick:
 * [[Latency]]
