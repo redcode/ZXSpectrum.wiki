@@ -16,34 +16,11 @@ For specific Machine key results are published (if acceptable). For more info ch
 | [[ULA Test 3]]   |            |              | 14363..14490  |       |       |
 
 ## CPU
-- [[ED777F]]
-- [[FDDD]]
-- [[FDDD2]]
-- [[HALT Contention Test]]
-- [[HALT2INT]]
-- [[IFF2 Bug]]
-- [[IN-MEMPTR]]
-- [[TSTR]]
-- [[SCF Tests]]
-- [[Super HALT Invaders]]
-- [[Test CCF]]
-- [[Z80 Block Flags Test]]
-- [[Z80 CCF SCF Outcome Stability]]
-- [[Z80 DDFD3]]
-- [[Z80 Documented Instruction Set Exerciser for Spectrum]]
-- [[Z80 Full Instruction Set Exerciser for Spectrum]]
-- [[Z80 IM1 vs JR]]
-- [[Z80 Initial Condition Retriever]]
-- [[Z80 Instruction Set Exerciser for Spectrum 2]]
-- [[Z80 INT Skip]]
-- [[Z80 Test Suite]]
-- [[Z80 XCF Flavor]]
-- [[Zilog Z80 CPU Test Suite]]
+
+All CPU-specific or primarily CPU-oriented tests can be found on the [Z80 Wiki](https://github.com/redcode/Z80/wiki/Tests).
 
 ## Interrupts
 
-- [[EIHALT]]
-- [[EI48K]]
 - [[RST 38h]]
 - [[Time to First INT]]
 
