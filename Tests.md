@@ -3,7 +3,7 @@ For specific Machine key results are published (if acceptable). For more info ch
 | ------ | ---------------- |
 | :star: | Recommended minimal set |
 | :bus: | Floating bus |
-| :snowman_with_snow: | Snow effect |
+| :snowman_with_snow: | [[Snow effect]] |
 | :joystick: | Input |
 
 
