@@ -1,5 +1,5 @@
-**Author:** Hikaru
-**Release date:** 2014-01-16
+**Author:** Hikaru  
+**Release date:** 2014-01-16  
 **Links:**
 [Announcement](https://worldofspectrum.org/forums/discussion/46212/),
 [Forum post](https://worldofspectrum.org/forums/discussion/comment/747636/#Comment_747636)  
