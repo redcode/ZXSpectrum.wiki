@@ -43,7 +43,7 @@ All CPU-specific or primarily CPU-oriented tests can be found on the [Z80 Wiki](
 ## Snow effect
 
 * [[Snow]] :snowman_with_snow:
-* [[Snow Contention]]
+* [[Snow Contention]] :snowman_with_snow:
 * [[Snow Spy]]
 * [[Snow48]] :snowman_with_snow:
 
