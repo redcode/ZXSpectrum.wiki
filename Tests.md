@@ -33,7 +33,7 @@ All CPU-specific or primarily CPU-oriented tests can be found on the [Z80 Wiki](
 * [[48K NEC Contention Test Suite]] :star:
 * [[EX]]
 * [[IO Contend]]
-* [[IR Contention]]
+* [[IR Contention]] :snowman_with_snow:
 * [[LDIR/LDDR]]
 * [[OTIR/OTDR]]
 * [[ULA Test 2]]
