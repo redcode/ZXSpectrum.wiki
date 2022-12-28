@@ -1,6 +1,10 @@
 For specific Machine key results are published (if acceptable). For more info check Test specific page.
-
-:star: - recommended minimal set
+|        | Meaning / Topics |
+| ------ | ---------------- |
+| :star: | Recommended minimal set |
+| :bus: | Floating bus |
+| :snowman_with_snow: | Snow effect |
+| :joystick: | Input |
 
 
 ## Screen / Basic
@@ -12,7 +16,7 @@ For specific Machine key results are published (if acceptable). For more info ch
 ## Floating BUS / Snow
 |          Name         |     48     |     128      |       +2      |  +2A  |  +3   |
 |-----------------------|------------|--------------|---------------|-------|-------|
-| [[Floating Spy]]      | 29 / 14347 |   25 / 14368 |               |       |       |
+| [[Floating Spy]] :bus:      | 29 / 14347 |   25 / 14368 |               |       |       |
 | [[ULA Test 3]]   |            |              | 14363..14490  |       |       |
 
 ## CPU
@@ -21,10 +25,11 @@ All CPU-specific or primarily CPU-oriented tests can be found on the [Z80 Wiki](
 
 ## Interrupts
 
-- [[RST 38h]]
-- [[Time to First INT]]
+* [[RST 38h]]
+* [[Time to First INT]]
 
 ## Memory and I/O contention
+
 - [[48K NEC Contention Test Suite]] :star:
 - [[EX]]
 - [[IO Contend]]
@@ -36,10 +41,10 @@ All CPU-specific or primarily CPU-oriented tests can be found on the [Z80 Wiki](
 - [[ZX Spectrum Timing Tests 128K|]] :star:
 
 ## Snow effect
-- [[Snow]]
+- [[Snow]] :snowman_with_snow:
 - [[Snow Contention]]
 - [[Snow Spy]]
-- [[Snow48]]
+- [[Snow48]] :snowman_with_snow:
 
 ## Unstructured
 - [[Border Time]]
