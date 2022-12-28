@@ -44,7 +44,7 @@ All CPU-specific or primarily CPU-oriented tests can be found on the [Z80 Wiki](
 
 * [[Snow]] :snowman_with_snow:
 * [[Snow Contention]] :snowman_with_snow:
-* [[Snow Spy]]
+* [[Snow Spy]] :snowman_with_snow:
 * [[Snow48]] :snowman_with_snow:
 
 ## Unstructured
