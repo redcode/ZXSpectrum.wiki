@@ -87,3 +87,7 @@ For specific Machine key results are published (if acceptable). For more info ch
 - [[Timing Test]]
 - [[ULA Snow Crash]]
 - [[ZX Tests 3]]
+
+## Download
+
+The full collection can be downloaded from [here](https://zxe.io/depot/software/ZX%20Spectrum%20Tests%20(2022-12-28).tar.xz).
