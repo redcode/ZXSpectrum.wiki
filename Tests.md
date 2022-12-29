@@ -1,12 +1,14 @@
 For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://github.com/redcode/Z80/wiki/Tests). The full collection of ZX Spectrum tests can be downloaded from here: <img src="https://forum.tlienhard.com/phpBB3/images/upload_icons/zip.gif"/> <a href="https://zxe.io/depot/software/ZX%20Spectrum%20Tests%20(2022-12-29).tar.xz">ZX Spectrum Tests (2022-12-29).tar.xz</a> (6.4 MiB).
 
-|        | Topics |
+|        |    |
 | ------ | ---------------- |
 | :star: | Recommended minimal set |
 | :vertical_traffic_light: | Memory and I/O contention |
 | :bus: | [[Floating bus]] |
 | :snowman_with_snow: | [[Snow effect]] |
 | :joystick: | Input |
+| :octocat: | GitHub repo or Gist link |
+| :earth_africa: | Website link |
 
 * [[48K NEC Contention Test Suite]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light:
 * [[Border Time]]
@@ -45,8 +47,8 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[ULA Test 2]]
 * [[ULA Test 3]]
 * [[Z80 Test Program]] &nbsp;:star:
-* [[ZX Spectrum Timing Tests 48K|]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light: :bus:
-* [[ZX Spectrum Timing Tests 128K|]] <sup>128K</sup> &nbsp;:star:
+* [[ZX Spectrum Timing Tests 48K|]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light: :bus: [:earth_africa:](https://www.zxspectrum4.net/op_timing.php)
+* [[ZX Spectrum Timing Tests 128K|]] <sup>128K</sup> &nbsp;:star: [:earth_africa:](https://www.zxspectrum4.net/op_timing.php)
 * [[ZX Tests 3]]
 
 The following test programs do not work. They are prototypes and are only included in the wiki for historical and preservation reasons:
