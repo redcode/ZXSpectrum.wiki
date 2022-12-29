@@ -1,3 +1,5 @@
+![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Keyboard%20%282013%29%28Bobrowski,%20Jan%29.gif)
+
 **Author:** Bobrowski, Jan  
 **Release date:** 2013  
 **Links:**
