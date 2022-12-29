@@ -1,4 +1,5 @@
-![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/48K%20NEC%20Contention%20Test%20Suite%20%282008-09-14%29%28Woodmass%2C%20Mark%29.gif)
+<p>
+<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/48K%20NEC%20Contention%20Test%20Suite%20%282008-09-14%29%28Woodmass%2C%20Mark%29.gif" align="right">
 
 **Author:** Woodmass, Mark  
 **Date:** 2008-09-14 <sup>_(unreleased, provided by the author)_</sup>  
@@ -8,6 +9,7 @@
 <sub><sup>(hosted)</sup></sub> —
 [zip](https://cdn.discordapp.com/attachments/689220116801650811/887423350635393044/suite.zip)
 <sub><sup>(Discord post)</sup></sub>
+</p>
 
 ## Description
 
