@@ -8,7 +8,7 @@ The full collection of ZX Spectrum tests can be downloaded from [here](https://z
 | :snowman_with_snow: | [[Snow effect]] |
 | :joystick: | Input |
 
-* [[48K NEC Contention Test Suite]] <sup>48K</sup> :star: :vertical_traffic_light:
+* [[48K NEC Contention Test Suite]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light:
 * [[Border Time]]
 * [[DRAMfade]]
 * [[Errors]]
@@ -16,13 +16,13 @@ The full collection of ZX Spectrum tests can be downloaded from [here](https://z
 * [[Float128K]] <sup>128K</sup>
 * [[Float48K]] <sup>48K</sup>
 * [[FloatFFD]]
-* [[Floating Spy]] :bus:
+* [[Floating Spy]] &nbsp;:bus:
 * [[Fusetest]]
-* [[IO Contend]] :vertical_traffic_light:
-* [[IR Contention]] <sup>48K</sup> :vertical_traffic_light: :snowman_with_snow:
+* [[IO Contend]] &nbsp;:vertical_traffic_light:
+* [[IR Contention]] <sup>48K</sup> &nbsp;:vertical_traffic_light: :snowman_with_snow:
 * [[Issue 2-3]] <sup>48K</sup>
-* [[Keyboard]] :joystick:
-* [[KeyJoyTest]] :joystick:
+* [[Keyboard]] &nbsp;:joystick:
+* [[KeyJoyTest]] &nbsp;:joystick:
 * [[Latency]]
 * [[LDIR/LDDR]] <sup>48K</sup>
 * [[Minfo]]
@@ -34,22 +34,22 @@ The full collection of ZX Spectrum tests can be downloaded from [here](https://z
 * [[RST 38h]]
 * [[Screen Time]]
 * [[Snap Test]]
-* [[Snow]] :snowman_with_snow:
-* [[Snow48]] :snowman_with_snow:
+* [[Snow]] &nbsp;:snowman_with_snow:
+* [[Snow48]] &nbsp;:snowman_with_snow:
 * [[Tape Edge]]
 * [[Tape Test]]
 * [[Time to First INT]]
 * [[Timing Test]]
 * [[TSTP3]]
-* [[ULA Snow Crash]] :snowman_with_snow:
+* [[ULA Snow Crash]] &nbsp;:snowman_with_snow:
 * [[ULA Test 2]]
 * [[ULA Test 3]]
-* [[Z80 Test Program]] :star:
-* [[ZX Spectrum Timing Tests 48K|]] <sup>48K</sup> :star: :vertical_traffic_light: :bus:
-* [[ZX Spectrum Timing Tests 128K|]] <sup>128K</sup> :star:
+* [[Z80 Test Program]] &nbsp;:star:
+* [[ZX Spectrum Timing Tests 48K|]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light: :bus:
+* [[ZX Spectrum Timing Tests 128K|]] <sup>128K</sup> &nbsp;:star:
 * [[ZX Tests 3]]
 
 The following test programs do not work. They are prototypes and are only included in the wiki for historical and depreservation reasons:
 
-* [[Snow Contention]] :snowman_with_snow:
-* [[Snow Spy]] :snowman_with_snow:
+* [[Snow Contention]] &nbsp;:snowman_with_snow:
+* [[Snow Spy]] &nbsp;:snowman_with_snow:
