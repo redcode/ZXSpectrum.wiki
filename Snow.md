@@ -5,7 +5,7 @@
 [Forum post](https://worldofspectrum.org/forums/discussion/comment/747636/#Comment_747636)  
 **Download:**
 [tap](https://zxe.io/depot/software/ZX%20Spectrum/Snow%20%282014-01-16%29%28Hikaru%29%5B%21%5D.tap)
-<sub><sup>(hosted)</sup></sub> —
+<sub><sup>(hosted)</sup></sub> -
 ~~[sna](https://drive.google.com/file/d/0B-KEeni1WXmoblFsdkhGRTRDQ3c/edit?usp=sharing)~~,
 ~~[tap](https://drive.google.com/file/d/0B-KEeni1WXmoa3dsRzJFQWpCcmc/edit?usp=sharing)~~
 <sub><sup>(original URL)</sup></sub>
