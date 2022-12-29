@@ -5,7 +5,7 @@
 **Links:** [Discord post](https://discord.com/channels/654774470652723220/689220116801650811/887423351230976000)  
 **Download:**
 [tap](https://zxe.io/depot/software/48K%20NEC%20Contention%20Test%20Suite%20%282008-09-14%29%28Woodmass%2C%20Mark%29%5B%21%5D.tap)
-<sub><sup>(hosted)</sup></sub> —
+<sub><sup>(hosted)</sup></sub> -
 [zip](https://cdn.discordapp.com/attachments/689220116801650811/887423350635393044/suite.zip)
 <sub><sup>(Discord post)</sup></sub>
 
