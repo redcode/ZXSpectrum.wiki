@@ -29,7 +29,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[OUTI Time]] <sup>128K</sup>
 * [[OTIR/OTDR]] <sup>48K</sup>
 * [[Quick & Dirty Benchmark]]
-* [[Pattern]]
+* [[Pattern]] <sup>128K</sup>
 * [[Prefixes]]
 * [[RST 38h]]
 * [[Screen Time]]
