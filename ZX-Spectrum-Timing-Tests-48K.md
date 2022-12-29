@@ -8,7 +8,7 @@
 [tap](https://zxe.io/depot/software/ZX%20Spectrum/ZX%20Spectrum%20Timing%20Tests%20-%2048K%20v1.0%20%282010-04-14%29%28Butler%2C%20Richard%20-%20Butler%2C%20Tim%29%5B%21%5D.tap),
 [tzx](https://zxe.io/depot/software/ZX%20Spectrum/ZX%20Spectrum%20Timing%20Tests%20-%2048K%20v1.0%20%282010-04-14%29%28Butler%2C%20Richard%20-%20Butler%2C%20Tim%29%5B%21%5D.tzx),
 [wav](https://zxe.io/depot/software/ZX%20Spectrum/ZX%20Spectrum%20Timing%20Tests%20-%2048K%20v1.0%20%282010-04-14%29%28Butler%2C%20Richard%20-%20Butler%2C%20Tim%29%5B%21%5D.wav)
-<sub><sup>(hosted)</sup></sub> —
+<sub><sup>(hosted)</sup></sub> -
 [sna](http://www.zxspectrum4.net/downloads/timing_tests/Timing_Tests-48k_v1.0.sna),
 [tap](http://www.zxspectrum4.net/downloads/timing_tests/Timing_Tests-48k_v1.0.tap),
 [tzx](http://www.zxspectrum4.net/downloads/timing_tests/Timing_Tests-48k_v1.0.tzx),
