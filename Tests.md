@@ -1,6 +1,6 @@
 The full collection of ZX Spectrum tests can be downloaded from [here](https://zxe.io/depot/software/ZX%20Spectrum%20Tests%20(2022-12-28).tar.xz). All CPU-specific or primarily CPU-oriented tests can be found on the [Z80 Wiki](https://github.com/redcode/Z80/wiki/Tests).
 
-|        | Meaning / Topics |
+|        | Topics |
 | ------ | ---------------- |
 | :star: | Recommended minimal set |
 | :vertical_traffic_light: | Memory and I/O contention |
