@@ -41,7 +41,7 @@ The full collection of ZX Spectrum tests can be downloaded from [here](https://z
 * [[Time to First INT]]
 * [[Timing Test]]
 * [[TSTP3]]
-* [[ULA Snow Crash]]
+* [[ULA Snow Crash]] :snowman_with_snow:
 * [[ULA Test 2]]
 * [[ULA Test 3]]
 * [[Z80 Test Program]] :star:
