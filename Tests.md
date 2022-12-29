@@ -13,9 +13,9 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[DRAMfade]]
 * [[Errors]]
 * [[EX]] <sup>48K</sup>
-* [[Float128K]] <sup>128K</sup>
-* [[Float48K]] <sup>48K</sup>
-* [[FloatFFD]]
+* [[Float128K]] <sup>128K</sup> &nbsp;:bus:
+* [[Float48K]] <sup>48K</sup> &nbsp;:bus:
+* [[FloatFFD]] <sup>128K</sup> &nbsp;:bus:
 * [[Floating Spy]] &nbsp;:bus:
 * [[Fusetest]]
 * [[IO Contend]] &nbsp;:vertical_traffic_light:
