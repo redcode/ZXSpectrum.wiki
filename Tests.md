@@ -49,7 +49,7 @@ The full collection of ZX Spectrum tests can be downloaded from [here](https://z
 * [[ZX Spectrum Timing Tests 128K|]] <sup>128K</sup> &nbsp;:star:
 * [[ZX Tests 3]]
 
-The following test programs do not work. They are prototypes and are only included in the wiki for historical and depreservation reasons:
+The following test programs do not work. They are prototypes and are only included in the wiki for historical and preservation reasons:
 
 * [[Snow Contention]] &nbsp;:snowman_with_snow:
 * [[Snow Spy]] &nbsp;:snowman_with_snow:
