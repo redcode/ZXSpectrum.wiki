@@ -1,8 +1,8 @@
 **Author:** Woodmass, Mark  
 **Date:** 2010-03-12 <sup>_(unreleased, provided by the author)_</sup>  
 **Links:**
-[Discord post 1](https://discord.com/channels/654774470652723220/689220116801650811/959883808465895484),
-[Discord post 2](https://discord.com/channels/654774470652723220/689220116801650811/888855263380135977)  
+[Discord post 1](https://discord.com/channels/654774470652723220/689220116801650811/888855263380135977),
+[Discord post 2](https://discord.com/channels/654774470652723220/689220116801650811/888856312618835989)  
 **Download:**
 [tap](https://zxe.io/depot/software/ZX%20Spectrum/Issue%202-3%20%282010-03-12%29%28Woodmass,%20Mark%29%5B%21%5D.tap),
 [asm](https://zxe.io/depot/software/ZX%20Spectrum/Issue%202-3%20%282010-03-12%29%28Woodmass,%20Mark%29%5B%21%5D.asm)
