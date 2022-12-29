@@ -15,7 +15,7 @@
 		</td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Snow48%20%28var%20c0%29%20%282021-09-18%29%28azesmbog%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/848659427527360563/888806888064573440/snow48c0.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -28,7 +28,7 @@
 		</td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Snow48%20%28var%20b9%29%20%282021-09-17%29%28azesmbog%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/848659427527360563/888423067980812298/snow48b9.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -41,7 +41,7 @@
 		</td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Snow48%20%28var%20b7%29%20%282021-09-16%29%28azesmbog%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/848659427527360563/888099072941125672/snow48b6.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -54,7 +54,7 @@
 		</td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Snow48%20%28var%20b6%29%20%282021-09-15%29%28azesmbog%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/848659427527360563/887707404052090890/snow48b6.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -67,7 +67,7 @@
 		</td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Snow48%20%28var%20b52%29%20%282021-09-15%29%28azesmbog%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/848659427527360563/887658737450508318/snow48b52.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -80,7 +80,7 @@
 		</td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Snow48%20%28var%20b51%29%20%282021-09-14%29%28azesmbog%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/848659427527360563/887299365641781328/snow48b5.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -93,7 +93,7 @@
 		</td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Snow48%20%28var%20b5%29%20%282021-09-13%29%28azesmbog%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/848659427527360563/887092716222169188/snow48b5.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -106,7 +106,7 @@
 		</td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Snow48%20%282021-09-13%29%28azesmbog%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/848659427527360563/886743413838446592/snow48.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -119,7 +119,7 @@
 		</td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Snow48%20%28var%20b3%29%20%282021-09-12%29%28azesmbog%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/848659427527360563/886692300753870898/snow48b3.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -132,7 +132,7 @@
 		</td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Snow48%20%28var%20b2%29%20%282021-09-12%29%28azesmbog%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/848659427527360563/886687400795963412/snow48b2.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
@@ -145,7 +145,7 @@
 		</td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Snow48%20%28var%20b%29%20%282021-09-12%29%28azesmbog%29%5B%21%5D.tap">tap</a>
-			<sub><sup>(hosted)</sup></sub> —
+			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/886639913259401266/snow48b.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
 		</td>
