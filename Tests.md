@@ -1,6 +1,6 @@
 For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://github.com/redcode/Z80/wiki/Tests). The full collection of ZX Spectrum tests can be downloaded from here: <img src="https://forum.tlienhard.com/phpBB3/images/upload_icons/zip.gif"/> <a href="https://zxe.io/depot/software/ZX%20Spectrum%20Tests%20(2022-12-29).tar.xz">ZX Spectrum Tests (2022-12-29).tar.xz</a> (6.4 MiB).
 
-|        |    |
+|        |  Emoji meaning  |
 | ------ | ---------------- |
 | :star: | Recommended minimal set |
 | :vertical_traffic_light: | Memory and I/O contention |
