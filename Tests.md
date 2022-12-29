@@ -1,4 +1,4 @@
-The full collection of ZX Spectrum tests can be downloaded from [here](https://zxe.io/depot/software/ZX%20Spectrum%20Tests%20(2022-12-29).tar.xz) (last uptate: 2022-12-29). All CPU-specific or primarily CPU-oriented tests can be found on the [Z80 Wiki](https://github.com/redcode/Z80/wiki/Tests).
+The full collection of ZX Spectrum tests can be downloaded from [here](https://zxe.io/depot/software/ZX%20Spectrum%20Tests%20(2022-12-29).tar.xz) _(last uptate: 2022-12-29)_. All CPU-specific or primarily CPU-oriented tests can be found on the [Z80 Wiki](https://github.com/redcode/Z80/wiki/Tests).
 
 |        | Topics |
 | ------ | ---------------- |
