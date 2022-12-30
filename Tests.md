@@ -12,7 +12,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 
 * [[+2A/+3 Floating Bus Test]] <sup>+2A/+3</sup> &nbsp;:bus:
 * [[48K NEC Contention Test Suite]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light:
-* [[BBG]] &nbsp;[:earth_africa:](https://web.archive.org/web/20051128175944/http://www.ppest.org:80/zx/zxse.php)
+* [[BBG]] &nbsp;[:earth_africa:](https://zx48.8bitchip.info/zxse.php)
 * [[Border Time]]
 * [[Bright Miner]]
 * [[Contention]]
