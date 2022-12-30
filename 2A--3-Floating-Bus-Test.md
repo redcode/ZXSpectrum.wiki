@@ -14,7 +14,7 @@
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/+2A-+3%20Floating%20Bus%20Test%20v1.2%20%282017-09-15%29%28Hikaru%29%5B%21%5D.tap">tap</a>
 			<sub><sup>(hosted)</sup></sub> -
-			~~<a href="https://drive.google.com/open?id=0B-KEeni1WXmobnJkVl93YmZHdVU">tap</a>~~
+			<strike><a href="https://drive.google.com/open?id=0B-KEeni1WXmobnJkVl93YmZHdVU">tap</a></strike>
 			<sub><sup>(original URL)</sup></sub>
 		</td>
 	</tr>
@@ -25,7 +25,7 @@
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/+2A-+3%20Floating%20Bus%20Test%20v1.2%20%282017-09-13%29%28Hikaru%29%5B%21%5D.tap">tap</a>
 			<sub><sup>(hosted)</sup></sub> -
-			~~<a href="https://drive.google.com/open?id=0B-KEeni1WXmobnJkVl93YmZHdVU">tap</a>~~
+			<strike><a href="https://drive.google.com/open?id=0B-KEeni1WXmobnJkVl93YmZHdVU">tap</a></strike>
 			<sub><sup>(original URL)</sup></sub>
 		</td>
 	</tr>
