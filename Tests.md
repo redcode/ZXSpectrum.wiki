@@ -12,6 +12,8 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 
 * [[48K NEC Contention Test Suite]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light:
 * [[Border Time]]
+* [[Contention]]
+* [[Crap 1]]
 * [[DRAMfade]]
 * [[Errors]] &nbsp;[:earth_africa:](http://www.formauri.es/personal/pgimeno/spec/spec.html)
 * [[EX]] <sup>48K</sup>
@@ -19,7 +21,11 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Float48K]] <sup>48K</sup> &nbsp;:bus:
 * [[FloatFFD]] <sup>128K</sup> &nbsp;:bus:
 * [[Floating Spy]] &nbsp;:bus:
+* [[Frame]]
+* [[Frame Test]]
 * [[Fusetest]]
+* [[IM0 2]]
+* [[INT Test]]
 * [[IO Contend]] &nbsp;:vertical_traffic_light:
 * [[IR Contention]] <sup>48K</sup> &nbsp;:vertical_traffic_light: :snowman_with_snow:
 * [[Issue 2-3]] <sup>48K</sup>
