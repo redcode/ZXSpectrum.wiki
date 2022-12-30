@@ -51,6 +51,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Snow48]] &nbsp;:snowman_with_snow:
 * [[Tape Edge]]
 * [[Tape Test]]
+* [[Test ULAs]]
 * [[Time to First INT]] &nbsp;[:octocat:](https://gist.github.com/ped7g/30a497eda02d3c221eea0b54cf82a721)
 * [[Timing Test]]
 * [[TSTP3]] &nbsp;[:earth_africa:](http://www.formauri.es/personal/pgimeno/spec/spec.html)
