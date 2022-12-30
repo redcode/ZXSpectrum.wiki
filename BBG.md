@@ -1,4 +1,4 @@
-**Author:** Gimeno Putnik, Pera  
+**Author:** Putnik, Pera  
 **Release date:** 2005-11  
 **Links:** [Website](https://web.archive.org/web/20051128175944/http://www.ppest.org:80/zx/zxse.php)  
 **Download:**
