@@ -21,6 +21,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Float48K]] <sup>48K</sup> &nbsp;:bus:
 * [[FloatFFD]] <sup>128K</sup> &nbsp;:bus:
 * [[Floating Spy]] &nbsp;:bus:
+* [[FPGA48]]
 * [[Frame]]
 * [[Frame Test]]
 * [[Fusetest]]
@@ -42,6 +43,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Prefixes]]
 * [[RST 38h]]
 * [[Screen Time]]
+* [[Scroll2017]]
 * [[Snap Test]]
 * [[Snow]] &nbsp;:snowman_with_snow:
 * [[Snow48]] &nbsp;:snowman_with_snow:
@@ -54,6 +56,8 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[ULA Test 2]]
 * [[ULA Test 3]]
 * [[ULA48+]]
+* [[ULA128]]
+* [[ULA128+3]]
 * [[Z80 Test Program]] &nbsp;:star:
 * [[ZX Spectrum Timing Tests - 48K|ZX Spectrum Timing Tests 48K]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light: :bus: [:earth_africa:](https://www.zxspectrum4.net/op_timing.php)
 * [[ZX Spectrum Timing Tests - 128K|ZX Spectrum Timing Tests 128K]] <sup>128K</sup> &nbsp;:star: :vertical_traffic_light: [:earth_africa:](https://www.zxspectrum4.net/op_timing.php)
