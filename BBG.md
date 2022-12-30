@@ -1,6 +1,8 @@
 **Author:** Putnik, Pera  
 **Release date:** 2005-11  
-**Links:** [Website](https://web.archive.org/web/20051128175944/http://www.ppest.org:80/zx/zxse.php)  
+**Links:**
+[Website (old)](https://web.archive.org/web/20051128175944/http://www.ppest.org:80/zx/zxse.php),
+[Website](https://zx48.8bitchip.info/zxse.php)  
 **Download:**
 [zip](https://zxe.io/depot/software/ZX%20Spectrum/BBG%20%282005-11%29%28Putnik,%20Pera%29%5B%21%5D.zip)
 <sub><sup>(hosted)</sup></sub> -
