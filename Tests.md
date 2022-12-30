@@ -10,7 +10,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 | :octocat: | GitHub repo or Gist link |
 | :earth_africa: | Website link |
 
-* [[+2A/+3 Floating Bus Test]] &nbsp;:bus:
+* [[+2A/+3 Floating Bus Test]] <sup>+2A/+3</sup> &nbsp;:bus:
 * [[48K NEC Contention Test Suite]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light:
 * [[Border Time]]
 * [[Bright Miner]]
