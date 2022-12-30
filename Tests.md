@@ -54,8 +54,8 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[ULA Test 2]]
 * [[ULA Test 3]]
 * [[Z80 Test Program]] &nbsp;:star:
-* [[ZX Spectrum Timing Tests 48K|]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light: :bus: [:earth_africa:](https://www.zxspectrum4.net/op_timing.php)
-* [[ZX Spectrum Timing Tests 128K|]] <sup>128K</sup> &nbsp;:star: :vertical_traffic_light: [:earth_africa:](https://www.zxspectrum4.net/op_timing.php)
+* [[ZX Spectrum Timing Tests - 48K|ZX Spectrum Timing Tests 48K]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light: :bus: [:earth_africa:](https://www.zxspectrum4.net/op_timing.php)
+* [[ZX Spectrum Timing Tests - 128K|ZX Spectrum Timing Tests 128K]] <sup>128K</sup> &nbsp;:star: :vertical_traffic_light: [:earth_africa:](https://www.zxspectrum4.net/op_timing.php)
 * [[ZX Tests 3]]
 
 The following test programs do not work. They are prototypes and are only included in the wiki for historical and preservation reasons:
