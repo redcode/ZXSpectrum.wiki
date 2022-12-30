@@ -13,7 +13,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[48K NEC Contention Test Suite]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light:
 * [[Border Time]]
 * [[DRAMfade]]
-* [[Errors]]
+* [[Errors]] &nbsp;[:earth_africa:](http://www.formauri.es/personal/pgimeno/spec/spec.html)
 * [[EX]] <sup>48K</sup>
 * [[Float128K]] <sup>128K</sup> &nbsp;:bus:
 * [[Float48K]] <sup>48K</sup> &nbsp;:bus:
@@ -43,7 +43,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Tape Test]]
 * [[Time to First INT]] &nbsp;[:octocat:](https://gist.github.com/ped7g/30a497eda02d3c221eea0b54cf82a721)
 * [[Timing Test]]
-* [[TSTP3]]
+* [[TSTP3]] &nbsp;[:earth_africa:](http://www.formauri.es/personal/pgimeno/spec/spec.html)
 * [[ULA Snow Crash]] &nbsp;:snowman_with_snow:
 * [[ULA Test 2]]
 * [[ULA Test 3]]
