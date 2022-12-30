@@ -12,6 +12,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 
 * [[48K NEC Contention Test Suite]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light:
 * [[Border Time]]
+* [[Bright Miner]]
 * [[Contention]]
 * [[Crap 1]]
 * [[DRAMfade]]
