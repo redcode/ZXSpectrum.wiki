@@ -5,7 +5,7 @@
 [tap](https://zxe.io/depot/software/ZX%20Spectrum/Tape%20Test%20%282009-08-08%29%28Woodmass,%20Mark%29%5B%21%5D.tap)
 <sub><sup>(hosted)</sup></sub> -
 ~~[tap](http://homepage.ntlworld.com/e.tinney/tapetest.tap)~~
-<sub><sup>(original URL)</sup></sub>
+<sub><sup>(original URL)</sup></sub> -
 [zip](https://cdn.discordapp.com/attachments/689220116801650811/999657599400153088/tapetest.zip)
 <sub><sup>(Discord post)</sup></sub>
 
