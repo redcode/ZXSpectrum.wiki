@@ -29,7 +29,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Frame]] <sup>48K</sup>
 * [[Frame Test]]
 * [[Fusetest]]
-* [[IM0-2]]
+* [[IM0-2]] <sup>48K</sup>
 * [[InFF]]
 * [[INT Tester]]
 * [[IO Contend]] &nbsp;:vertical_traffic_light:
