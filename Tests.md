@@ -41,6 +41,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[LDIR/LDDR]] <sup>48K</sup> &nbsp;:vertical_traffic_light:
 * [[Micromira Electrónica]]
 * [[Minfo]]
+* [[Multicolor]]
 * [[Out48K]]
 * [[OUTI Time]] <sup>128K</sup>
 * [[OTIR/OTDR]] <sup>48K</sup> &nbsp;:vertical_traffic_light:
