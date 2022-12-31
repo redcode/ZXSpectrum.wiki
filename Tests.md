@@ -26,7 +26,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[FloatFFD]] <sup>128K</sup> &nbsp;:bus:
 * [[Floating Spy]] &nbsp;:bus:
 * [[FPGA48]]
-* [[Frame]]
+* [[Frame]] <sup>48K</sup>
 * [[Frame Test]]
 * [[Fusetest]]
 * [[IM0-2]]
