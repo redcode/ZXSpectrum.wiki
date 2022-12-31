@@ -1,5 +1,5 @@
 **Author:** Woodmass, Mark  
-**Date:** 2010-03-12 <sup>_(unreleased, provided by the author)_</sup>  
+**Release date:** 2010-03-12 <sup>_(unreleased, provided by the author)_</sup>  
 **Links:**
 [Discord post 1](https://discord.com/channels/654774470652723220/689220116801650811/888855263380135977),
 [Discord post 2](https://discord.com/channels/654774470652723220/689220116801650811/888856312618835989)  

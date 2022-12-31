@@ -1,5 +1,5 @@
 **Author:** Woodmass, Mark  
-**Date:** 2021-09-18  
+**Release date:** 2021-09-18  
 **Links:** [Discord post](https://discord.com/channels/654774470652723220/689220116801650811/888875439005769749)  
 **Download:**
 [z80](https://zxe.io/depot/software/ZX%20Spectrum/Issue%202-3%20%28BASIC%29%20%282021-09-18%29%28Woodmass,%20Mark%29%5B%21%5D.z80)
