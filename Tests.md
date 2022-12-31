@@ -15,7 +15,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[BBG]] &nbsp;[:earth_africa:](https://zx48.8bitchip.info/zxse.php)
 * [[Border Time]]
 * [[Bright Miner]]
-* [[Contention]]
+* [[Contention]] &nbsp;:vertical_traffic_light:
 * [[Crap 1]]
 * [[DRAMfade]]
 * [[Errors]] &nbsp;[:earth_africa:](http://www.formauri.es/personal/pgimeno/spec/spec.html)
