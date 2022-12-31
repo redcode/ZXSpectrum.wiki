@@ -10,7 +10,7 @@
 		<td>2005-03-11</td>
 		<td><a href="https://worldofspectrum.org/forums/discussion/comment/67865/#Comment_67865">Forum post</a></td>
 		<td>
-			<strike><a href="http://homepage.ntlworld.com/mark.woodmass/Contention.tzx">zip</a></strike>
+			<strike><a href="http://homepage.ntlworld.com/mark.woodmass/Contention.tzx">tzx</a></strike>
 			<sub><sup>(original URL)</sup></sub>
 		</td>
 	</tr>
