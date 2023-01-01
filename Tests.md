@@ -16,7 +16,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Border Time]]
 * [[Bright Miner]]
 * [[Contention]] &nbsp;:vertical_traffic_light:
-* [[Crap1]]
+* [[Crap1]] <sup>48K</sup>
 * [[DRAMfade]]
 * [[Errors]] &nbsp;[:earth_africa:](http://www.formauri.es/personal/pgimeno/spec/spec.html)
 * [[EX]] <sup>48K</sup>
