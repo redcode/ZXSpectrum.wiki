@@ -10,5 +10,3 @@
 ## Description
 
 Press SPACE to advance cycle count. Border hits paper area on cycle 14334 on Spectrum 48K with early timings.
-
-## Expected results
