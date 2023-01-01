@@ -19,8 +19,8 @@
 		<td align="center"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Micromira%20Electr%C3%B3nica%20%281987%29%28Rojo%20Bustos,%20Juan%20%C3%81ngel%29%20-%20Barras%202.gif"></td>
 	</tr>
 	<tr>
-		<td align="center"><code>Rutina de Ajuste</code></td>
-		<td align="center"><code>Damero</code></td>
+		<td align="center">Rutina de Ajuste</td>
+		<td align="center">Damero</td>
 	</tr>
 	<tr>
 		<td align="center"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Micromira%20Electr%C3%B3nica%20%281987%29%28Rojo%20Bustos,%20Juan%20%C3%81ngel%29%20-%20Rutina%20de%20Ajuste.gif"></td>
