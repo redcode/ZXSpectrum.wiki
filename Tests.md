@@ -40,7 +40,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[KeyJoyTest]] &nbsp;:joystick:
 * [[Latency]]
 * [[LDIR-LDDR]] <sup>48K</sup> &nbsp;:vertical_traffic_light:
-* [[Micromira Electrónica]]
+* [[Micromira Electrónica]] <sup>48K</sup>
 * [[Minfo]]
 * [[Multicolor]]
 * [[Out48K]]
