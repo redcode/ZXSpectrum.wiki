@@ -9,6 +9,10 @@
 
 ## Description
 
+The test checks the period how many t-states ULA holds interrupt pin low ([it must be exactly 32 t-states](https://worldofspectrum.org/faq/reference/z80reference.htm#Interrupts)).
+
+Note -- the test works on early timings only.
+
 ## Expected results
 
 ![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Frame%20%28200x%29%28Woodmass,%20Mark%29.gif)
