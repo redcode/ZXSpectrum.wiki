@@ -14,7 +14,7 @@
 * Spectaculator
 * Spectramine
 * Spud
-* Swan
+* Swan &nbsp;[:octocat:](https://github.com/zoran-vucenovic/swan)
 * UnrealSpeccy
 * vbSpec
 * Z80Stealth
