@@ -7,9 +7,9 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 | :bus: | [[Floating bus]] |
 | :snowman_with_snow: | [[Snow effect]] |
 | :joystick: | Input |
+| :tv: | Video artifacts |
 | :octocat: | GitHub repo or Gist link |
 | :earth_africa: | Website link |
-| :tv: | Video artifacts |
 
 * [+2A/+3 Floating Bus Test](-2A--3-Floating-Bus-Test) <sup>+2A/+3</sup> &nbsp;:bus:
 * [[48K NEC Contention Test Suite]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light:
