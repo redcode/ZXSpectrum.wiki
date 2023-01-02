@@ -65,7 +65,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[ULA Snow Crash]] &nbsp;:snowman_with_snow:
 * [[ULA Test 2]]
 * [[ULA Test 3]]
-* [[ULA48+]]
+* [[ULA48+]] <sup>48K</sup>
 * [[ULA128]]
 * [[ULA128+3]]
 * [[Z80 Test Program]] &nbsp;:star:
