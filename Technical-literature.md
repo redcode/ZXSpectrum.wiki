@@ -12,6 +12,7 @@
 | Title | Edition | Date | Author | Download |
 | --- | --- | --- | --- | --- |
 | DISCiPLE/+D Technical Guide                                                         | revision 8c  | 2004-01-30 | Ramsoft          | [txt](https://zxe.io/depot/documents/DISCiPLE-+D%20Technical%20Guide%20rev8c%20%282004-01-30%29%28Ramsoft%29%28en%29%5B%21%5D.txt) |
+| No$ Sinclair ZX Docs                                                                |              | 2012       | Korth, Martin    | [txt](https://zxe.io/depot/documents/No%24%20Sinclair%20ZX%20Docs%20%282012%29%28Korth,%20Martin%29%28en%29%5B%21%5D.txt) |
 | Ramsoft RealSpectrum: HDF 1.0 File Format Specification                             | revision 0.3 | 2001-02-20 | Ramsoft          | [txt](https://zxe.io/depot/documents/Ramsoft%20RealSpectrum%20-%20HDF%201.0%20File%20Format%20Specification%20rev0.3%20%282001-02-20%29%28Ramsoft%29%28en%29%5B%21%5D.txt) |
 | Sinclair ZX Spectrum FAQ                                                            | v.2.6b       | 1995-07-11 | Fayzullin, Marat | [txt](https://zxe.io/depot/documents/Sinclair%20ZX%20Spectrum%20FAQ%20v2.6b%20%281995-07-11%29%28Fayzullin,%20Marat%29%28en%29%5B%21%5D.txt) |
 | ZX Spectrum Loaders Guide, The - Volume 1: The ZX Spectrum Normal Speed Tape-Loader |              | 1997-09-12 | Ramsoft          | [txt](https://zxe.io/depot/documents/ZX%20Spectrum%20Loaders%20Guide%2C%20The%20-%20Volume%201%20-%20The%20ZX%20Spectrum%20Normal%20Speed%20Tape-Loader%20%281997-09-12%29%28Ramsoft%29%28en%29%5B%21%5D.txt) |
