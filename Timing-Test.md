@@ -1,4 +1,4 @@
-**Author:** Rak, Patrik  
+**Author:** Rak, Patrik
 
 <table>
 	<tr>
