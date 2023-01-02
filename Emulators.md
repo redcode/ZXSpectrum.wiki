@@ -1,9 +1,11 @@
+* #CSpect
 * EightyOne
 * EmuZWin
 * ES.pectrum
 * Fuse
-* JSpeccy
 * InkSpector
+* JSpeccy
+* LnxSpectrum
 * RealSpectrum
 * Retro Virtual Machine
 * SoftSpectrum 48
@@ -19,4 +21,5 @@
 * Zero
 * ZEsarUX
 * ZX Spin
+* ZXSEC
 * Xpeccy
