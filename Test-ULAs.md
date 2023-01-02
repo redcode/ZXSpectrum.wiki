@@ -12,7 +12,7 @@
 		<td>2021-09-25</td>
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/891395140730634272">Discord post</a></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Test%20ULAs%20%%282021-09-25%29%28Nicolás-González,%20C%C3%A9sar%29%5B%21%5D.zip">zip</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Test%20ULAs%20%282021-09-25%29%28Nicolás-González,%20C%C3%A9sar%29%5B%21%5D.zip">zip</a>
 			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/891395140512518194/testulas-20210925-1657.zip">zip</a>
 			<sub><sup>(Discord post)</sup></sub>
