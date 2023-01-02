@@ -33,12 +33,14 @@
 
 ## Description
 
+The "beta" version tzx file is for 128K Spectrum (the screenshot "beta"), and "final" version tzx contains two tests -- first test for 48K (screenshot "final" shown below), and then tzx continues with 128K version of the test.
+
 ## Expected results
 
 <table>
 	<tr>
-		<td>final version</td>
-		<td>beta</td>
+		<td>final version (48K)</td>
+		<td>beta (128K)</td>
 	</tr>
 	<tr>
 		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Test%20ULAs%20%282021-09-25%29%28Nicolás-González,%20C%C3%A9sar%29.gif"></td>
