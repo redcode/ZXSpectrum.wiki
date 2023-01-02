@@ -2,6 +2,7 @@ Welcome to the ZXSpectrum wiki!
 
 ### Software topics
 
+* [[Emulators]]
 * [[Tape loaders]]
 * [[Tests]]
 
