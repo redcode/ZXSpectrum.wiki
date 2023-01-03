@@ -1,6 +1,6 @@
 **Author:** Woodmass, Mark  
 **Release date:** 2008-11-14  
-**Links:** [Forum post](https://worldofspectrum.org/forums/discussion/comment/315352/#Comment_315352)  
+**Links:** [Forum post](https://worldofspectrum.org/forums/discussion/comment/315352/#Comment_315352), [Discord post](https://discord.com/channels/654774470652723220/689220116801650811/1059604713403842581)  
 **Download:**
 [tap](https://zxe.io/depot/software/ZX%20Spectrum/Bright%20Miner%20%282008-11-14%29%28Woodmass,%20Mark%29%5B%21%5D.tap)
 <sub><sup>(hosted)</sup></sub> -
