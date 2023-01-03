@@ -24,7 +24,7 @@ This program generates all possible errors. Here are a few notes:
 	* N Statement lost  (this has to be caused totally by the user)
 	* R Tape loading error  (This can't be caused by the program, obviously, and is generated using POKE 23610,26)
 
-* The following are not actually errors but there are strings for them, and are generated using POKE 23610,errorcode:
+* The following are not actually errors but there are strings for them, and are generated using `POKE 23610,errorcode`:
 
 	* S ,
 	* T (C) 1982 Sinclair Research Ltd
