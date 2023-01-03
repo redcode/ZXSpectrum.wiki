@@ -9,4 +9,4 @@
 
 ## Description
 
-This program was used by Pedro Gimeno to analyze the behaviour of the +2A/+3, and by James McKay used to analyze the behaviour of the 128K/+2.
+This program was used by Pedro Gimeno to analyze the behaviour of the +2A/+3, and by James McKay to analyze the behaviour of the 128K/+2.
