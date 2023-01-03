@@ -13,7 +13,7 @@ This program generates all possible errors. Here are a few notes:
 
 * Error 8 is provoked using a hack, since there's no 'wrong' code that produces it in absence of I/F I. Basically, it makes the input routine for the 's' channel (Screen) point to an end-of-file routine. Note that the hack is not reversible. (See also the note about Error J in 128K mode below).
 
-	Also, there's something special about Error 8, in the sense that I couldn't avoid the K cursor being shown after the error message. That's a Speccy bug, in fact, also shown when you cause Error J by entering e.g. INPUT #3;a$
+	Also, there's something special about Error 8, in the sense that I couldn't avoid the K cursor being shown after the error message. That's a Speccy bug, in fact, also shown when you cause Error J by entering e.g. `INPUT #3;a$`.
 
 * The following errors need the user's assistance to be shown:
 
@@ -31,7 +31,7 @@ This program generates all possible errors. Here are a few notes:
 
 * Error "O Invalid stream" trusts channel 15 not being open.
 
-* Error "G No room for line" uses the system variables RAMTOP and VARS to find out how much memory is available and fill most of it before asking the user to enter the line required to generate the error.
+* Error "G No room for line" uses the system variables [`RAMTOP`](https://skoolkid.github.io/rom/asm/5CB2.html) and [`VARS`](https://skoolkid.github.io/rom/asm/5C4B.html) to find out how much memory is available and fill most of it before asking the user to enter the line required to generate the error.
 
 * Error F (Invalid File Name) is not produced with Interface I. I know little about I/F I so I couldn't figure out how to produce it in both cases (with and without I/F I).
 
