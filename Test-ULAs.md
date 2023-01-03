@@ -1,4 +1,4 @@
-**Author:** Rak, Nicolás-González, César
+**Author:** Nicolás-González, César
 
 <table>
 	<tr>
