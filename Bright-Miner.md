@@ -2,5 +2,11 @@
 **Release date:**  
 **Links:** [Forum post](https://worldofspectrum.org/forums/discussion/comment/315352/#Comment_315352)  
 **Download:**
+[tap](https://zxe.io/depot/software/ZX%20Spectrum/Bright%20Miner%20%282008-11-14%29%28Woodmass,%20Mark%29%5B%21%5D.tap)
+<sub><sup>(hosted)</sup></sub> -
 ~~[tap](http://homepage.ntlworld.com/e.tinney/brightminer.tap)~~
 <sub><sup>(original URL)</sup></sub>
+[zip](https://cdn.discordapp.com/attachments/689220116801650811/1059604713290604545/brightminer.zip)
+<sub><sup>(Discord post)</sup></sub>
+
+## Description
