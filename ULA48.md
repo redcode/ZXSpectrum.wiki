@@ -1,0 +1,14 @@
+**Author:** azesmbog  
+**Release date:** 2012-10-06 <sup>_(provided by the author)_</sup>  
+**Links:** [Discord post](https://discord.com/channels/654774470652723220/689220116801650811/887414388171100170)  
+**Download:**
+[tap](https://zxe.io/depot/software/ZX%20Spectrum/ULA48+%20%282012-10-06%29%28azesmbog%29%5B%21%5D.tap)
+<sub><sup>(hosted)</sup></sub> -
+[zip](https://cdn.discordapp.com/attachments/689220116801650811/887414388024291348/128.zip)
+<sub><sup>(Discord post)</sup></sub>
+
+## Description
+
+## Expected results
+
+![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/ULA48+%20%282012-10-06%29%28azesmbog%29.gif)
