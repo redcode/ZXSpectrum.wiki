@@ -26,7 +26,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Float128K]] <sup>128K</sup> &nbsp;:bus:
 * [[Float48K]] <sup>48K</sup> &nbsp;:bus:
 * [[FloatFFD]] <sup>128K</sup> &nbsp;:bus:
-* [[Floating Spy]] &nbsp;:bus:
+* [[Floating Spy]] &nbsp;:star: :bus:
 * [[FPGA48]]
 * [[Frame]] <sup>48K</sup>
 * [[Frame Test]]
@@ -67,9 +67,9 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[ULA Snow Crash]] &nbsp;:snowman_with_snow:
 * [[ULA Test 2]]
 * [[ULA Test 3]]
-* [[ULA48+|ULA48]] <sup>48K</sup>
-* [[ULA128]] <sup>128K</sup>
-* [[ULA128+3]] <sup>+2A/+3</sup>
+* [[ULA48+|ULA48]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light:
+* [[ULA128]] <sup>128K</sup> &nbsp;:star: :vertical_traffic_light:
+* [[ULA128+3]] <sup>+2A/+3</sup> &nbsp;:star: :vertical_traffic_light:
 * [[Z80 Test Program]] &nbsp;:star:
 * [[ZX Spectrum Timing Tests - 48K|ZX Spectrum Timing Tests 48K]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light: :bus: [:earth_africa:](https://www.zxspectrum4.net/op_timing.php)
 * [[ZX Spectrum Timing Tests - 128K|ZX Spectrum Timing Tests 128K]] <sup>128K</sup> &nbsp;:star: :vertical_traffic_light: [:earth_africa:](https://www.zxspectrum4.net/op_timing.php)
