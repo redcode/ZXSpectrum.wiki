@@ -54,7 +54,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Prefixes]]
 * [[RST 38h]]
 * [[Screen Time]]
-* [[Scroll2017]] <sup>128K</sup>
+* [[Scroll2017]] <sup>128K</sup> &nbsp;:black_square_button:
 * [[Snap Test]]
 * [[Snow]] &nbsp;:snowman_with_snow:
 * [[Snow48]] &nbsp;:snowman_with_snow:
