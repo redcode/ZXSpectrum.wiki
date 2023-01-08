@@ -6,6 +6,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 | :vertical_traffic_light: | Memory and I/O contention |
 | :bus: | [[Floating bus]] |
 | :snowman_with_snow: | [[Snow effect]] |
+| :black_square_button: | NMOS/CMOS differences |
 | :joystick: | Input |
 | :tv: | Video artifacts |
 | :octocat: | GitHub repo or Gist link |
@@ -35,7 +36,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[InFF]]
 * [[INT Tester]]
 * [[IO Contend]] &nbsp;:vertical_traffic_light:
-* [[IR Contention]] <sup>48K</sup> &nbsp;:vertical_traffic_light: :snowman_with_snow:
+* [[IR Contention]] <sup>48K</sup> &nbsp;:vertical_traffic_light: :snowman_with_snow: :black_square_button:
 * [[Issue 2-3]] <sup>48K</sup>
 * [[Issue 2-3 (BASIC)]] <sup>48K</sup>
 * [[Keyboard]] &nbsp;:joystick:
@@ -67,9 +68,9 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[ULA Snow Crash]] &nbsp;:snowman_with_snow:
 * [[ULA Test 2]]
 * [[ULA Test 3]]
-* [[ULA48+|ULA48]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light:
-* [[ULA128]] <sup>128K</sup> &nbsp;:star: :vertical_traffic_light:
-* [[ULA128+3]] <sup>+2A/+3</sup> &nbsp;:star: :vertical_traffic_light:
+* [[ULA48+|ULA48]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light: :black_square_button:
+* [[ULA128]] <sup>128K</sup> &nbsp;:star: :vertical_traffic_light: :black_square_button:
+* [[ULA128+3]] <sup>+2A/+3</sup> &nbsp;:star: :vertical_traffic_light: :black_square_button:
 * [[Z80 Test Program]] &nbsp;:star:
 * [[ZX Spectrum Timing Tests - 48K|ZX Spectrum Timing Tests 48K]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light: :bus: [:earth_africa:](https://www.zxspectrum4.net/op_timing.php)
 * [[ZX Spectrum Timing Tests - 128K|ZX Spectrum Timing Tests 128K]] <sup>128K</sup> &nbsp;:star: :vertical_traffic_light: [:earth_africa:](https://www.zxspectrum4.net/op_timing.php)
