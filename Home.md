@@ -1,5 +1,7 @@
 Welcome to the ZXSpectrum wiki!
 
+![ZX Spectrum](https://user-images.githubusercontent.com/355282/211502528-fe94d0b7-7e57-4e07-840b-81d2622377b2.gif)
+
 ### Software topics
 
 * [[Emulators]]
