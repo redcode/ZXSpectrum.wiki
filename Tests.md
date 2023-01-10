@@ -62,6 +62,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Tact Meter]]
 * [[Tape Edge]]
 * [[Tape Test]]
+* [[Test de Detección de Emulador]]
 * [[Test SAA]]
 * [[Test ULAs]]
 * [[Time to First INT]] &nbsp;[:octocat:](https://gist.github.com/ped7g/30a497eda02d3c221eea0b54cf82a721)
