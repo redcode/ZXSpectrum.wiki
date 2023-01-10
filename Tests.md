@@ -58,6 +58,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Snap Test]]
 * [[Snow]] &nbsp;:snowman_with_snow:
 * [[Snow48]] &nbsp;:snowman_with_snow:
+* [[Tact Meter]]
 * [[Tape Edge]]
 * [[Tape Test]]
 * [[Test SAA]]
