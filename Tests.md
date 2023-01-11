@@ -66,6 +66,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Test de Detección de Emulador]]
 * [[Test INT]]
 * [[Test SAA]]
+* [[Test Takts of INT]]
 * [[Test ULAs]]
 * [[Time to First INT]] &nbsp;[:octocat:](https://gist.github.com/ped7g/30a497eda02d3c221eea0b54cf82a721)
 * [[Timing Test]]
