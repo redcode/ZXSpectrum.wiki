@@ -59,6 +59,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[RST 38h]]
 * [[Screen Time]]
 * [[Scroll2017]] <sup>128K</sup> &nbsp;:black_square_button:
+* [[SD Exerciser]]
 * [[Snap Test]]
 * [[Snow]] &nbsp;:snowman_with_snow:
 * [[Snow48]] &nbsp;:snowman_with_snow:
@@ -79,6 +80,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[ULA48+|ULA48]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light: :black_square_button:
 * [[ULA128]] <sup>128K</sup> &nbsp;:star: :vertical_traffic_light: :black_square_button:
 * [[ULA128+3]] <sup>+2A/+3</sup> &nbsp;:star: :vertical_traffic_light: :black_square_button:
+* [[Z80 Speed]]
 * [[Z80 Test Program]] &nbsp;:star:
 * [[ZX FPS Counter]] &nbsp;[:octocat:](https://github.com/ref-xx/zx_fps_counter)
 * [[ZX Spectrum Timing Tests - 48K|ZX Spectrum Timing Tests 48K]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light: :bus: [:earth_africa:](https://www.zxspectrum4.net/op_timing.php)
