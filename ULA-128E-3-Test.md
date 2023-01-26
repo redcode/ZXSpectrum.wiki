@@ -10,7 +10,7 @@
 		<td>2012-10-10 <sup><i>(provided by the author)</i></sup></td>
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/887417983926939709">Discord post</a></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/ULA128+3%20%282012-10-10%29%28azesmbog%29%5B%21%5D.tap">tap</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/ULA%20128E%20+3%20Test%20%282012-10-10%29%28azesmbog%29%5B%21%5D.tap">tap</a>
 			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/887417983377506355/ula1283.zip">zip</a>
 			<sub><sup>(Discord post)</sup></sub>
@@ -20,7 +20,7 @@
 		<td>2012-10-07 <sup><i>(provided by the author)</i></sup></td>
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/887414388171100170">Discord post</a></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/ULA128+3%20%282012-10-07%29%28azesmbog%29%5B%21%5D.tap">tap</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/ULA%20128E%20+3%20Test%20%282012-10-07%29%28azesmbog%29%5B%21%5D.tap">tap</a>
 			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/887414388024291348/128.zip">zip</a>
 			<sub><sup>(Discord post)</sup></sub>
