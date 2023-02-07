@@ -1,7 +1,7 @@
 * Ameba
 * Bacteria
 * CBSpeccy
-* #CSpect
+* #CSpect &nbsp;[:earth_africa:](http://dailly.blogspot.com)
 * EightyOne
 * EmuZWin
 * ES.pectrum &nbsp;[:earth_africa:](https://www.habisoft.com/espectrum)
