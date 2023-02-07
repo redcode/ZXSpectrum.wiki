@@ -1,0 +1,10 @@
+* https://sinclair.wiki.zxnet.co.uk/wiki
+* https://speccy.org
+* https://speccy4ever.speccy.org
+* https://spectrumcomputing.co.uk
+* https://zxart.ee
+* https://worldofspectrum.net
+* https://worldofspectrum.org
+* https://zxaaa.net
+* https://zx-pk.ru
+* https://zxpress.ru
