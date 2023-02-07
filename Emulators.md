@@ -16,7 +16,7 @@
 * Spud
 * Swan &nbsp;[:octocat:](https://github.com/zoran-vucenovic/swan)
 * UnrealSpeccy
-* vbSpec
+* vbSpec &nbsp;[:earth_africa:](http://freestuff.grok.co.uk/vbspec)
 * Z80Stealth
 * Zero
 * ZEsarUX
