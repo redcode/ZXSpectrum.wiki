@@ -10,7 +10,7 @@
 * JASPE
 * JPP
 * JSpeccy
-* LnxSpectrum
+* LnxSpectrum &nbsp;[:earth_africa:](https://www.ilnx.cz/lnxsp)
 * Nuclear ZX
 * NUTRIA
 * Qaop &nbsp;[:earth_africa:](http://torinak.com/qaop)
