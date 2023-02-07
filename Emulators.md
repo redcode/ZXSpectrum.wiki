@@ -1,5 +1,6 @@
 * Ameba
 * Bacteria
+* CBSpeccy
 * #CSpect
 * EightyOne
 * EmuZWin
@@ -29,9 +30,9 @@
 * Spectramine
 * Spectre
 * SpectrEm
-* Spectrum / VGASpec &nbsp;[:earth_africa:](formauri.es/personal/pgimeno/spec/spec.html)
+* Spectrum / VGASpec &nbsp;[:earth_africa:](http://formauri.es/personal/pgimeno/spec/spec.html)
 * Spectrum 48K Emulator
-* Spectrum Emulator, The
+* Spectrum Emulator, The &nbsp;[:earth_africa:](https://web.archive.org/web/20100104141038/http://code.google.com/p/specem/)
 * Spud
 * Swan &nbsp;[:octocat:](https://github.com/zoran-vucenovic/swan)
 * UnrealSpeccy
