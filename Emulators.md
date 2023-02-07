@@ -1,7 +1,7 @@
 * #CSpect
 * EightyOne
 * EmuZWin
-* ES.pectrum
+* ES.pectrum &nbsp;[:earth_africa:](https://www.habisoft.com/espectrum)
 * Fuse
 * InkSpector
 * JSpeccy
