@@ -9,13 +9,14 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 | :black_square_button: | NMOS/CMOS differences |
 | :joystick: | Input |
 | :tv: | Video artifacts |
+| :sound: | Sound |
 | :octocat: | GitHub repo or Gist link |
 | :earth_africa: | Website link |
 
 * [[+2A/+3 Floating Bus Test|2A 3 Floating Bus Test]] <sup>+2A/+3</sup> &nbsp;:bus:
 * [[48K NEC Contention Test Suite]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light:
-* [[AMP16K]]
-* [[AYtest]]
+* [[AMP16K]] &nbsp;:sound:
+* [[AYtest]] &nbsp;:sound:
 * [[BASIC Border]]
 * [[BBG]] &nbsp;[:earth_africa:](https://zx48.8bitchip.info/zxse.php)
 * [[Border Time]]
@@ -70,7 +71,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Tape Test]]
 * [[Test de Detección de Emulador]]
 * [[Test INT]]
-* [[Test SAA]]
+* [[Test SAA]] &nbsp;:sound:
 * [[Test Takts of INT]]
 * [[Test ULAs]]
 * [[Time to First INT]] &nbsp;[:octocat:](https://gist.github.com/ped7g/30a497eda02d3c221eea0b54cf82a721)
