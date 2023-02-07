@@ -22,4 +22,5 @@
 * ZEsarUX
 * ZX Spin
 * ZXSEC
+* zxsp
 * Xpeccy
