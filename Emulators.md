@@ -21,6 +21,7 @@
 * Zero
 * ZEsarUX
 * ZX Spin
+* ZXDS &nbsp;[:earth_africa:](http://zxds.raxoft.cz)
 * ZXSEC
 * zxsp
 * Xpeccy
