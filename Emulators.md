@@ -18,7 +18,7 @@
 * R80
 * RealSpectrum
 * Retro Virtual Machine &nbsp;[:earth_africa:](https://www.retrovirtualmachine.org)
-* SINCLAIR
+* SINCLAIR &nbsp;[:earth_africa:](http://www.ugr.es/~pedrom/sinclair.htm)
 * SoftSpectrum 48
 * SPEC
 * Spec 32
