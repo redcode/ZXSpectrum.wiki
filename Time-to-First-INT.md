@@ -1,3 +1,5 @@
+![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Time%20to%20First%20INT%20%282022-08-23%29%28Helcmanovsky%2C%20Peter%29.gif)
+
 **Author:** Helcmanovsky, Peter  
 **Release date:** 2022-08-23  
 **License:** MIT  
