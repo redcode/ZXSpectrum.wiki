@@ -3,6 +3,7 @@
 * https://speccy4ever.speccy.org
 * https://spectrumcomputing.co.uk
 * https://tzxvault.org
+* https://vtrd.in
 * https://worldofspectrum.net
 * https://worldofspectrum.org
 * https://zxaaa.net
