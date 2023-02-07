@@ -1,30 +1,53 @@
+* Ameba
+* Bacteria
 * #CSpect
 * EightyOne
 * EmuZWin
 * ES.pectrum &nbsp;[:earth_africa:](https://www.habisoft.com/espectrum)
+* Finspe
 * Fuse &nbsp;[:earth_africa:](https://fuse-emulator.sourceforge.net)
 * InkSpector &nbsp;[:earth_africa:](http://www.inkland.org.uk/inkspector)
+* JASPE
+* JPP
 * JSpeccy
 * LnxSpectrum
+* Nuclear ZX
+* NUTRIA
 * Qaop &nbsp;[:earth_africa:](http://torinak.com/qaop)
+* R80
 * RealSpectrum
 * Retro Virtual Machine &nbsp;[:earth_africa:](https://www.retrovirtualmachine.org)
+* SINCLAIR
 * SoftSpectrum 48
+* SPEC
+* Spec 32
+* Spec256
 * Speccy
 * SpecEmu
 * SpecIde &nbsp;[:octocat:](https://github.com/MartianGirl/SpecIde)
 * Spectaculator &nbsp;[:earth_africa:](https://spectaculator.com)
 * Spectramine
+* Spectre
+* SpectrEm
+* Spectrum / VGASpec
+* Spectrum 48K Emulator
+* Spectrum Emulator, The
 * Spud
 * Swan &nbsp;[:octocat:](https://github.com/zoran-vucenovic/swan)
 * UnrealSpeccy
 * vbSpec &nbsp;[:earth_africa:](http://freestuff.grok.co.uk/vbspec)
+* Warajevo
+* X128
 * Xpeccy
+* YaSE
 * Z80Stealth
 * Zero &nbsp;[:octocat:](https://github.com/ArjunNair/Zero-Emulator) [:earth_africa:](https://arjunnair.in/projects/zero-zx-spectrum-emulator)
 * ZEsarUX &nbsp;[:octocat:](https://github.com/chernandezba/zesarux)
 * ZX Spectrum 4 .net &nbsp;[:earth_africa:](https://zxspectrum4.net)
+* ZX Spectrum-Emulator
 * ZX Spin
+* ZX-JAM
 * ZXDS &nbsp;[:earth_africa:](http://zxds.raxoft.cz)
 * ZXSEC &nbsp;[:earth_africa:](http://cngsoft.no-ip.org/cpcec.htm)
 * zxsp
+* ZXSpectr
