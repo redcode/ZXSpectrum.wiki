@@ -6,6 +6,7 @@
 * InkSpector &nbsp;[:earth_africa:](http://www.inkland.org.uk/inkspector)
 * JSpeccy
 * LnxSpectrum
+* Qaop &nbsp;[:earth_africa:](http://torinak.com/qaop)
 * RealSpectrum
 * Retro Virtual Machine &nbsp;[:earth_africa:](https://www.retrovirtualmachine.org)
 * SoftSpectrum 48
