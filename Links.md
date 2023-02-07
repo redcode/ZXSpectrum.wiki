@@ -1,4 +1,4 @@
-* http://opensourcezx.untergrund.net/
+* http://opensourcezx.untergrund.net
 * https://sinclair.wiki.zxnet.co.uk/wiki
 * https://speccy.org
 * https://speccy4ever.speccy.org
