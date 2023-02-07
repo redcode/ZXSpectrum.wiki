@@ -47,6 +47,7 @@
 * ZX Spectrum-Emulator
 * ZX Spin
 * ZX-JAM
+* zx32 &nbsp;[:earth_africa:](https://web.archive.org/web/20091018195345/http://geocities.com/SiliconValley/Bay/9932/)
 * ZXDS &nbsp;[:earth_africa:](http://zxds.raxoft.cz)
 * ZXSEC &nbsp;[:earth_africa:](http://cngsoft.no-ip.org/cpcec.htm)
 * zxsp
