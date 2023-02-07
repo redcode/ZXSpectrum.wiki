@@ -11,6 +11,7 @@
 * SoftSpectrum 48
 * Speccy
 * SpecEmu
+* SpecIde &nbsp;[:octocat:](https://github.com/MartianGirl/SpecIde)
 * Spectaculator &nbsp;[:earth_africa:](https://spectaculator.com)
 * Spectramine
 * Spud
