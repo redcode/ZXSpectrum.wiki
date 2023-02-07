@@ -2,8 +2,8 @@
 * EightyOne
 * EmuZWin
 * ES.pectrum &nbsp;[:earth_africa:](https://www.habisoft.com/espectrum)
-* Fuse
-* InkSpector
+* Fuse &nbsp;[:earth_africa:](https://fuse-emulator.sourceforge.net)
+* InkSpector &nbsp;[:earth_africa:](http://www.inkland.org.uk/inkspector)
 * JSpeccy
 * LnxSpectrum
 * RealSpectrum
@@ -11,7 +11,7 @@
 * SoftSpectrum 48
 * Speccy
 * SpecEmu
-* Spectaculator
+* Spectaculator &nbsp;[:earth_africa:](https://spectaculator.com)
 * Spectramine
 * Spud
 * Swan &nbsp;[:octocat:](https://github.com/zoran-vucenovic/swan)
@@ -20,8 +20,9 @@
 * Z80Stealth
 * Zero
 * ZEsarUX &nbsp;[:octocat:](https://github.com/chernandezba/zesarux)
+* ZX Spectrum 4 .net &nbsp;[:earth_africa:](https://zxspectrum4.net)
 * ZX Spin
 * ZXDS &nbsp;[:earth_africa:](http://zxds.raxoft.cz)
-* ZXSEC
+* ZXSEC &nbsp;[:earth_africa:](http://cngsoft.no-ip.org/cpcec.htm)
 * zxsp
 * Xpeccy
