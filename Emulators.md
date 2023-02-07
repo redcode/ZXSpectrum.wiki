@@ -37,7 +37,7 @@
 * UnrealSpeccy
 * vbSpec &nbsp;[:earth_africa:](http://freestuff.grok.co.uk/vbspec)
 * Warajevo
-* X128
+* X128 &nbsp;[:earth_africa:](https://x128.speccy.cz/x128wip/x128wip.htm)
 * Xpeccy
 * YaSE
 * Z80Stealth
