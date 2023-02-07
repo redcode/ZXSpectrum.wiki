@@ -19,6 +19,7 @@
 * Swan &nbsp;[:octocat:](https://github.com/zoran-vucenovic/swan)
 * UnrealSpeccy
 * vbSpec &nbsp;[:earth_africa:](http://freestuff.grok.co.uk/vbspec)
+* Xpeccy
 * Z80Stealth
 * Zero &nbsp;[:octocat:](https://github.com/ArjunNair/Zero-Emulator) [:earth_africa:](https://arjunnair.in/projects/zero-zx-spectrum-emulator)
 * ZEsarUX &nbsp;[:octocat:](https://github.com/chernandezba/zesarux)
@@ -27,4 +28,3 @@
 * ZXDS &nbsp;[:earth_africa:](http://zxds.raxoft.cz)
 * ZXSEC &nbsp;[:earth_africa:](http://cngsoft.no-ip.org/cpcec.htm)
 * zxsp
-* Xpeccy
