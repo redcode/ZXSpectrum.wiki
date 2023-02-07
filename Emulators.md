@@ -12,6 +12,7 @@
 * JASPE
 * JPP
 * JSpeccy
+* Klive
 * LnxSpectrum &nbsp;[:earth_africa:](https://www.ilnx.cz/lnxsp)
 * Nuclear ZX &nbsp;[:earth_africa:](http://korpus.juls.savba.sk/~garabik/old/zx.html)
 * NUTRIA
