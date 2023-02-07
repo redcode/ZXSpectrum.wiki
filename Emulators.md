@@ -54,6 +54,7 @@
 * ZX Spectrum 4 .net &nbsp;[:earth_africa:](https://zxspectrum4.net)
 * ZX Spectrum-Emulator
 * ZX Spin
+* ZX-Emul
 * ZX-JAM
 * ZX-Live
 * zx32 &nbsp;[:earth_africa:](https://web.archive.org/web/20091018195345/http://geocities.com/SiliconValley/Bay/9932/)
