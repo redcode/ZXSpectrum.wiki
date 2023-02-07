@@ -8,6 +8,7 @@
 * Finspe
 * Fuse &nbsp;[:earth_africa:](https://fuse-emulator.sourceforge.net)
 * InkSpector &nbsp;[:earth_africa:](http://www.inkland.org.uk/inkspector)
+* KGB Spectrum Emulator &nbsp;[:earth_africa:](https://web.archive.org/web/19970110072718/http://www.cybercity.dk/users/ccc14241/home.html)
 * JASPE
 * JPP
 * JSpeccy
