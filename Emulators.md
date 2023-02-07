@@ -43,6 +43,7 @@
 * X128 &nbsp;[:earth_africa:](https://x128.speccy.cz/x128wip/x128wip.htm)
 * Xpeccy
 * YaSE
+* Z80
 * Z80Stealth
 * Zero &nbsp;[:octocat:](https://github.com/ArjunNair/Zero-Emulator) [:earth_africa:](https://arjunnair.in/projects/zero-zx-spectrum-emulator)
 * ZEsarUX &nbsp;[:octocat:](https://github.com/chernandezba/zesarux)
