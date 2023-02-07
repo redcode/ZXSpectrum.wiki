@@ -29,7 +29,7 @@
 * Spectramine
 * Spectre
 * SpectrEm
-* Spectrum / VGASpec
+* Spectrum / VGASpec &nbsp;[:earth_africa:](formauri.es/personal/pgimeno/spec/spec.html)
 * Spectrum 48K Emulator
 * Spectrum Emulator, The
 * Spud
