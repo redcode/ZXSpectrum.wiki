@@ -17,7 +17,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[48K NEC Contention Test Suite]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light:
 * [[AMP16K]] &nbsp;:sound:
 * [[AYtest]] &nbsp;:sound:
-* [[BASIC Border]]
+* [[BASIC Border]] <sup>48K</sup>
 * [[BBG]] &nbsp;[:earth_africa:](https://zx48.8bitchip.info/zxse.php)
 * [[Border Time]]
 * [[Border Test 2020]]
