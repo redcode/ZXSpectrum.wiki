@@ -2,3 +2,4 @@
 
 * Klive IDE &nbsp;[:octocat:](https://github.com/Dotneteer/kliveide) [:earth_africa:](https://dotneteer.github.io/kliveide)
 * SpectNet IDE &nbsp;[:octocat:](https://github.com/Dotneteer/spectnetide) [:earth_africa:](https://dotneteer.github.io/spectnetide)
+* Spectrum Analyser &nbsp;[:octocat:](https://github.com/TheGoodDoktor/8BitAnalysers) [:earth_africa:](https://colourclash.co.uk/spectrum-analyser)
