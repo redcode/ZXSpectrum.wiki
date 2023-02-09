@@ -12,7 +12,7 @@
 * KGB Spectrum Emulator &nbsp;[:earth_africa:](https://web.archive.org/web/19970110072718/http://www.cybercity.dk/users/ccc14241/home.html)
 * JASPE
 * JPP
-* JSpeccy
+* JSpeccy &nbsp;[:earth_africa:](https://jspeccy.speccy.org)
 * Klive
 * LnxSpectrum &nbsp;[:earth_africa:](https://www.ilnx.cz/lnxsp)
 * Nuclear ZX &nbsp;[:earth_africa:](http://korpus.juls.savba.sk/~garabik/old/zx.html)
