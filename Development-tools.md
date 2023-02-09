@@ -1,3 +1,8 @@
+### Assemblers
+
+* Pasmo &nbsp;[:octocat:](https://github.com/spec-chum/pasmo)
+* sjasmplus &nbsp;[:octocat:](https://github.com/z00m128/sjasmplus) [:earth_africa:](http://z00m128.github.io/sjasmplus)
+
 ### IDEs
 
 * Klive IDE &nbsp;[:octocat:](https://github.com/Dotneteer/kliveide) [:earth_africa:](https://dotneteer.github.io/kliveide)
