@@ -29,3 +29,8 @@
 </table>
 
 ## Description
+
+
+## Expected Results
+
+![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/DRAMfade%20%282021-09-17%29%28Woodmass,%20Mark%29.gif)
