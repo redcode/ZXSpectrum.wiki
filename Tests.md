@@ -1,4 +1,4 @@
-For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://github.com/redcode/Z80/wiki/Tests). The full collection of ZX Spectrum tests can be downloaded from here: <img src="https://forum.tlienhard.com/phpBB3/images/upload_icons/zip.gif"/> <a href="https://zxe.io/depot/ZX%20Spectrum%20-%20Tests%20(2023-02-08).tar.xz">ZX Spectrum - Tests (2023-02-08).tar.xz</a> (6.6 MiB).
+For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://github.com/redcode/Z80/wiki/Tests). The full collection of ZX Spectrum tests can be downloaded from here: <img src="https://forum.tlienhard.com/phpBB3/images/upload_icons/zip.gif"/> <a href="https://zxe.io/depot/ZX%20Spectrum%20-%20Tests%20(2023-02-09).tar.xz">ZX Spectrum - Tests (2023-02-09).7z</a> (6.6 MiB).
 
 |        |  Emoji meaning  |
 | ------ | ---------------- |
