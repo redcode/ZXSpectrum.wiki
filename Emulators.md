@@ -44,6 +44,7 @@
 * Warajevo &nbsp;[:earth_africa:](https://worldofspectrum.net/warajevo/)
 * X128 &nbsp;[:earth_africa:](https://x128.speccy.cz/x128wip/x128wip.htm)
 * Xpeccy
+* XZX-Pro
 * YaSE
 * Z80
 * Z80Stealth
