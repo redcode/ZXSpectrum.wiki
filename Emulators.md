@@ -61,6 +61,7 @@
 * zx32 &nbsp;[:earth_africa:](https://web.archive.org/web/20091018195345/http://geocities.com/SiliconValley/Bay/9932/)
 * ZXDS &nbsp;[:earth_africa:](http://zxds.raxoft.cz)
 * ZXMAK &nbsp;[:earth_africa:](http://zxmak.narod.ru)
+* ZXMAK2 &nbsp;[:octocat:](https://github.com/zxmak/ZXMAK2)
 * ZXSEC &nbsp;[:earth_africa:](http://cngsoft.no-ip.org/cpcec.htm)
 * zxsp
 * ZXSpectr
