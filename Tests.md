@@ -18,6 +18,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[AMP16K]] &nbsp;:sound:
 * [[AY and CPU Detection]]
 * [[AY Detection]] &nbsp;[:earth_africa:](https://www.bytedelight.com/?p=6327)
+* [[AY Undocumented Test]]
 * [[AY/YM Test]] <sup>128K</sup>
 * [[AYtest]] &nbsp;:sound:
 * [[BASIC Border]] <sup>48K</sup>
