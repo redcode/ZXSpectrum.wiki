@@ -52,6 +52,7 @@
 * Zephyr
 * Zero &nbsp;[:octocat:](https://github.com/ArjunNair/Zero-Emulator) [:earth_africa:](https://arjunnair.in/projects/zero-zx-spectrum-emulator)
 * ZEsarUX &nbsp;[:octocat:](https://github.com/chernandezba/zesarux)
+* zx &nbsp;[:octocat:](https://github.com/abbruzze/zx)
 * ZX Spectrum 4 .net &nbsp;[:earth_africa:](https://zxspectrum4.net)
 * ZX Spectrum-Emulator
 * ZX Spin
