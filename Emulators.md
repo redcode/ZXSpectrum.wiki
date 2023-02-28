@@ -3,6 +3,7 @@
 * CBSpeccy
 * #CSpect &nbsp;[:earth_africa:](http://dailly.blogspot.com)
 * EightyOne &nbsp;[:earth_africa:](https://web.archive.org/web/20180321175726/http://www.chuntey.com)
+* EmuZGL
 * EmuZWin &nbsp;[:earth_africa:](https://web.archive.org/web/20061005014624/http://bonanzas.rinet.ru:80/apps/EmuZWin_Eng.htm)
 * ES.pectrum &nbsp;[:earth_africa:](https://www.habisoft.com/espectrum)
 * Finspe
