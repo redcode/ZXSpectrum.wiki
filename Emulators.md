@@ -60,6 +60,7 @@
 * ZX-Emul
 * ZX-JAM
 * ZX-Live
+* ZX-Poly &nbsp;[:octocat:](https://github.com/raydac/zxpoly)
 * zx32 &nbsp;[:earth_africa:](https://web.archive.org/web/20091018195345/http://geocities.com/SiliconValley/Bay/9932/)
 * ZXDS &nbsp;[:earth_africa:](http://zxds.raxoft.cz)
 * zxian &nbsp;[:earth_africa:](http://sebastianmihai.com/zxian-zx-spectrum-emulator.html)
