@@ -20,7 +20,7 @@
 * NUTRIA
 * Qaop &nbsp;[:earth_africa:](http://torinak.com/qaop)
 * R80
-* RealSpectrum
+* RealSpectrum &nbsp;[:earth_africa:](https://web.archive.org/web/20081016081659/http://www.ramsoft.bbk.org/realspec.html)
 * Retro Virtual Machine &nbsp;[:earth_africa:](https://www.retrovirtualmachine.org)
 * SINCLAIR &nbsp;[:earth_africa:](http://www.ugr.es/~pedrom/sinclair.htm)
 * SoftSpectrum 48 &nbsp;[:earth_africa:](https://softspectrum48.weebly.com)
