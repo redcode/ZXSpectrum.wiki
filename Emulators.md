@@ -40,7 +40,8 @@
 * Speculator
 * Spud
 * Swan &nbsp;[:octocat:](https://github.com/zoran-vucenovic/swan)
-* UnrealSpeccy
+* UnrealSpeccy &nbsp;[:earth_africa:](http://dlcorp.nedopc.com/viewforum.php?f=27&sid=c2e0b4cf9d7cdb95a68ba8b6b923e608)
+* UnrealSpeccy &nbsp;(tslabs fork) [:octocat:](https://github.com/tslabs/zx-evo/tree/master/pentevo/unreal)
 * vbSpec &nbsp;[:earth_africa:](http://freestuff.grok.co.uk/vbspec)
 * Warajevo &nbsp;[:earth_africa:](https://worldofspectrum.net/warajevo/)
 * X128 &nbsp;[:earth_africa:](https://x128.speccy.cz/x128wip/x128wip.htm)
