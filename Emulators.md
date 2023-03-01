@@ -2,7 +2,7 @@
 * Bacteria
 * CBSpeccy
 * #CSpect &nbsp;[:earth_africa:](http://dailly.blogspot.com)
-* EightyOne &nbsp;[:earth_africa:](https://web.archive.org/web/20180321175726/http://www.chuntey.com) [:octocat:](https://sourceforge.net/projects/eightyone-sinclair-emulator)
+* EightyOne &nbsp;[:octocat:](https://sourceforge.net/projects/eightyone-sinclair-emulator) [:earth_africa:](https://web.archive.org/web/20180321175726/http://www.chuntey.com)
 * EmuZGL
 * EmuZWin &nbsp;[:earth_africa:](https://web.archive.org/web/20061005014624/http://bonanzas.rinet.ru:80/apps/EmuZWin_Eng.htm)
 * ES.pectrum &nbsp;[:earth_africa:](https://www.habisoft.com/espectrum)
@@ -68,5 +68,5 @@
 * ZXMAK &nbsp;[:earth_africa:](http://zxmak.narod.ru)
 * ZXMAK2 &nbsp;[:octocat:](https://github.com/zxmak/ZXMAK2)
 * ZXSEC &nbsp;[:earth_africa:](http://cngsoft.no-ip.org/cpcec.htm)
-* zxsp &nbsp;[:earth_africa:](https://k1.spdns.de/Develop/Projects/zxsp-osx/Distributions/) [:octocat:](https://github.com/Megatokio/zxsp)
+* zxsp &nbsp;[:octocat:](https://github.com/Megatokio/zxsp) [:earth_africa:](https://k1.spdns.de/Develop/Projects/zxsp-osx/Distributions/)
 * ZXSpectr
