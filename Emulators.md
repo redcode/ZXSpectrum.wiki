@@ -49,6 +49,7 @@
 * Xpeccy &nbsp;[:octocat:](https://github.com/samstyle/Xpeccy)
 * XZX-Pro &nbsp;[:earth_africa:](https://web.archive.org/web/20150502004411/http://www.erik-kunze.de/xzx/)
 * YaSE
+* Z64K &nbsp;[:earth_africa:](https://z64k.com)
 * Z80
 * Z80Stealth &nbsp;[:earth_africa:](http://z80.emu-russia.net)
 * ZEmu
