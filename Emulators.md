@@ -48,7 +48,7 @@
 * XZX-Pro &nbsp;[:earth_africa:](https://web.archive.org/web/20150502004411/http://www.erik-kunze.de/xzx/)
 * YaSE
 * Z80
-* Z80Stealth
+* Z80Stealth &nbsp;[:earth_africa:](http://z80.emu-russia.net)
 * ZEmu
 * Zephyr
 * Zero &nbsp;[:octocat:](https://github.com/ArjunNair/Zero-Emulator) [:earth_africa:](https://arjunnair.in/projects/zero-zx-spectrum-emulator)
