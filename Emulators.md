@@ -27,7 +27,7 @@
 * SPEC
 * Spec 32
 * Spec256
-* Speccy
+* Speccy &nbsp;[:earth_africa:](http://fms.komkon.org/Speccy)
 * SpecEmu &nbsp;[:earth_africa:](https://keybase.pub/woodywoodster/specemu)
 * SpecIde &nbsp;[:octocat:](https://github.com/MartianGirl/SpecIde)
 * Spectaculator &nbsp;[:earth_africa:](https://spectaculator.com)
