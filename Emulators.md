@@ -28,7 +28,7 @@
 * Spec 32
 * Spec256
 * Speccy
-* SpecEmu
+* SpecEmu &nbsp;[:earth_africa:](https://keybase.pub/woodywoodster/specemu)
 * SpecIde &nbsp;[:octocat:](https://github.com/MartianGirl/SpecIde)
 * Spectaculator &nbsp;[:earth_africa:](https://spectaculator.com)
 * Spectramine
