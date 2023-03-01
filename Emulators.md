@@ -23,7 +23,7 @@
 * RealSpectrum
 * Retro Virtual Machine &nbsp;[:earth_africa:](https://www.retrovirtualmachine.org)
 * SINCLAIR &nbsp;[:earth_africa:](http://www.ugr.es/~pedrom/sinclair.htm)
-* SoftSpectrum 48
+* SoftSpectrum 48 &nbsp;[:earth_africa:](https://softspectrum48.weebly.com)
 * SPEC
 * Spec 32
 * Spec256
