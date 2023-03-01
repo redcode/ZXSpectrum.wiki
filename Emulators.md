@@ -68,5 +68,5 @@
 * ZXMAK &nbsp;[:earth_africa:](http://zxmak.narod.ru)
 * ZXMAK2 &nbsp;[:octocat:](https://github.com/zxmak/ZXMAK2)
 * ZXSEC &nbsp;[:earth_africa:](http://cngsoft.no-ip.org/cpcec.htm)
-* zxsp &nbsp;[:octocat:](https://github.com/Megatokio/zxsp) [:earth_africa:](https://k1.spdns.de/Develop/Projects/zxsp-osx/Distributions/)
+* zxsp &nbsp;[:earth_africa:](https://k1.spdns.de/Develop/Projects/zxsp-osx/Distributions/) [:octocat:](https://github.com/Megatokio/zxsp)
 * ZXSpectr
