@@ -64,6 +64,7 @@
 * ZX-Poly &nbsp;[:octocat:](https://github.com/raydac/zxpoly)
 * zx32 &nbsp;[:earth_africa:](https://web.archive.org/web/20091018195345/http://geocities.com/SiliconValley/Bay/9932/)
 * ZXDS &nbsp;[:earth_africa:](http://zxds.raxoft.cz)
+* ZXEmuT &nbsp;[:octocat:](https://repo.or.cz/w/zymosis.git) [:earth_africa:](https://spectrumcomputing.co.uk/forums/viewtopic.php?t=2818)
 * zxian &nbsp;[:earth_africa:](http://sebastianmihai.com/zxian-zx-spectrum-emulator.html)
 * ZXMAK &nbsp;[:earth_africa:](http://zxmak.narod.ru)
 * ZXMAK2 &nbsp;[:octocat:](https://github.com/zxmak/ZXMAK2)
