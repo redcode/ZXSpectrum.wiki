@@ -6,6 +6,7 @@
 * EmuZGL
 * EmuZWin &nbsp;[:earth_africa:](https://web.archive.org/web/20061005014624/http://bonanzas.rinet.ru:80/apps/EmuZWin_Eng.htm)
 * ES.pectrum &nbsp;[:earth_africa:](https://www.habisoft.com/espectrum)
+* FBZX &nbsp;[:earth_africa:](https://rastersoft.com/programas/fbzx.html)
 * Finspe
 * Fuse &nbsp;[:earth_africa:](https://fuse-emulator.sourceforge.net)
 * GLECK &nbsp;[:earth_africa:](https://web.archive.org/web/20071219144718/http://gleck.emuunlim.com:80/)
