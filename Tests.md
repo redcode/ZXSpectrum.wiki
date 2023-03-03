@@ -46,6 +46,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[IM0-2]] <sup>48K</sup> &nbsp;:bus:
 * [[InFF]]
 * [[INT Tester]]
+* [[Interrupt Retriggering Test]]
 * [[IO Contend]] &nbsp;:vertical_traffic_light:
 * [[IO Contention|IO Contention (test)]]
 * [[IR Contention]] <sup>48K</sup> &nbsp;:vertical_traffic_light: :snowman_with_snow: :black_square_button:
