@@ -15,6 +15,7 @@
 * JASPE
 * JPP
 * JSpeccy &nbsp;[:earth_africa:](https://jspeccy.speccy.org)
+* JSSpeccy 3 &nbsp;[:octocat:](https://github.com/gasman/jsspeccy3) [:earth_africa:](https://jsspeccy.zxdemo.org)
 * Klive
 * LnxSpectrum &nbsp;[:earth_africa:](https://www.ilnx.cz/lnxsp)
 * Nuclear ZX &nbsp;[:earth_africa:](http://korpus.juls.savba.sk/~garabik/old/zx.html)
