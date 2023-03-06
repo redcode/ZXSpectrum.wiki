@@ -33,7 +33,6 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[DRAMfade]]
 * [[Errors]] &nbsp;[:earth_africa:](http://www.formauri.es/personal/pgimeno/spec/spec.html)
 * [[EX]] <sup>48K</sup>
-* [[Find Contention]]
 * [[Float+3]] <sup>+2A/+3</sup> &nbsp;:bus:
 * [[Float128K]] <sup>128K</sup> &nbsp;:bus:
 * [[Float48K]] <sup>48K</sup> &nbsp;:bus:
@@ -48,7 +47,6 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[INT Tester]]
 * [[Interrupt Retriggering Test]]
 * [[IO Contend]] &nbsp;:vertical_traffic_light:
-* [[IO Contention|IO Contention (test)]]
 * [[IR Contention]] <sup>48K</sup> &nbsp;:vertical_traffic_light: :snowman_with_snow: :black_square_button:
 * [[Issue 2-3]] <sup>48K</sup>
 * [[Issue 2-3 (BASIC)]] <sup>48K</sup>
