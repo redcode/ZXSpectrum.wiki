@@ -41,7 +41,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[FPGA48]] &nbsp;:black_square_button:
 * [[Frame]] <sup>48K</sup>
 * [[Frame Test]]
-* [[Fusetest]]
+* [[Fuse Test]]
 * [[IM0-2]] <sup>48K</sup> &nbsp;:bus:
 * [[InFF]]
 * [[INT Tester]]
