@@ -1,5 +1,6 @@
 **Author:** Rak, Patrik  
 **Release date:** 2014-03-20  
+**License:** GPL  
 **Links:**
 [Forum thread 1 (initial discussion)](https://worldofspectrum.org/forums/discussion/18449/),
 [Forum thread 2 (announcement)](https://worldofspectrum.org/forums/discussion/46834/)  
