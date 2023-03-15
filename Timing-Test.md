@@ -1,5 +1,5 @@
 **Author:** Rak, Patrik  
-**License:** GPLv2
+**License:** GPL
 
 <table>
 	<tr>
