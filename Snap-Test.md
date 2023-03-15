@@ -7,6 +7,16 @@
 		<th>Download</th>
 	<tr>
 	<tr>
+		<td>2023-03-15</td>
+		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/1085598386360688660">Discord post</a></td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Snap%20Test%20%282023-03-15%29%28Woodmass,%20Mark%29%5B%21%5D.zip">zip</a>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="https://cdn.discordapp.com/attachments/689220116801650811/1085598386062905384/snaptest.zip">zip</a>
+			<sub><sup>(Discord post)</sup></sub>
+		</td>
+	</tr>
+	<tr>
 		<td>2023-03-09</td>
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/1083439659000021002">Discord post</a></td>
 		<td>
