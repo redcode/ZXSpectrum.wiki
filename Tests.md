@@ -58,7 +58,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Minfo]]
 * [[Multicolor]]
 * [[Out48K]] <sup>48K</sup>
-* [[Out7FFC]]
+* [[Out7FFC]] <sup>128K</sup>
 * [[OUTI Time]] <sup>128K</sup>
 * [[OTIR-OTDR]] <sup>48K</sup> &nbsp;:vertical_traffic_light:
 * [Quick & Dirty Benchmark](Quick-&-Dirty-Benchmark)
