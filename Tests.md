@@ -57,6 +57,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Micromira Electrónica]] <sup>48K</sup>
 * [[Minfo]]
 * [[Multicolor]]
+* [[Out7FFC]]
 * [[Out48K]] <sup>48K</sup>
 * [[OUTI Time]] <sup>128K</sup>
 * [[OTIR-OTDR]] <sup>48K</sup> &nbsp;:vertical_traffic_light:
