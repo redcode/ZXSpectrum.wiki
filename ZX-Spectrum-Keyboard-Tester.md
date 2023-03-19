@@ -2,6 +2,7 @@
 
 **Author:** Tsiombikas, John  
 **Release date:** 2020  
+**License:** Public domain  
 **Links:**
 [Website](http://nuclear.mutantstargoat.com/sw/zxkeybtest/)  
 **Download:**
