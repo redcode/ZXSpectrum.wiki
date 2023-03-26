@@ -76,6 +76,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Tact Meter]]
 * [[Tape Edge]]
 * [[Tape Test]]
+* [[TAPMur Test]]
 * [[Test de Detección de Emulador]]
 * [[Test INT]]
 * [[Test SAA]] &nbsp;:sound:
