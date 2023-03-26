@@ -57,6 +57,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Micromira Electrónica]] <sup>48K</sup>
 * [[Minfo]]
 * [[Multicolor]]
+* [[Non-Standard Tape Test]]
 * [[Out48K]] <sup>48K</sup>
 * [[Out7FFC]] <sup>128K</sup>
 * [[OUTI Time]] <sup>128K</sup>
