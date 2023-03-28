@@ -31,6 +31,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Currah uSpeech Tests]] &nbsp;[:octocat:](https://github.com/maziac/currah_uspeech_tests)
 * [[DiagROM]] &nbsp;[:earth_africa:](https://retroleum.co.uk/diagrom)
 * [[DRAMfade]]
+* [[EAR Delay]]
 * [[Errors]] &nbsp;[:earth_africa:](http://www.formauri.es/personal/pgimeno/spec/spec.html)
 * [[EX]] <sup>48K</sup>
 * [[Float+3]] <sup>+2A/+3</sup> &nbsp;:bus:
