@@ -72,6 +72,8 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[SD Exerciser]]
 * [[Snap Test]]
 * [[Snow]] &nbsp;:snowman_with_snow:
+* [[Snow R]] &nbsp;:snowman_with_snow:
+* [[Snow Tests]] &nbsp;:snowman_with_snow:
 * [[Snow48]] &nbsp;:snowman_with_snow:
 * [[Sound Test]] &nbsp;:sound:
 * [[Tact Meter]]
