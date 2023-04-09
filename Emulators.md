@@ -25,6 +25,7 @@
 * RAZE &nbsp;[:octocat:](https://github.com/rodrigorc/raze)
 * RealSpectrum &nbsp;[:earth_africa:](https://web.archive.org/web/20081016081659/http://www.ramsoft.bbk.org/realspec.html)
 * Retro Virtual Machine &nbsp;[:earth_africa:](https://www.retrovirtualmachine.org)
+* RustZX &nbsp;[:octocat:](https://github.com/rustzx/rustzx)
 * SINCLAIR &nbsp;[:earth_africa:](http://www.ugr.es/~pedrom/sinclair.htm)
 * SoftSpectrum 48 &nbsp;[:earth_africa:](https://softspectrum48.weebly.com)
 * SPEC
