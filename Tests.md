@@ -33,6 +33,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[DRAMfade]]
 * [[Errors]] &nbsp;[:earth_africa:](http://www.formauri.es/personal/pgimeno/spec/spec.html)
 * [[EX]] <sup>48K</sup>
+* [[FE Delay]]
 * [[Float+3]] <sup>+2A/+3</sup> &nbsp;:bus:
 * [[Float128K]] <sup>128K</sup> &nbsp;:bus:
 * [[Float48K]] <sup>48K</sup> &nbsp;:bus:
