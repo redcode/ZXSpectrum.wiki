@@ -33,4 +33,7 @@
 ## Results on real hardware
 
 ### [ZX Spectrum +2](https://discord.com/channels/654774470652723220/689220116801650811/1097124141645176943)
+
+_Tested by Richard Chandler_
+
 ![img](https://cdn.discordapp.com/attachments/689220116801650811/1097124141435469824/20230416_123843.jpg)
