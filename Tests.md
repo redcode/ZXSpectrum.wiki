@@ -96,6 +96,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[ULA Snow Crash]] &nbsp;:snowman_with_snow:
 * [[ULA Test 2]]
 * [[ULA Test 3]]
+* [[ULA vs SJS]] &nbsp;[:octocat:](https://github.com/MrKWatkins/ZXSpectrumNextTests)
 * [[Z80 Speed]]
 * [[Z80 Test Program]] &nbsp;:star:
 * [[ZX FPS Counter]] &nbsp;[:octocat:](https://github.com/ref-xx/zx_fps_counter)
