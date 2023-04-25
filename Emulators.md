@@ -18,6 +18,7 @@
 * JSSpeccy 3 &nbsp;[:octocat:](https://github.com/gasman/jsspeccy3) [:earth_africa:](https://jsspeccy.zxdemo.org)
 * Klive
 * LnxSpectrum &nbsp;[:earth_africa:](https://www.ilnx.cz/lnxsp)
+* MAME &nbsp;[:octocat:](https://github.com/mamedev/mame) [:earth_africa:](https://mamedev.org)
 * Nuclear ZX &nbsp;[:earth_africa:](http://korpus.juls.savba.sk/~garabik/old/zx.html)
 * NUTRIA
 * Qaop &nbsp;[:earth_africa:](http://torinak.com/qaop)
