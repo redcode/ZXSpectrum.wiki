@@ -13,3 +13,13 @@
 * https://zxart.ee
 * https://zx-pk.ru
 * https://zxpress.ru
+
+## Discord servers
+
+* [ZX Spectrum](https://discord.gg/eJk5TtSkYb)
+* [ZX Spectrum (Russian)](https://discord.gg/y5jeDmBPPp)
+* [ZX Spectrum Online](https://discord.gg/72GgFMsSY8)
+* [Speccy Software](https://discord.gg/jQUvrg9wSV)
+* [speccy.pl](https://discord.gg/eHDRFADacy)
+* [Spectrum Next](https://discord.gg/KyqQsw2m6P)
+* [SpectrumForEveryone](https://discord.gg/u9GEFkPfBm)
