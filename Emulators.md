@@ -60,7 +60,8 @@
 * Zephyr
 * Zero &nbsp;[:octocat:](https://github.com/ArjunNair/Zero-Emulator) [:earth_africa:](https://arjunnair.in/projects/zero-zx-spectrum-emulator)
 * ZEsarUX &nbsp;[:octocat:](https://github.com/chernandezba/zesarux)
-* zx &nbsp;[:octocat:](https://github.com/abbruzze/zx)
+* zx (Alessandro Abbruzzetti) &nbsp;[:octocat:](https://github.com/abbruzze/zx)
+* zx (Ivan Kosarev) &nbsp;[:octocat:](https://github.com/kosarev/zx)
 * ZX Miracle &nbsp;[:earth_africa:](https://spectrumcomputing.co.uk/forums/viewtopic.php?t=9100&sid=79382ed90a9d94a5ea0c0bbf14ec2c5a)
 * ZX Spectrum 4 .net &nbsp;[:earth_africa:](https://zxspectrum4.net)
 * ZX Spectrum-Emulator
