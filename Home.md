@@ -17,6 +17,7 @@ Welcome to the ZXSpectrum wiki!
 * [[Floating bus]]
 * [[Snow effect]]
 * [[4 brights]]
+* [[Timings]]
 
 ### Formats
 
