@@ -9,6 +9,8 @@
 
 ## Description
 
+Puts the SP at `3FFFh` and `7FFFh` so contention affects the results differently depending on memory write order of `ex (sp),{hl|iy}`.
+
 ## Expected Results
 
 ![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/EX%20%282009-05-23%29%28Woodmass%2C%20Mark%29.gif)
