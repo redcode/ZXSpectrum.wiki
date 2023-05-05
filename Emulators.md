@@ -90,10 +90,10 @@
 
 ## FPGA
 
-zx &nbsp;[:octocat:](https://github.com/Kyp069/zx)
-zx48 &nbsp;[:octocat:](https://github.com/Kyp069/zx48)
-zx48-MiSTer &nbsp;[:octocat:](https://github.com/Kyp069/zx48-MiSTer)
-zx48.sidi &nbsp;[:octocat:](https://github.com/Kyp069/zx48.sidi)
-zx128 &nbsp;[:octocat:](https://github.com/Kyp069/zx128)
-zx128.zxuno &nbsp;[:octocat:](https://github.com/Kyp069/zx128.zxuno)
-zxp3 &nbsp;[:octocat:](https://github.com/Kyp069/zxp3)
+* zx &nbsp;[:octocat:](https://github.com/Kyp069/zx)
+* zx48 &nbsp;[:octocat:](https://github.com/Kyp069/zx48)
+* zx48-MiSTer &nbsp;[:octocat:](https://github.com/Kyp069/zx48-MiSTer)
+* zx48.sidi &nbsp;[:octocat:](https://github.com/Kyp069/zx48.sidi)
+* zx128 &nbsp;[:octocat:](https://github.com/Kyp069/zx128)
+* zx128.zxuno &nbsp;[:octocat:](https://github.com/Kyp069/zx128.zxuno)
+* zxp3 &nbsp;[:octocat:](https://github.com/Kyp069/zxp3)
