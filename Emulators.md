@@ -1,3 +1,5 @@
+## App
+
 * Ameba
 * Bacteria
 * CBSpeccy
@@ -81,3 +83,7 @@
 * [ZXSEC](http://cngsoft.no-ip.org/cpcec.htm)
 * [zxsp](https://k1.spdns.de/Develop/Projects/zxsp-osx/Distributions/) &nbsp;[:octocat:](https://github.com/Megatokio/zxsp)
 * ZXSpectr
+
+## Embedded
+
+* pico-zxspectrum &nbsp;[:octocat:](https://github.com/fruit-bat/pico-zxspectrum)
