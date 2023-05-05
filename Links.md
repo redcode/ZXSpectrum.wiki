@@ -12,6 +12,7 @@
 * https://zxaaa.net
 * https://zxart.ee
 * https://zx-pk.ru
+* https://zx-spectrum.ru/2022
 * https://zxpress.ru
 
 ## Discord servers
