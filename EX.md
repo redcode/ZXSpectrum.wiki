@@ -17,6 +17,8 @@ Puts the SP at `3FFFh` and `7FFFh` so contention affects the results differently
 
 ## Results on real hardware
 
+### ZX Spectrum 48K
+
 [_Tested by Richard Chandler_](https://discord.com/channels/654774470652723220/689220116801650811/1104380308759003216)
 
 ![img](https://cdn.discordapp.com/attachments/689220116801650811/1104380308452810773/20230506_131151.jpg)
