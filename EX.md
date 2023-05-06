@@ -14,3 +14,10 @@ Puts the SP at `3FFFh` and `7FFFh` so contention affects the results differently
 ## Expected Results
 
 ![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/EX%20%282009-05-23%29%28Woodmass%2C%20Mark%29.gif)
+
+## Results on real hardware
+
+[_Tested by Richard Chandler_](https://discord.com/channels/654774470652723220/689220116801650811/1104380308759003216)
+
+![img](https://cdn.discordapp.com/attachments/689220116801650811/1104380308452810773/20230506_131151.jpg)
+![img](https://cdn.discordapp.com/attachments/689220116801650811/1104385190576529530/20230506_133146.jpg)
