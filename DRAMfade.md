@@ -37,7 +37,7 @@
 
 ## Results on real hardware
 
-### ZX Spectrum 48K Issue 3
+### 2021-09-17 version: ZX Spectrum 48K Issue 3, CPU NEC D780C-1, ULA 6C001E-6
 
 _Tested by Jari Komppa_
 
