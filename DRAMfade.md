@@ -31,6 +31,14 @@
 ## Description
 
 
-## Expected Results
+## Expected results
 
 ![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/DRAMfade%20%282021-09-17%29%28Woodmass,%20Mark%29.gif)
+
+## Results on real hardware
+
+### ZX Spectrum 48K Issue 3
+
+_Tested by Jari Komppa_
+
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/DRAMfade%20%282021-09-17%29%28Woodmass,%20Mark%29%20-%20Testing%20{2021-09-18}{Komppa,%20Jari}{ZX%20Spectrum%2048K%20Issue%203%20%23001-158303%3B%20CPU%20NEC%20D780C-1%3B%20ULA%206C001E-6}.png)
