@@ -81,6 +81,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Snow128N]] <sup>128K</sup> &nbsp;:snowman_with_snow:
 * [[Sound Test]] &nbsp;:sound:
 * [[Speaker 2 EAR Test]]
+* [[Speed Test]] <sup>128K</sup>
 * [[Tact Meter]]
 * [[Tape Edge]]
 * [[Tape Test]]
