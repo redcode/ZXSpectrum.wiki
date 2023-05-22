@@ -67,10 +67,10 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Out48K]] <sup>48K</sup>
 * [[Out7FFC]] <sup>128K</sup>
 * [[OUTI Time]] <sup>128K</sup>
-* [Quick & Dirty Benchmark](Quick-&-Dirty-Benchmark)
 * [[Pattern]] <sup>128K</sup>
 * [[Port Demonstration]] &nbsp;:joystick:
 * [[Prefixes]]
+* [Quick & Dirty Benchmark](Quick-&-Dirty-Benchmark)
 * [[RST 38h]]
 * [[Screen Time]]
 * [[Scroll2017]] <sup>128K</sup> &nbsp;:black_square_button:
