@@ -30,7 +30,7 @@
 		<td>2023-03-28</td>
 		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/1090348382746325142">Discord post</a></td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Speaker%202%20EAR%20Test%20%282023-03-29%28%28Woodmass,%20Mark%29%5B%21%5D.tap">tap</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Speaker%202%20EAR%20Test%20%282023-03-28%29%28Woodmass,%20Mark%29%5B%21%5D.tap">tap</a>
 			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/689220116801650811/1090348382297522206/eardelay.tap">tap</a>
 			<sub><sup>(Discord post)</sup></sub>
