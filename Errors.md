@@ -16,7 +16,6 @@ This program generates all possible errors. Here are a few notes:
 	Also, there's something special about Error 8, in the sense that I couldn't avoid the K cursor being shown after the error message. That's a Speccy bug, in fact, also shown when you cause Error J by entering e.g. `INPUT #3;a$`.
 
 * The following errors need the user's assistance to be shown:
-
 	* D BREAK - CONT repeats
 	* G No room for line
 	* H STOP in INPUT
@@ -25,7 +24,6 @@ This program generates all possible errors. Here are a few notes:
 	* R Tape loading error  (This can't be caused by the program, obviously, and is generated using POKE 23610,26)
 
 * The following are not actually errors but there are strings for them, and are generated using `POKE 23610,errorcode`:
-
 	* S ,
 	* T (C) 1982 Sinclair Research Ltd
 
