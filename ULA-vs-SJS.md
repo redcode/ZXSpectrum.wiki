@@ -18,7 +18,7 @@
 		</td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/ULA%20vs%20SJS%20v1.1%20%282023-04-22%29%28Helcmanovsky,%20Peter%29%5B%21%5D.zip">zip</a>,
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/ULA%20vs%20SJS%20v1.1%20%282023-04-22%29%28Helcmanovsky,%20Peter%29%5BGitHub%20d8c779acd86f042f3a7e156ed3b2c15ebf6526b3%5D%5Be%5D.tar.xz">tap</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/ULA%20vs%20SJS%20v1.1%20%282023-04-22%29%28Helcmanovsky,%20Peter%29%5BGitHub%20d8c779acd86f042f3a7e156ed3b2c15ebf6526b3%5D%5Be%5D.tar.xz">tar.xz</a>
 			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://cdn.discordapp.com/attachments/654776387118563379/1099369570109767760/ULAvsSJS_v1.1.zip">zip</a>
 			<sub><sup>(Discord post)</sup></sub> -
