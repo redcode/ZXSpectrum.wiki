@@ -1,5 +1,5 @@
 **Author:** Weiv  
-**Release date:** 2022-10-19  
+**Release date:** 2023-04-04  
 **Links:**
 [Forum post 1](https://zx-pk.ru/threads/34737-tochnaya-emulyatsiya-effekta-snega.html?p=1165263#post1165263),
 [Forum post 2](https://spectrumcomputing.co.uk/forums/viewtopic.php?p=114682#p114682),
