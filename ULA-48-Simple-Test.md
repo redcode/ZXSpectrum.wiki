@@ -11,7 +11,7 @@
 
 ## Expected results
 
-![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/ULA%2048%20Simple%20Test%20%282012-10-06%29%28azesmbog%29.gif)
+![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/ULA%2048%20Simple%20Test%20%282012-10-06%29%28azesmbog%29%20-%20Zilog%20NMOS.gif)
 
 ## Results on real hardware
 
