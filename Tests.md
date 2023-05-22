@@ -51,6 +51,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Interrupt Retriggering Test]]
 * [[IO Contend]] &nbsp;:vertical_traffic_light:
 * [[IR Contention]] <sup>48K</sup> &nbsp;:vertical_traffic_light: :snowman_with_snow: :black_square_button:
+* [[Issue 2-3]] <sup>48K</sup>
 * [[Issue 2-3 (BASIC)]] <sup>48K</sup>
 * [[Keyboard]] &nbsp;:joystick:
 * [[KeyJoyTest]] &nbsp;:joystick:
@@ -110,9 +111,6 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[ZX-Uno PS/2 Keyboard Test]] &nbsp;:joystick:
 * [[ZXTests 3]]
 * [[ZXTests 3P]]
-
-These tests are known to be unreliable or do not work properly:
-* [[Issue 2-3]] <sup>48K</sup>
 
 The following test programs do not work. They are prototypes and are only included in the wiki for historical and preservation reasons:
 
