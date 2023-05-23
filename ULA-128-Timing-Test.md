@@ -12,3 +12,10 @@
 ## Expected results
 
 ![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/ULA%20128%20Timing%20Test%20%282012-10-06%29%28azesmbog%29.gif)
+
+## Results on real hardware
+
+### ZX Spectrum +2 (ES) - 128K mode
+
+[_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1031307983352774736)  
+https://www.youtube.com/watch?v=GyQKfH7avfM
