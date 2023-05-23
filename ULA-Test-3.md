@@ -17,5 +17,6 @@
 
 ### ZX Spectrum +2 (ES)
 
-[Discord post](https://discord.com/channels/654774470652723220/689220116801650811/1031271579117690940)
+[_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1031271579117690940)
+
 ![](https://cdn.discordapp.com/attachments/689220116801650811/1031271578828279859/vlcsnap-2022-10-16-20h22m48s930.png)
