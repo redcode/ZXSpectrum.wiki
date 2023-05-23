@@ -15,6 +15,8 @@
 
 ### ZX Spectrum +2
 
+[_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1030825507559850046)
+
 ![img](https://cdn.discordapp.com/attachments/689220116801650811/1030825507173974216/20221015_014332.jpg)
 ![img](https://cdn.discordapp.com/attachments/689220116801650811/1030825762464481370/20221015_014358.jpg)
 ![img](https://cdn.discordapp.com/attachments/689220116801650811/1030826004404523059/20221015_014418.jpg)
