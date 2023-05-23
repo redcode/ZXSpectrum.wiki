@@ -20,6 +20,11 @@
 
 https://www.youtube.com/watch?v=Ix9Wy2jhDwI
 
+### ZX Spectrum +2 (ES) - 48K mode
+
+[_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1031314959168180244)  
+https://www.youtube.com/watch?v=-b8H1w28FPM
+
 ### ZX Spectrum +2 (ES) - 128K mode
 
 [_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1031314110698242160)  
