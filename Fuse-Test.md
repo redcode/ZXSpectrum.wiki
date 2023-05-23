@@ -34,10 +34,6 @@
 
 ## Results on real hardware
 
-### ZX Spectrum +2
-
-![](https://media.discordapp.net/attachments/689220116801650811/1030626305722568745/20221015_014034.jpg)
-
 ### ZX Spectrum +2 - 48K mode
 
 [_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1031274841803857990)
