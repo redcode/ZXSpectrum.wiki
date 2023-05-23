@@ -48,3 +48,8 @@
 
 [_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1033128341294829640)  
 https://www.youtube.com/watch?v=yd_V9C8xYfI
+
+### 2021-09-26: ZX Spectrum +2 (ES)
+
+[_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1033452021946265631)  
+https://www.youtube.com/watch?v=aNCr-bpxY8I
