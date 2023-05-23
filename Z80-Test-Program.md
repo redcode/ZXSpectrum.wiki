@@ -10,5 +10,14 @@
 ## Description
 
 ## Expected Results
+
+## Results on real hardware
+
 ### ZX Spectrum +2
-![](https://media.discordapp.net/attachments/689220116801650811/1030825507173974216/20221015_014332.jpg?width=400&height=300)
+
+![img](https://cdn.discordapp.com/attachments/689220116801650811/1030825507173974216/20221015_014332.jpg)
+![img](https://cdn.discordapp.com/attachments/689220116801650811/1030825762464481370/20221015_014358.jpg)
+![img](https://cdn.discordapp.com/attachments/689220116801650811/1030826004404523059/20221015_014418.jpg)
+![img](https://cdn.discordapp.com/attachments/689220116801650811/1030826022054141972/20221015_014510.jpg)
+![img]()
+![img]()
