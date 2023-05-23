@@ -10,3 +10,11 @@
 ## Description
 
 ## Expected results
+
+## Results on real hardware
+
+### ZX Spectrum +2 (ES)
+
+[_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1031302139437383821)
+
+https://www.youtube.com/watch?v=MNhD8Uyy5KE
