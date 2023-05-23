@@ -34,6 +34,8 @@
 
 ## Results on real hardware
 
+TODO: Locate version tested by ICEknight.
+
 ### ZX Spectrum +2 - 48K mode
 
 [_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1031274841803857990)
