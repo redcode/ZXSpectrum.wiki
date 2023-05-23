@@ -41,3 +41,10 @@
 ## Description
 
 ## Expected results
+
+## Results on real hardware
+
+2021-09-26: ZX Spectrum +2
+
+[_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1033128341294829640)  
+https://www.youtube.com/watch?v=yd_V9C8xYfI
