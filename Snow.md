@@ -15,4 +15,12 @@
 ## Description
 
 ## Expected results
+
+## Results on real hardware
+
 https://www.youtube.com/watch?v=Ix9Wy2jhDwI
+
+### ZX Spectrum +2 (ES) - 128K mode
+
+[_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1031314110698242160)  
+https://www.youtube.com/watch?v=ZVbOGFKhf8E
