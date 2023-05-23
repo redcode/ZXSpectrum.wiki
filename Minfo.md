@@ -12,3 +12,10 @@
 
 ## Expected results
 ![slika](https://user-images.githubusercontent.com/7780451/210280998-426bdaca-8530-44de-bb56-4f0a2794852a.png)
+
+## Results on real hardware
+
+### ZX Spectrum +2 (ES)
+
+[_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1033453084422185040)  
+https://www.youtube.com/watch?v=pIEvZc6iFf8
