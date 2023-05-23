@@ -15,6 +15,11 @@
 
 ## Results on real hardware
 
+### ZX Spectrum +2 (ES) - 48K mode
+
+[_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1031309374087499857)  
+https://www.youtube.com/watch?v=vVTb65WmSxU
+
 ### ZX Spectrum +2 (ES) - 128K mode
 
 [_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1031307983352774736)  
