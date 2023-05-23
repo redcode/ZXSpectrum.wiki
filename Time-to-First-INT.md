@@ -11,3 +11,18 @@
 <sub><sup>(hosted)</sup></sub> -
 [7z](https://cdn.discordapp.com/attachments/975281163901997086/1011561244475531274/rom_first_int.7z)
 <sub><sup>(Discord post)</sup></sub>
+
+## Description
+
+## Results on real hardware
+
+### ZX Spectrum 48K
+
+[_Tested by Ricardo Martínez Cantero_](https://discord.com/channels/848534208129138738/975281163901997086/1011962264997339136)
+
+![img](https://cdn.discordapp.com/attachments/975281163901997086/1011962264754073690/0824133532S-Video.jpg)
+![img](https://cdn.discordapp.com/attachments/975281163901997086/1011975190546223144/01.jpg)
+![img](https://cdn.discordapp.com/attachments/975281163901997086/1011975190864998480/02.jpg)
+![img](https://cdn.discordapp.com/attachments/975281163901997086/1011975191104077874/03.jpg)
+![img](https://cdn.discordapp.com/attachments/975281163901997086/1011975191334752266/04.jpg)
+![img](https://cdn.discordapp.com/attachments/975281163901997086/1011975191548678226/05.jpg)
