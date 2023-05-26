@@ -8,7 +8,7 @@
 **Download:**
 [tap](https://zxe.io/depot/software/ZX%20Spectrum/Keyboard%20%282013%29%28Bobrowski,%20Jan%29%5B%21%5D.tap)
 <sub><sup>(hosted)</sup></sub> -
-[tap](https://web.archive.org/web/20170607034437if_/http://wizard.ae.krakow.pl:80/~jb/qaop/t/keyboard.tap)
+[tap](https://web.archive.org/web/20170607034437id_/http://wizard.ae.krakow.pl:80/~jb/qaop/t/keyboard.tap)
 <sub><sup>(original URL)</sup></sub>
 
 ## Description

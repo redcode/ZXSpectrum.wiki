@@ -6,7 +6,7 @@
 **Download:**
 [zip](https://zxe.io/depot/software/ZX%20Spectrum/BBG%20%282005-11%29%28Putnik,%20Pera%29%5B%21%5D.zip)
 <sub><sup>(hosted)</sup></sub> -
-[zip](https://web.archive.org/web/20060215105531if_/http://www.ppest.org/zx/et/BBG.ZIP)
+[zip](https://web.archive.org/web/20060215105531id_/http://www.ppest.org/zx/et/BBG.ZIP)
 <sub><sup>(original URL)</sup></sub>
 
 ## Description

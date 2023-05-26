@@ -4,7 +4,7 @@
 **Download:**
 [tap](https://zxe.io/depot/software/ZX%20Spectrum/ULA%20Test%202%20%282007%29%28Bobrowski%2C%20Jan%29%5B%21%5D.tap)
 <sub><sup>(hosted)</sup></sub> -
-[tap](https://web.archive.org/web/20070704172257if_/http://wizard.ae.krakow.pl:80/~jb/qaop/ulatest2.tap)
+[tap](https://web.archive.org/web/20070704172257id_/http://wizard.ae.krakow.pl:80/~jb/qaop/ulatest2.tap)
 <sub><sup>(original URL)</sup></sub>
 
 ## Description

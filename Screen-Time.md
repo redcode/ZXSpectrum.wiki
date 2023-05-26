@@ -12,7 +12,7 @@
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Screen%20Time%20%282011-08-20%29%28Bobrowski,%20Jan%29%5B%21%5D.tap">tap</a>
 			<sub><sup>(hosted)</sup></sub> -
-			<a href="https://web.archive.org/web/20120527195827if_/http://wizard.ae.krakow.pl:80/~jb/qaop/t/stime.tap">tap</a>
+			<a href="https://web.archive.org/web/20120527195827id_/http://wizard.ae.krakow.pl:80/~jb/qaop/t/stime.tap">tap</a>
 			<sub><sup>(original URL)</sup></sub>
 		</td>
 	</tr>
@@ -22,7 +22,7 @@
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Screen%20Time%20%282007%29%28Bobrowski,%20Jan%29%5B%21%5D.tap">tap</a>
 			<sub><sup>(hosted)</sup></sub> -
-			<a href="https://web.archive.org/web/20070704172220if_/http://wizard.ae.krakow.pl:80/~jb/qaop/stime.tap">tap</a>
+			<a href="https://web.archive.org/web/20070704172220id_/http://wizard.ae.krakow.pl:80/~jb/qaop/stime.tap">tap</a>
 			<sub><sup>(original URL)</sup></sub>
 		</td>
 	</tr>

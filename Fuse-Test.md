@@ -22,7 +22,7 @@
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Fuse%20Test%20%282008-03-28%29%28Kendall,%20Philip%29%5B%21%5D.zip">zip</a>
 			<sub><sup>(hosted)</sup></sub> -
-			<a href="https://web.archive.org/web/20120120113011if_/http://www.shadowmagic.org.uk/spectrum/fusetest.zip">tap</a>
+			<a href="https://web.archive.org/web/20120120113011id_/http://www.shadowmagic.org.uk/spectrum/fusetest.zip">tap</a>
 			<sub><sup>(original URL)</sup></sub>
 		</td>
 	</tr>
