@@ -90,7 +90,7 @@
 ## Web
 
 * [Qaop](http://torinak.com/qaop)
-* [ZX Coder](https://zxcoder.org)
+* [ZX Coder](https://zxcoder.org) &nbsp;[:octocat:](https://github.com/stever/zxcoder)
 
 ## FPGA
 
