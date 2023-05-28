@@ -23,7 +23,6 @@
 * [MAME](https://mamedev.org) &nbsp;[:octocat:](https://github.com/mamedev/mame)
 * [Nuclear ZX](http://korpus.juls.savba.sk/~garabik/old/zx.html)
 * NUTRIA
-* [Qaop](http://torinak.com/qaop)
 * R80
 * RAZE &nbsp;[:octocat:](https://github.com/rodrigorc/raze)
 * [RealSpectrum](https://web.archive.org/web/20081016081659/http://www.ramsoft.bbk.org/realspec.html)
@@ -87,6 +86,11 @@
 ## Embedded
 
 * pico-zxspectrum &nbsp;[:octocat:](https://github.com/fruit-bat/pico-zxspectrum)
+
+## Web
+
+* [Qaop](http://torinak.com/qaop)
+* [ZX Coder](https://zxcoder.org)
 
 ## FPGA
 
