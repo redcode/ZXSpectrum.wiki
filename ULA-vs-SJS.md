@@ -1,3 +1,5 @@
+![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/ULA%20vs%20SJS%20v1.1%20%282023-04-22%29%28Helcmanovsky,%20Peter%29.gif)
+
 **Author:** Helcmanovsky, Peter  
 **License:** MIT  
 **Links:** [GitHub](https://github.com/MrKWatkins/ZXSpectrumNextTests)
