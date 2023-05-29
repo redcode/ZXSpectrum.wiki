@@ -10,8 +10,8 @@
 		<th>Download</th>
 	<tr>
 	<tr>
-		<td></td>
-		<td></td>
+		<td>v0.37</td>
+		<td>2018-10-22</td>
 		<td>
 			<a href="https://github.com/brendanalford/zx-diagnostics/tree/v0.37">GitHub commit</a>
 		</td>
@@ -25,4 +25,3 @@
 		</td>
 	</tr>
 </table>
-
