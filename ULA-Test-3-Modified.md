@@ -11,6 +11,8 @@
 
 ## Expected Results
 
+![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/ULA%20Test%203%20Modified%20%282007%29%28Smith,%20Christopher%20David%29%20-%2048K.gif)
+
 ## Results on real hardware
 
 ### ZX Spectrum 48K Issue 3
