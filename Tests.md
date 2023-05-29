@@ -54,7 +54,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[IR Contention]] <sup>48K</sup> &nbsp;:vertical_traffic_light: :snowman_with_snow: :black_square_button:
 * [[Issue 2-3]] <sup>48K</sup>
 * [[Issue 2-3 (BASIC)]] <sup>48K</sup>
-* [[Keyboard]] &nbsp;:joystick:
+* [[Keyboard]] &nbsp;:joystick: [:earth_africa:](https://web.archive.org/web/20170605043142/http://wizard.ae.krakow.pl:80/~jb/qaop/tests.html)
 * [[KeyJoyTest]] &nbsp;:joystick:
 * [[Latency]]
 * [[LDIR-LDDR]] <sup>48K</sup> &nbsp;:vertical_traffic_light:
