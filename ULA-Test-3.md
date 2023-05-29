@@ -24,7 +24,10 @@
 			<sub><sup>(hosted)</sup></sub>
 		</td>
 	</tr>
+</table>
 
 ## Description
 
 ## Expected Results
+
+![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/ULA%20Test%203%20%282007-0x%29%28Bobrowski,%20Jan%29%20-%2048K.gif)
