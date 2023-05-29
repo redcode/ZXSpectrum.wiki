@@ -10,3 +10,11 @@
 ## Description
 
 ## Expected Results
+
+## Results on real hardware
+
+### ZX Spectrum 48K Issue 3
+
+[_Tested by Pegaz_](https://worldofspectrum.org/forums/discussion/comment/629311/#Comment_629311)
+
+![img](https://images3.imgbox.com/71/8c/aaflahql_o.jpg)
