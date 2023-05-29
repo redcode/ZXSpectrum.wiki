@@ -130,7 +130,7 @@
 			<a href="https://github.com/brendanalford/zx-diagnostics/tree/v0.21">GitHub commit</a>
 		</td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/ZX%20Spectrum%20Diagnostics%20v0.30%20%282015-05-03%29%28Alford,%20Brendan%29%28Sources%29%5BGitHub%20dafc961c44bcd1cac889c353fce169e363c1d774%5D.tar.gz">tar.gz (sources)</a>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/ZX%20Spectrum%20Diagnostics%20v0.21%20%282015-04-21%29%28Alford,%20Brendan%29%28Sources%29%5BGitHub%20dafc961c44bcd1cac889c353fce169e363c1d774%5D.tar.gz">tar.gz (sources)</a>
 			<sub><sup>(hosted)</sup></sub> -
 			<a href="https://github.com/brendanalford/zx-diagnostics/archive/refs/tags/v0.21.tar.gz">tar.gz (sources)</a>
 			<sub><sup>(GitHub)</sup></sub>
