@@ -16,10 +16,10 @@
 			<a href="https://github.com/brendanalford/zx-diagnostics/tree/v0.37">GitHub commit</a>
 		</td>
 		<td>
-			<a href="https://zxe.io/depot/software/ZX%20Spectrum/ZX%20Spectrum%20Diagnostics%20v0.37%20%282018-10-22%29%28Alford,%20Brendan%29%5B%21%5D.zip">zip</a>,
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/ZX%20Spectrum%20Diagnostics%20v0.37%20%282018-10-22%29%28Alford,%20Brendan%29%5B%21%5D.zip">zip (binaries)</a>,
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/ZX%20Spectrum%20Diagnostics%20v0.37%20%282018-10-22%29%28Alford,%20Brendan%29%28Sources%29%5BGitHub%207f431d17b0629dedf7f5417ab517c12ccb361b8f%5D.tar.gz">tar.gz (sources)</a>
 			<sub><sup>(hosted)</sup></sub> -
-			<a href="https://github.com/brendanalford/zx-diagnostics/releases/download/v0.37/Release-v0.37.zip">zip</a>,
+			<a href="https://github.com/brendanalford/zx-diagnostics/releases/download/v0.37/Release-v0.37.zip">zip (binaries)</a>,
 			<a href="ZX Spectrum Diagnostics v0.37 (2018-10-22)(Alford, Brendan)(Sources)[GitHub 7f431d17b0629dedf7f5417ab517c12ccb361b8f].tar.gz">tar.gz (sources)</a>
 			<sub><sup>(GitHub)</sup></sub>
 		</td>
