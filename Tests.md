@@ -101,8 +101,8 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[ULA Snow Crash]] &nbsp;:snowman_with_snow:
 * [[ULA Test 2]]
 * [[ULA Test 3]]
-* [[ULA Test 3 Modified]]
 * [[ULA Test 3 All]]
+* [[ULA Test 3 Modified]]
 * [[ULA vs SJS]] &nbsp;:joystick: [:octocat:](https://github.com/MrKWatkins/ZXSpectrumNextTests)
 * [[Z80 Speed]]
 * [[Z80 Test Program]] &nbsp;:star:
