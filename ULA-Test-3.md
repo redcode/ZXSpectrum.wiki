@@ -20,6 +20,8 @@
 		<td>2007-0x</td>
 		<td><a href="https://web.archive.org/web/20070812022951/http://wizard.ae.krakow.pl:80/~jb/qaop/tests.html">Website</a></td>
 		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/ULA%20Test%203%20%282007-0x%29%28Bobrowski%2C%20Jan%29%5B%21%5D.tap">tap</a>
+			<sub><sup>(hosted)</sup></sub>
 		</td>
 	</tr>
 
