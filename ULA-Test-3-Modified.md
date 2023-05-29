@@ -17,4 +17,4 @@
 
 [_Tested by Pegaz_](https://worldofspectrum.org/forums/discussion/comment/629311/#Comment_629311)
 
-![img](https://images3.imgbox.com/71/8c/aaflahql_o.jpg)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/ULA%20Test%203%20Modified%20%282007%29%28Smith,%20Christopher%20David%29%20-%20Testing%20%7B2012-05-24%7D%7BPegaz%7D%7BZX%20Spectrum%2048K%20Issue%203%7D.jpg)
