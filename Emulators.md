@@ -94,6 +94,7 @@
 
 ## FPGA
 
+* Speccy2010 &nbsp;[:octocat:](https://github.com/mborik/speccy2010)
 * zx &nbsp;[:octocat:](https://github.com/Kyp069/zx)
 * zx48 &nbsp;[:octocat:](https://github.com/Kyp069/zx48)
 * zx48-MiSTer &nbsp;[:octocat:](https://github.com/Kyp069/zx48-MiSTer)
