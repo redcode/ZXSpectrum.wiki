@@ -102,7 +102,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[ULA Test 2]]
 * [[ULA Test 3]]
 * [[ULA Test 3 All]]
-* [[ULA Test 3 Modified]]
+* [[ULA Test 3 Modified]] &nbsp;[:earth_africa:](http://www.zxdesign.info/wideMemContention.shtml)
 * [[ULA vs SJS]] &nbsp;:joystick: [:octocat:](https://github.com/MrKWatkins/ZXSpectrumNextTests)
 * [[Z80 Speed]]
 * [[Z80 Test Program]] &nbsp;:star:
