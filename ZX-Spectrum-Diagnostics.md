@@ -114,7 +114,7 @@
 		<td>v0.30</td>
 		<td>2015-05-03</td>
 		<td>
-			<a href="">GitHub commit</a>
+			<a href="https://github.com/brendanalford/zx-diagnostics/tree/v0.30">GitHub commit</a>
 		</td>
 		<td>
 			<a href="https://zxe.io/depot/software/ZX%20Spectrum/ZX%20Spectrum%20Diagnostics%20v0.30%20%282015-05-03%29%28Alford,%20Brendan%29%28Sources%29%5BGitHub%204220792d062a9365c976c52c078cfaacfaab560f%5D.tar.gz">tar.gz (sources)</a>
