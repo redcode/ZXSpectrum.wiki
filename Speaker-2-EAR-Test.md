@@ -42,7 +42,7 @@
 
 ## Results on real hardware
 
-### 2023-04-08: ZX Spectrum 48K Issue 2, Ferranti ULA 5C112E
+### 2023-04-08: ZX Spectrum 48K Issue 2, ULA 5C112E
 
 [_Tested by Guesser_](https://discord.com/channels/654774470652723220/689220116801650811/1094616589254545532)
 
