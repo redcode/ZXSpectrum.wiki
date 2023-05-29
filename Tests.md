@@ -112,8 +112,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[ZX Spectrum Timing Tests - 48K|ZX Spectrum Timing Tests 48K]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light: :bus: [:earth_africa:](https://www.zxspectrum4.net/op_timing.php)
 * [[ZX Spectrum Timing Tests - 128K|ZX Spectrum Timing Tests 128K]] <sup>128K</sup> &nbsp;:star: :vertical_traffic_light: [:earth_africa:](https://www.zxspectrum4.net/op_timing.php)
 * [[ZX-Uno PS/2 Keyboard Test]] &nbsp;:joystick:
-* [[ZXTests (Jan Bobrowski)]]
-* [[ZXTests (Patrik Rak)]]
+* [[ZXTests]]
 
 The following test programs do not work. They are prototypes and are only included in the wiki for historical and preservation reasons:
 
