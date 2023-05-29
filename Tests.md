@@ -100,7 +100,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[ULA 48 Simple Test]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light: :black_square_button:
 * [[ULA Snow Crash]] &nbsp;:snowman_with_snow:
 * [[ULA Test 2]]
-* [[ULA Test 3]]
+* [[ULA Test 3]] &nbsp;[:earth_africa:](https://web.archive.org/web/20120525114912/http://wizard.ae.krakow.pl:80/~jb/qaop/tests.html)
 * [[ULA Test 3 All]]
 * [[ULA Test 3 Modified]] &nbsp;[:earth_africa:](http://www.zxdesign.info/wideMemContention.shtml)
 * [[ULA vs SJS]] &nbsp;:joystick: [:octocat:](https://github.com/MrKWatkins/ZXSpectrumNextTests)
