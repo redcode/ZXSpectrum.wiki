@@ -15,7 +15,7 @@
 
 ## Results on real hardware
 
-### ZX Spectrum 48K Issue 3
+### ZX Spectrum 48K Issue 3, CPU SGS Z8400AB1, ULA 6C001E-7
 
 [_Tested by Pegaz_](https://worldofspectrum.org/forums/discussion/comment/629311/#Comment_629311)
 
