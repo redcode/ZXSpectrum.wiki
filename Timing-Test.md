@@ -48,7 +48,7 @@
 		<td align="center">0: contended NOP</td>
 	</tr>
 	<tr>
-		<td align="center"></td>
+		<td align="center"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%2048K%20-%20Frame%20Duration.gif"></td>
 		<td align="center"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%2048K%20-%200%20-%20Contended%20NOP.gif"></td>
 	</tr>
 	<tr>
@@ -92,7 +92,7 @@
 		<td align="center">0: contended NOP</td>
 	</tr>
 	<tr>
-		<td align="center"></td>
+		<td align="center"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20-%20Frame%20Duration.gif"></td>
 		<td align="center"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20-%200%20-%20Contended%20NOP.gif"></td>
 	</tr>
 	<tr>
