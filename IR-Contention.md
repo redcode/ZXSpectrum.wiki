@@ -48,7 +48,9 @@
 		<td valign="top"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/IR%20Contention%20%282023-01-08%29%28Woodmass%2C%20Mark%29.gif"/></td>
 		<td valign="top">
 			Zilog NMOS<br>
-			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/IR%20Contention%20%282006-07-17%29%28Woodmass%2C%20Mark%29%20-%20Zilog%20NMOS.gif"/>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/IR%20Contention%20%282006-07-17%29%28Woodmass%2C%20Mark%29%20-%20Zilog%20NMOS.gif"/><br>
+			Zilog CMOS<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/IR%20Contention%20%282006-07-17%29%28Woodmass%2C%20Mark%29%20-%20Zilog%20CMOS.gif"/>
 		</td>
 	</tr>
 </table>
