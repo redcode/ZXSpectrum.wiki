@@ -15,3 +15,14 @@
 ## Description
 
 ## Expected results
+
+<table>
+	<tr>
+		<td>48K</td>
+		<td>128K</td>
+	</tr>
+	<tr>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Frame%20Test%20%282005-03-06%29%28Woodmass,%20Mark%29%20-%2048K.gif"></td>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Frame%20Test%20%282005-03-06%29%28Woodmass,%20Mark%29%20-%20128K.gif"></td>
+	</tr>
+</table>
