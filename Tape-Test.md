@@ -12,4 +12,30 @@
 ## Description
 
 ## Expected results
-![slika](https://user-images.githubusercontent.com/7780451/210280631-74eea966-cde1-4aa9-a525-ce70a974f81c.png)
+
+<table>
+	<tr>
+		<td align="center">Block 01</td>
+		<td align="center">Block 02</td>
+	</tr>
+	<tr>
+		<td align="center"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Tape%20Test%20%282009-08-08%29%28Woodmass,%20Mark%29%20-%20Block%2001.gif"></td>
+		<td align="center"></td>
+	</tr>
+	<tr>
+		<td align="center">Block 03</td>
+		<td align="center">Block 04</td>
+	</tr>
+	<tr>
+		<td align="center"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Tape%20Test%20%282009-08-08%29%28Woodmass,%20Mark%29%20-%20Block%2003.gif"></td>
+		<td align="center"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Tape%20Test%20%282009-08-08%29%28Woodmass,%20Mark%29%20-%20Block%2004.gif"></td>
+	</tr>
+	<tr>
+		<td align="center">Block 05</td>
+		<td align="center">Block 06</td>
+	</tr>
+	<tr>
+		<td align="center"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Tape%20Test%20%282009-08-08%29%28Woodmass,%20Mark%29%20-%20Block%2005.gif"></td>
+		<td align="center"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Tape%20Test%20%282009-08-08%29%28Woodmass,%20Mark%29%20-%20Block%2006.gif"></td>
+	</tr>
+</table>
