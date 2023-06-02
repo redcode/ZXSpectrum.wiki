@@ -20,3 +20,10 @@
 ## Expected results
 
 ![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/ZX%20Spectrum%20Timing%20Tests%20-%2048K%20v1.0%20%282010-04-06%29%28Butler%2C%20Richard%3B%20Butler%2C%20Tim%29.gif)
+
+## Results on real hardware
+
+ZX Spectrum 48K Issue 6A, CPU SGS Z8400AB1, ULA 6C001E-7 (cold / late timings)
+
+[_Tested by Matthew London_](https://discord.com/channels/654774470652723220/689220116801650811/1114277122878488676)  
+https://www.youtube.com/watch?v=--_PfyDDLkE
