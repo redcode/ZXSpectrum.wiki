@@ -57,4 +57,5 @@ TODO: Locate version tested by ICEknight.
 ### ZX Spectrum +2 (ES) - 128K mode
 
 [_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1031274064066654319)
+
 ![img](https://cdn.discordapp.com/attachments/689220116801650811/1031274063609483294/vlcsnap-2022-10-16-20h34m36s477.png)
