@@ -23,7 +23,7 @@
 
 ## Results on real hardware
 
-ZX Spectrum 48K Issue 6A, CPU SGS Z8400AB1, ULA 6C001E-7 (cold / late timings)
+### ZX Spectrum 48K Issue 6A, CPU SGS Z8400AB1, ULA 6C001E-7 (cold / late timings)
 
 [_Tested by Matthew London_](https://discord.com/channels/654774470652723220/689220116801650811/1114277122878488676)  
 https://www.youtube.com/watch?v=--_PfyDDLkE
