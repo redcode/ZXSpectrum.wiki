@@ -25,5 +25,14 @@
 
 ### ZX Spectrum 48K Issue 6A, CPU SGS Z8400AB1, ULA 6C001E-7 (cold / late timings)
 
-[_Tested by Matthew London_](https://discord.com/channels/654774470652723220/689220116801650811/1114277122878488676)  
+_Tested by Matthew London_
+
+#### [Late timings](https://discord.com/channels/654774470652723220/689220116801650811/1114277122878488676)
+
+The machine was put under an AC ventilator to cool it before setting it up:  
 https://www.youtube.com/watch?v=--_PfyDDLkE
+
+#### [Late/early timings](https://discord.com/channels/654774470652723220/689220116801650811/1115717828767658095)
+
+The machine was cold and started late, but went early during the execution of the test:  
+https://www.youtube.com/watch?v=N2XQTE18w48
