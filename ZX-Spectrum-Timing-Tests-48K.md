@@ -34,5 +34,5 @@ https://www.youtube.com/watch?v=--_PfyDDLkE
 
 #### [Late/early timings](https://discord.com/channels/654774470652723220/689220116801650811/1115717828767658095)
 
-The machine was cold and started late, but went early during the execution of the test:  
+The machine was cold and started with late timings, but went early timings during the execution of the test:  
 https://www.youtube.com/watch?v=N2XQTE18w48
