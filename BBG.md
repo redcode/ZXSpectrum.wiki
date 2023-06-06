@@ -24,3 +24,10 @@
 	</tr>
 </table>
 
+## Results on real hardware
+
+### ZX Spectrum 48K Issue 6A, CPU SGS Z8400AB1, ULA 6C001E-7
+
+[_Tested by Matthew London_](https://discord.com/channels/654774470652723220/689220116801650811/1115732304988471317)
+
+https://www.youtube.com/watch?v=8XQvG7GRtxg
