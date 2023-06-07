@@ -28,12 +28,12 @@
 
 ### ZX Spectrum 48K Issue 6A, CPU SGS Z8400AB1, ULA 6C001E-7
 
-[_Tested by Matthew London_](https://discord.com/channels/654774470652723220/689220116801650811/1115732304988471317)
+_Tested by Matthew London_
 
-The machine was put into a freezer for 20 minutes, after which it did not work properly until it warmed up a little. The test was supposedly executed when the machine was working with late timings:
+[Test #1](https://discord.com/channels/654774470652723220/689220116801650811/1115732304988471317): The machine was put into a freezer for 20 minutes, after which it did not work properly until it warmed up a little. The test was supposedly executed when the machine was working with late timings.
 
 https://www.youtube.com/watch?v=8XQvG7GRtxg
 
-The machine was pre-cooled. The [HALT2INT](https://github.com/redcode/Z80/wiki/HALT2INT) test was used to confirm that BBG was run with late timings:
+[Test #2](https://discord.com/channels/654774470652723220/689220116801650811/1115997915387805706) The machine was pre-cooled. The [HALT2INT](https://github.com/redcode/Z80/wiki/HALT2INT) test was used to confirm that BBG was run with late timings:
 
 https://www.youtube.com/watch?v=b5GoVUWfksE
