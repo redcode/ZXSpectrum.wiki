@@ -30,4 +30,10 @@
 
 [_Tested by Matthew London_](https://discord.com/channels/654774470652723220/689220116801650811/1115732304988471317)
 
+The machine was put into a freezer for 20 minutes, after which it did not work properly until it warmed up a little. The test was supposedly executed when the machine was working with late timings:
+
 https://www.youtube.com/watch?v=8XQvG7GRtxg
+
+The machine was pre-cooled. The [HALT2INT](https://github.com/redcode/Z80/wiki/HALT2INT) test was used to confirm that BBG was run with late timings:
+
+https://www.youtube.com/watch?v=b5GoVUWfksE
