@@ -27,12 +27,10 @@
 
 _Tested by Matthew London_
 
-#### [Late timings](https://discord.com/channels/654774470652723220/689220116801650811/1114277122878488676)
+* [Test 1, Late timings](https://discord.com/channels/654774470652723220/689220116801650811/1114277122878488676): The machine was put under an air conditioning vent to cool it before setting it up.
 
-The machine was put under an air conditioning vent to cool it before setting it up:  
-https://www.youtube.com/watch?v=--_PfyDDLkE
+  https://www.youtube.com/watch?v=--_PfyDDLkE
 
-#### [Late/early timings](https://discord.com/channels/654774470652723220/689220116801650811/1115717828767658095)
+* [Test 2, Late/early timings](https://discord.com/channels/654774470652723220/689220116801650811/1115717828767658095): The machine was cold and started with late timings, but went early timings during the execution of the test.
 
-The machine was cold and started with late timings, but went early timings during the execution of the test:  
-https://www.youtube.com/watch?v=N2XQTE18w48
+  https://www.youtube.com/watch?v=N2XQTE18w48
