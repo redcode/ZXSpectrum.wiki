@@ -35,7 +35,7 @@
 * Spec 32
 * Spec256
 * [Speccy](http://fms.komkon.org/Speccy)
-* [SpecEmu](https://keybase.pub/woodywoodster/specemu)
+* [SpecEmu](https://keybase.pub/woodywoodster/specemu) - [download](zxe.io/depot/software/Windows/SpecEmu/)
 * SpecIde &nbsp;[:octocat:](https://github.com/MartianGirl/SpecIde)
 * [Spectaculator](https://spectaculator.com)
 * Spectramine
