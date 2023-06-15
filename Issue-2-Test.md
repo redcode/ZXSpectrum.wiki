@@ -1,3 +1,5 @@
+![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Issue%202%20Test%20%282023-06-09%29%28Weiv%29.gif)
+
 **Author:** Weiv  
 **Release date:** 2023-06-09  
 **Links:** [Discord post](https://discord.com/channels/654774470652723220/689220116801650811/1116682610215759922)  
