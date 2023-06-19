@@ -131,3 +131,15 @@
 		<td align="center"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20-%208%20-%20128K%20Page%20RET.gif"></td>
 	</tr>
 </table>
+
+## Results on real hardware
+
+### v0.3: ZX Spectrum +3
+
+[_Tested by ZXGuesser_](https://discord.com/channels/654774470652723220/689220116801650811/1120404815315476531)
+
+![img](https://cdn.discordapp.com/attachments/689220116801650811/1120404814917009468/tvtime-output-182832.png)
+![img](https://cdn.discordapp.com/attachments/689220116801650811/1120405412919902228/tvtime-output-183048.png)
+![img](https://cdn.discordapp.com/attachments/689220116801650811/1120405789467742340/tvtime-output-183226.png)
+![img](https://cdn.discordapp.com/attachments/689220116801650811/1120406261754773595/tvtime-output-183413.png)
+![img](https://cdn.discordapp.com/attachments/689220116801650811/1120406667817910393/tvtime-output-183552.png)
