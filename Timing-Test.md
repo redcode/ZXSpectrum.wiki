@@ -144,7 +144,7 @@
 		<td align="center">0: contended NOP</td>
 	</tr>
 	<tr>
-		<td align="center"><img src=""></td>
+		<td align="center"><img src="https://cdn.discordapp.com/attachments/689220116801650811/1120410205340053534/tvtime-output-184950.png"></td>
 		<td align="center"><img src="https://cdn.discordapp.com/attachments/689220116801650811/1120408407120298074/tvtime-output-184244.png"></td>
 	</tr>
 	<tr>
