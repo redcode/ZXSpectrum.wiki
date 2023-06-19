@@ -138,11 +138,45 @@
 
 [_Tested by ZXGuesser_](https://discord.com/channels/654774470652723220/689220116801650811/1120404815315476531)
 
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1120404814917009468/tvtime-output-182832.png)
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1120405412919902228/tvtime-output-183048.png)
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1120405789467742340/tvtime-output-183226.png)
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1120406261754773595/tvtime-output-183413.png)
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1120406667817910393/tvtime-output-183552.png)
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1120407028419018883/tvtime-output-183723.png)
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1120407470725148782/tvtime-output-183910.png)
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1120407845788192919/tvtime-output-184039.png)
+<table>
+	<tr>
+		<td align="center">Frame duration</td>
+		<td align="center">0: contended NOP</td>
+	</tr>
+	<tr>
+		<td align="center"><img src=""></td>
+		<td align="center"><img src="https://cdn.discordapp.com/attachments/689220116801650811/1120408407120298074/tvtime-output-184244.png"></td>
+	</tr>
+	<tr>
+		<td align="center">1: snow effect NOP</td>
+		<td align="center">2: IN #00FE IO</td>
+	</tr>
+	<tr>
+		<td align="center"><img src="https://cdn.discordapp.com/attachments/689220116801650811/1120404814917009468/tvtime-output-182832.png"></td>
+		<td align="center"><img src="https://cdn.discordapp.com/attachments/689220116801650811/1120405412919902228/tvtime-output-183048.png"></td>
+	</tr>
+	<tr>
+		<td align="center">3: IN #00FF IO</td>
+		<td align="center">4: IN #7FFE IO</td>
+	</tr>
+	<tr>
+		<td align="center"><img src="https://cdn.discordapp.com/attachments/689220116801650811/1120405789467742340/tvtime-output-183226.png"></td>
+		<td align="center"><img src="https://cdn.discordapp.com/attachments/689220116801650811/1120406261754773595/tvtime-output-183413.png"></td>
+	</tr>
+	<tr>
+		<td align="center">5: IN #7FFF IO</td>
+		<td align="center">6: IN #FFFE IO</td>
+	</tr>
+	<tr>
+		<td align="center"><img src="https://cdn.discordapp.com/attachments/689220116801650811/1120406667817910393/tvtime-output-183552.png"></td>
+		<td align="center"><img src="https://cdn.discordapp.com/attachments/689220116801650811/1120407028419018883/tvtime-output-183723.png"></td>
+	</tr>
+	<tr>
+		<td align="center">7: IN #FFFF IO</td>
+		<td align="center">8: 128k page RET</td>
+	</tr>
+	<tr>
+		<td align="center"><img src="https://cdn.discordapp.com/attachments/689220116801650811/1120407470725148782/tvtime-output-183910.png"></td>
+		<td align="center"><img src="https://cdn.discordapp.com/attachments/689220116801650811/1120407845788192919/tvtime-output-184039.png"></td>
+	</tr>
+</table>
