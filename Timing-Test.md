@@ -134,11 +134,12 @@
 
 ## Results on real hardware
 
-### v0.3: ZX Spectrum +3 (loaded in 48K mode)
+### v0.3: ZX Spectrum +3
 
 [_Tested by ZXGuesser_](https://discord.com/channels/654774470652723220/689220116801650811/1120404815315476531)
 
 <table>
+	<tr><th colspan="2" rowspan="2">48K mode</th></tr><tr></tr>
 	<tr>
 		<td align="center">Frame duration</td>
 		<td align="center">0: contended NOP</td>
