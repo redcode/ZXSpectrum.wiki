@@ -37,12 +37,12 @@
 
 ## Description
 
-## Espected results
+## Expected results
 
-### ZX Spectrum 48K
+### v0.3
 
 <table>
-	<tr><th colspan="2" rowspan="2">v0.3</th></tr><tr></tr>
+	<tr><th colspan="2" rowspan="2">ZX Spectrum 48K</th></tr><tr></tr>
 	<tr>
 		<td align="center">Frame duration</td>
 		<td align="center">0: contended NOP</td>
@@ -86,7 +86,12 @@
 		<td align="center"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%2048K%20-%207%20-%20IN%20%23FFFF%20IO.gif"></td>
 		<td align="center"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%2048K%20-%208%20-%20128K%20Page%20RET.gif"></td>
 	</tr>
-	<tr><th colspan="2" rowspan="2">v0.2</th></tr><tr></tr>
+</table>
+
+### v0.2
+
+<table>
+	<tr><th colspan="2" rowspan="2">ZX Spectrum 48K</th></tr><tr></tr>
 	<tr>
 		<td align="center">Frame duration</td>
 		<td align="center">0: contended NOP</td>
