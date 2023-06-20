@@ -31,3 +31,8 @@
 ## Description
 
 ## Expected results
+
+Zilog NMOS<br>
+![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/ULA%20128E%20+3%20Test%20%282012-10-07%29%28azesmbog%29%20-%20Zilog%20NMOS.gif)<br>
+Zilog CMOS<br>
+![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/ULA%20128E%20+3%20Test%20%282012-10-07%29%28azesmbog%29%20-%20Zilog%20CMOS.gif)
