@@ -42,6 +42,8 @@
 
 ## Expected results
 
+![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Pattern%20%282021-09-25%29%28Woodmass,%20Mark%29.gif)
+
 ## Results on real hardware
 
 ### 2021-09-26: ZX Spectrum +2
