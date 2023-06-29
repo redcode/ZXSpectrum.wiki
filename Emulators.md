@@ -23,6 +23,7 @@
 * [MAME](https://mamedev.org) &nbsp;[:octocat:](https://github.com/mamedev/mame)
 * [Nuclear ZX](http://korpus.juls.savba.sk/~garabik/old/zx.html)
 * NUTRIA
+* QtSpecem &nbsp;[:octocat:](https://github.com/ruyrybeyro/QtSpecem)
 * R80
 * RAZE &nbsp;[:octocat:](https://github.com/rodrigorc/raze)
 * [RealSpectrum](https://web.archive.org/web/20081016081659/http://www.ramsoft.bbk.org/realspec.html)
