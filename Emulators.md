@@ -16,7 +16,7 @@
 * [KGB Spectrum Emulator](https://web.archive.org/web/19970110072718/http://www.cybercity.dk/users/ccc14241/home.html)
 * JASPE
 * JPP
-* [JSpeccy](https://jspeccy.speccy.org)
+* [JSpeccy](https://jspeccy.speccy.org) &nbsp;[:octocat:](https://github.com/jsanchezv/JSpeccy)
 * [JSSpeccy 3](https://jsspeccy.zxdemo.org) &nbsp;[:octocat:](https://github.com/gasman/jsspeccy3)
 * Klive
 * [LnxSpectrum](https://www.ilnx.cz/lnxsp)
