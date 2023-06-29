@@ -54,6 +54,7 @@
 * [Warajevo](https://worldofspectrum.net/warajevo/)
 * [X128](https://x128.speccy.cz/x128wip/x128wip.htm)
 * Xpeccy &nbsp;[:octocat:](https://github.com/samstyle/Xpeccy)
+* XZX
 * [XZX-Pro](https://web.archive.org/web/20150502004411/http://www.erik-kunze.de/xzx/)
 * YaSE
 * [Z64K](https://z64k.com)
