@@ -11,7 +11,10 @@
 
 ## Expected results
 
-![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/ULA%20128%20Timing%20Test%20%282012-10-06%29%28azesmbog%29.gif)
+Zilog NMOS<br>
+![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/ULA%20128%20Timing%20Test%20%282012-10-06%29%28azesmbog%29%20-%20Zilog%20NMOS.gif)<br>
+Zilog CMOS<br>
+![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/ULA%20128%20Timing%20Test%20%282012-10-06%29%28azesmbog%29%20-%20Zilog%20CMOS.gif)<br>
 
 ## Results on real hardware
 
