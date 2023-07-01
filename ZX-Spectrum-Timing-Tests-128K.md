@@ -74,3 +74,11 @@ _Tested by Brendon Alford_
 ```
 Timing Tests Failed (48K Mode): None
 ```
+
+### ZX Spectrum +2 (ES, Z70500 Iss 3, CPU Zilog Z8400APS/8622)
+
+_Tested by Marta Sevillano Mancilla_
+
+```
+Timing Tests Failed (48K Mode): None
+```
