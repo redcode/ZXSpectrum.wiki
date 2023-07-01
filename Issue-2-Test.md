@@ -17,5 +17,5 @@ This test shows the difference between Issue 2 and Issue 3 versions of Spectrum 
 
 [_Tested by ZXGuesser_](https://discord.com/channels/654774470652723220/689220116801650811/1116777284318273658)
 
-* **ZX Spectrum 48K Issue 2, CPU Zilog Z8400APS, ULA 5C112E:** The user can move the `X`.
-* **ZX Spectrum 48K Issue 6A, CPU SGS Z8400AB1:** The user cannot move the `X`.
+* **ZX Spectrum 48K (Issue 2, CPU Zilog Z8400APS, ULA 5C112E):** The user can move the `X`.
+* **ZX Spectrum 48K (Issue 6A, CPU SGS Z8400AB1):** The user cannot move the `X`.
