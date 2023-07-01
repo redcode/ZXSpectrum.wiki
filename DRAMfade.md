@@ -35,9 +35,9 @@
 
 ![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/DRAMfade%20%282021-09-17%29%28Woodmass,%20Mark%29.gif)
 
-## Results on real hardware (2021-09-17 version)
+## Results on real hardware
 
-### ZX Spectrum 48K Issue 3, CPU NEC D780C-1, ULA 6C001E-6
+### 2021-09-17: ZX Spectrum 48K (Issue 3, CPU NEC D780C-1, ULA 6C001E-6)
 
 _Tested by Jari Komppa_
 
