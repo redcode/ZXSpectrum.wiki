@@ -19,7 +19,16 @@
 
 ## Expected results
 
-![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/ZX%20Spectrum%20Timing%20Tests%20-%2048K%20v1.0%20%282010-04-06%29%28Butler%2C%20Richard%3B%20Butler%2C%20Tim%29%20-%20Early%20Timings.gif)
+<table>
+	<tr>
+		<td>Early timings</td>
+		<td>Late timings</td>
+	</tr>
+	<tr>
+		<td><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/ZX%20Spectrum%20Timing%20Tests%20-%2048K%20v1.0%20%282010-04-06%29%28Butler%2C%20Richard%3B%20Butler%2C%20Tim%29%20-%20Early%20Timings.gif"></td>
+		<td><img src=""></td>
+	</tr>
+</table>
 
 ## Results on real hardware
 
