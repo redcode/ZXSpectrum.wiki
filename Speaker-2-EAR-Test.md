@@ -50,7 +50,7 @@
 ![img](https://cdn.discordapp.com/attachments/689220116801650811/1094616612528717924/iss2discharge.png)
 
 
-### 2023-04-08: ZX Spectrum (48K Issue 6A)
+### 2023-04-08: ZX Spectrum 48K (Issue 6A, CPU SGS Z8400AB1)
 
 [_Tested by Guesser_](https://discord.com/channels/654774470652723220/689220116801650811/1094617120383442946)
 
