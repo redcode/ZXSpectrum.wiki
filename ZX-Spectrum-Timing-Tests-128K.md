@@ -17,3 +17,38 @@
 
 ![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/ZX%20Spectrum%20Timing%20Tests%20-%20128K%20v1.0%20%282015-03-30%29%28Butler%2C%20Richard%3B%20Butler%2C%20Tim%29%20-%20Late%20Timings.gif)
 
+## Results on real hardware
+
+### ZX Spectrum + 128K (Issue 6K, CPU SGS Z4800AB1/8406, ULA 7K010E5)
+
+_Tested by Brendon Alford_
+
+```
+Timing Tests Failed (48K Mode):
+Test 4 (Contended) R=6 loop=174 sp=23305
+Test 17 (Contended) R=22 loop=203 sp=23335
+Test 18 (Contended) R=22 loop=203 sp=23335
+Test 26 (Contended) R=75 loop=147 sp=23345
+Test 33 (Contended) R=119 loop=196 sp=23315
+```
+
+### ZX Spectrum +128K (Issue 6U, CPU Zilog Z8400APS/8609, ULA 7K010E5)
+
+_Tested by Brendon Alford_
+
+```
+Timing Tests Failed (48K Mode):
+Test 4 (Contended) R=6 loop=174 sp=23305
+Test 17 (Contended) R=22 loop=203 sp=23335
+Test 18 (Contended) R=22 loop=203 sp=23335
+Test 26 (Contended) R=75 loop=147 sp=23345
+Test 33 (Contended) R=119 loop=196 sp=23315
+```
+
+### ZX Spectrum +2 (0500 Iss 3, CPU Zilog Z8400APS/8622, ULA Amstrad 40056):
+
+_Tested by Brendon Alford_
+
+```
+Timing Tests Failed (48K Mode): None
+```
