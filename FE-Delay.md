@@ -11,7 +11,7 @@
 
 ## Results on real hardware
 
-### ZX Spectrum 48K Issue 2, CPU Zilog Z8400APS, ULA 5C112E
+### ZX Spectrum 48K (Issue 2, CPU Zilog Z8400APS, ULA 5C112E)
 
 [_Tested by Guesser_](https://discord.com/channels/654774470652723220/689220116801650811/1094760014427717722)
 
@@ -22,7 +22,7 @@
 ![img](https://cdn.discordapp.com/attachments/689220116801650811/1094760105695793273/image.png)
 ![img](https://cdn.discordapp.com/attachments/689220116801650811/1094760140252643431/image.png)
 
-### ZX Spectrum 48K Issue 6A, CPU SGS Z8400AB1
+### ZX Spectrum 48K (Issue 6A, CPU SGS Z8400AB1)
 
 [_Tested by Guesser_](https://discord.com/channels/654774470652723220/689220116801650811/1094761871237714041)
 
