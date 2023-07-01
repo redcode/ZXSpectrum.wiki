@@ -32,7 +32,7 @@ Test 26 (Contended) R=75 loop=147 sp=23345
 Test 33 (Contended) R=119 loop=196 sp=23315
 ```
 
-### ZX Spectrum +128K (Issue 6U, CPU Zilog Z8400APS/8609, ULA 7K010E5)
+### ZX Spectrum + 128K (Issue 6U, CPU Zilog Z8400APS/8609, ULA 7K010E5)
 
 _Tested by Brendon Alford_
 
