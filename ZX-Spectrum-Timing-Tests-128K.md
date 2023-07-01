@@ -54,7 +54,18 @@ Test 26 (Contended) R=75 loop=147 sp=23345
 Test 33 (Contended) R=119 loop=196 sp=23315
 ```
 
-### ZX Spectrum +2 (0500 Iss 3, CPU Zilog Z8400APS/8622, ULA Amstrad 40056):
+### ZX Spectrum + 128K (ES, Version 2-1, CPU GSS Z8400APS/8511, ULA 7K010E5) 
+
+```
+Timing Tests Failed (48K Mode):
+Test 4 (Contended) R=6 loop=174 sp=23305
+Test 17 (Contended) R=22 sp=23335
+Test 18 (Contended) R=22 sp=23335
+Test 26 (Contended) R=75 sp=23345
+Test 33 (Contended) R=119 sp=23315
+```
+
+### ZX Spectrum +2 (0500 Iss 3, CPU Zilog Z8400APS/8622, ULA Amstrad 40056)
 
 _Tested by Brendon Alford_
 
