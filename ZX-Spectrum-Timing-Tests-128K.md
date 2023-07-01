@@ -56,6 +56,8 @@ Test 33 (Contended) R=119 loop=196 sp=23315
 
 ### ZX Spectrum + 128K (ES, Version 2-1, CPU GSS Z8400APS/8511, ULA 7K010E5) 
 
+_Tested by Marta Sevillano Mancilla_
+
 ```
 Timing Tests Failed (48K Mode):
 Test 4 (Contended) R=6 loop=174 sp=23305
