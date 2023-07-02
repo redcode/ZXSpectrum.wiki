@@ -11,7 +11,7 @@
 
 ## Expected results
 
-Snow disabled<br>
+Snow effect disabled<br>
 ![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/IR%20Contention%20128%20%282023-07-02%29%28Woodmass%2C%20Mark%29.gif)
 
 ## Results on real hardware
