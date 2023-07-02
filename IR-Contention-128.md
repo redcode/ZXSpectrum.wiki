@@ -8,3 +8,7 @@
 <sub><sup>(Discord post)</sup></sub>
 
 ## Description
+
+## Expected results
+
+![img](https://zxe.io/depot/software/ZX%20Spectrum/screenshots/IR%20Contention%20128%20%282023-07-02%29%28Woodmass%2C%20Mark%29.gif)
