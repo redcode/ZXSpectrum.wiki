@@ -32,7 +32,7 @@
 
 ## Notes
 
-* The 2012-10-10 version has a bug and when loaded on a real machine or emulator using normal loading (instead of flash loading) there is a 25% chance of displaying an incorrect image.
+* The 2012-10-10 version has a bug and when loaded on a real machine, or emulator using normal loading instead of flash loading, there is a 25% chance of displaying an incorrect image.
 
 ## Expected results
 
