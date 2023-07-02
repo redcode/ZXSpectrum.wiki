@@ -19,8 +19,11 @@
 		<td align="center">1: IR Contention</td>
 	</tr>
 	<tr>
-		<td align="center"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/48K%20NEC%20Contention%20Test%20Suite%20%282008-09-14%29%28Woodmass%2C%20Mark%29%20-%200%20-%20R%20Register.gif"></td>
-		<td align="center"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/48K%20NEC%20Contention%20Test%20Suite%20%282008-09-14%29%28Woodmass%2C%20Mark%29%20-%201%20-%20IR%20Contention.gif"></td>
+		<td align="center" valign="top"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/48K%20NEC%20Contention%20Test%20Suite%20%282008-09-14%29%28Woodmass%2C%20Mark%29%20-%200%20-%20R%20Register.gif"></td>
+		<td align="center" valign="top">
+			Snow effect disabled<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/48K%20NEC%20Contention%20Test%20Suite%20%282008-09-14%29%28Woodmass%2C%20Mark%29%20-%201%20-%20IR%20Contention.gif">
+			</td>
 	</tr>
 	<tr>
 		<td align="center">2: <code>LDIR/LDDR</code></td>
