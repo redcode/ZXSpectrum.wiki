@@ -52,7 +52,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Interrupt Retriggering Test]]
 * [[IO Contend]] &nbsp;:vertical_traffic_light:
 * [[IR Contention]] <sup>48K</sup> &nbsp;:vertical_traffic_light: :snowman_with_snow: :black_square_button:
-* [[IR Contention 128]] <sup>128K</sup> &nbsp;:vertical_traffic_light: :snowman_with_snow: :black_square_button:
+* [[IR Contention 128]] <sup>128K</sup> &nbsp;:vertical_traffic_light: :snowman_with_snow:
 * [[Issue 2 Test]] <sup>48K</sup>
 * [[Issue 2-3]] <sup>48K</sup>
 * [[Issue 2-3 (BASIC)]] <sup>48K</sup>
