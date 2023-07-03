@@ -29,3 +29,11 @@
 </table>
 
 ## Description
+
+## Results on real hardware
+
+### 2011-08-20: ZX Spectrum +2 (ES)
+
+_Tested by Víctor Iborra_
+
+https://github.com/redcode/ZXSpectrum/assets/355282/5f32a1fb-3333-4bd9-89f5-9751ccf64a1c
