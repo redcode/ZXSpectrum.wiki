@@ -14,6 +14,10 @@
 
 ## Description
 
+### Notes
+
+* The test is not aligned to the interrupt and sometimes, when loaded on real hardware, the columns do not move.
+
 ## Expected results
 
 ## Results on real hardware
