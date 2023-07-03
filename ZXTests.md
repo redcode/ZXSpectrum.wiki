@@ -26,6 +26,18 @@
 		</td>
 	</tr>
 	<tr>
+		<td>v3p</td>
+		<td>2014-03-11</td>
+		<td>Rak, Patrik</td>
+		<td><a href="https://worldofspectrum.org/forums/discussion/comment/758004/#Comment_758004">Forum post</a></td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/ZXTests%20v3p%20%282014-03-11%29%28Rak,%20Patrik%29%28Sources%29%5B%21%5D.tar.gz">tar.gz (sources)</a>
+			<sub><sup>(hosted)</sup></sub> -
+			<strike><a href="http://zxds.raxoft.cz/taps/misc/zxtests-3p.zip (FILE REPLACED)">tar.gz (sources)</a></strike>
+			<sub><sup>(original URL)</sup></sub>
+		</td>
+	</tr>
+	<tr>
 		<td>v3</td>
 		<td>2011-08-24</td>
 		<td>Bobrowski, Jan</td>
