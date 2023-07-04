@@ -2,7 +2,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 
 [<sub><sub><img src="https://zxe.io/software/ZXSpectrum/images/zip-icon.svg" height="24"/></sub></sub> **ZX Spectrum - Tests (2023-07-03).7z**](https://zxe.io/depot/ZX%20Spectrum%20-%20Tests%20(2023-07-03).7z) (20.6 MiB).
 
-|        |  Emoji meaning  |
+| Emoji  |  Meaning |
 | ------ | ---------------- |
 | :star: | Recommended minimal set |
 | :vertical_traffic_light: | Memory and I/O contention |
