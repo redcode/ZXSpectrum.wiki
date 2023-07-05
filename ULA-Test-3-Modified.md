@@ -11,7 +11,7 @@
 
 ### Notes
 
-* The test resets the machine when loaded in a ZX Spectrum +2.
+* When loaded in a ZX Spectrum +2, the test resets the machine.
 
 ## Expected Results
 
