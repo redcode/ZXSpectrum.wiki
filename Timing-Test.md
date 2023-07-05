@@ -221,6 +221,54 @@
 
 ## Results on real hardware
 
+### v0.3: ZX Spectrum +2 (ES)
+
+[_Tested by Víctor Iborra_]
+
+<table>
+	<tr><th colspan="2" rowspan="2">48K mode</th></tr><tr></tr>
+	<tr>
+		<td align="center">Frame duration</td>
+		<td align="center">0: contended NOP</td>
+	</tr>
+	<tr>
+		<td align="center"><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-07-05%7D%7BIborra,%20Víctor%7D%7BZX%20Spectrum%20+2%20ES%7D%20Frame%20Duration%20%5Bsmall%5D.jpg"></td>
+		<td align="center"><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-07-05%7D%7BIborra,%20Víctor%7D%7BZX%20Spectrum%20+2%20ES%7D%200%20-%20Contended%20NOP%20%5Bsmall%5D.jpg"></td>
+	</tr>
+	<tr>
+		<td align="center">1: snow effect NOP</td>
+		<td align="center">2: IN #00FE IO</td>
+	</tr>
+	<tr>
+		<td align="center"><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-07-05%7D%7BIborra,%20Víctor%7D%7BZX%20Spectrum%20+2%20ES%7D%201%20-%20Snow%20Effect%20NOP%20%5Bsmall%5D.jpg"></td>
+		<td align="center"><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-07-05%7D%7BIborra,%20Víctor%7D%7BZX%20Spectrum%20+2%20ES%7D%202%20-%20IN%20%2300FE%20IO%20%5Bsmall%5D.jpg"></td>
+	</tr>
+	<tr>
+		<td align="center">3: IN #00FF IO</td>
+		<td align="center">4: IN #7FFE IO</td>
+	</tr>
+	<tr>
+		<td align="center"><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-07-05%7D%7BIborra,%20Víctor%7D%7BZX%20Spectrum%20+2%20ES%7D%203%20-%20IN%20%2300FF%20IO%20%5Bsmall%5D.jpg"></td>
+		<td align="center"><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-07-05%7D%7BIborra,%20Víctor%7D%7BZX%20Spectrum%20+2%20ES%7D%204%20-%20IN%20%237FFE%20IO%20%5Bsmall%5D.jpg"></td>
+	</tr>
+	<tr>
+		<td align="center">5: IN #7FFF IO</td>
+		<td align="center">6: IN #FFFE IO</td>
+	</tr>
+	<tr>
+		<td align="center"><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-07-05%7D%7BIborra,%20Víctor%7D%7BZX%20Spectrum%20+2%20ES%7D%205%20-%20IN%20%237FFF%20IO%20%5Bsmall%5D.jpg"></td>
+		<td align="center"><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-07-05%7D%7BIborra,%20Víctor%7D%7BZX%20Spectrum%20+2%20ES%7D%206%20-%20IN%20%23FFFE%20IO%20%5Bsmall%5D.jpg"></td>
+	</tr>
+	<tr>
+		<td align="center">7: IN #FFFF IO</td>
+		<td align="center">8: 128k page RET</td>
+	</tr>
+	<tr>
+		<td align="center"><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-07-05%7D%7BIborra,%20Víctor%7D%7BZX%20Spectrum%20+2%20ES%7D%207%20-%20IN%20%23FFFF%20IO%20%5Bsmall%5D.jpg"></td>
+		<td align="center"><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-07-05%7D%7BIborra,%20Víctor%7D%7BZX%20Spectrum%20+2%20ES%7D%208%20-%20128K%20Page%20RET%20%5Bsmall%5D.jpg"></td>
+	</tr>
+</table>
+
 ### v0.3: ZX Spectrum +3
 
 [_Tested by ZXGuesser_](https://discord.com/channels/654774470652723220/689220116801650811/1120404815315476531)
