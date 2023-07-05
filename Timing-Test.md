@@ -260,8 +260,16 @@
 		<td align="center" valign="top">0: contended NOP</td>
 	</tr>
 	<tr>
-		<td align="center" valign="top"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20Early%20Timings%20-%20Frame%20Duration.gif"></td>
-		<td align="center" valign="top"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20Early%20Timings%20-%200%20-%20Contended%20NOP.gif"></td>
+		<td align="center" valign="top">
+			Early and late timings<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20-%20Frame%20Duration.gif">
+		</td>
+		<td align="center" valign="top">
+			Early timings<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20Early%20Timings%20-%200%20-%20Contended%20NOP.gif"><br>
+			Late timings<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20Late%20Timings%20-%200%20-%20Contended%20NOP.gif">
+		</td>
 	</tr>
 	<tr>
 		<td align="center" valign="top">1: snow effect NOP</td>
@@ -279,7 +287,10 @@
 		<td align="center" valign="top">4: IN #7FFE IO</td>
 	</tr>
 	<tr>
-		<td align="center" valign="top"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20Early%20Timings%20-%203%20-%20IN%20%2300FF%20IO.gif"></td>
+		<td align="center" valign="top">
+			Early and late timings<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20-%203%20-%20IN%20%2300FF%20IO.gif">
+		</td>
 		<td align="center" valign="top"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20Early%20Timings%20-%204%20-%20IN%20%237FFE%20IO.gif"></td>
 	</tr>
 	<tr>
@@ -295,8 +306,14 @@
 		<td align="center" valign="top">8: 128k page RET</td>
 	</tr>
 	<tr>
-		<td align="center" valign="top"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20Early%20Timings%20-%207%20-%20IN%20%23FFFF%20IO.gif"></td>
-		<td align="center" valign="top"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20Early%20Timings%20-%208%20-%20128K%20Page%20RET.gif"></td>
+		<td align="center" valign="top">
+			Early and late timings<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20-%207%20-%20IN%20%23FFFF%20IO.gif">
+		</td>
+		<td align="center" valign="top">
+			Early and late timings<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20-%208%20-%20128K%20Page%20RET.gif">
+		</td>
 	</tr>
 </table>
 
