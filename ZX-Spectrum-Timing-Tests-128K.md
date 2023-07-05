@@ -82,3 +82,11 @@ _Tested by Marta Sevillano Mancilla_
 ```
 Timing Tests Failed (48K Mode): None
 ```
+
+### ZX Spectrum +2 (ES)
+
+[_Tested by Víctor Iborra_](https://discord.com/channels/654774470652723220/689220116801650811/1126131298436657182)
+
+```
+Timing Tests Failed (48K Mode): None
+```
