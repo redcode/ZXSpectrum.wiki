@@ -277,10 +277,17 @@
 	</tr>
 	<tr>
 		<td align="center" valign="top">
-			Snow OFF<br>
-			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20Early%20Timings%20-%201%20-%20Snow%20Effect%20NOP%20-%20Snow%20OFF.gif">
+			Early timings<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20Early%20Timings%20-%201%20-%20Snow%20Effect%20NOP.gif"><br>
+			Late timings<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20Late%20Timings%20-%201%20-%20Snow%20Effect%20NOP.gif">
 		</td>
-		<td align="center" valign="top"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20Early%20Timings%20-%202%20-%20IN%20%2300FE%20IO.gif"></td>
+		<td align="center" valign="top">
+			Early timings<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20Early%20Timings%20-%202%20-%20IN%20%2300FE%20IO.gif"><br>
+			Late timings<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20Late%20Timings%20-%202%20-%20IN%20%2300FE%20IO.gif">
+		</td>
 	</tr>
 	<tr>
 		<td align="center" valign="top">3: IN #00FF IO</td>
@@ -291,15 +298,30 @@
 			Early and late timings<br>
 			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20-%203%20-%20IN%20%2300FF%20IO.gif">
 		</td>
-		<td align="center" valign="top"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20Early%20Timings%20-%204%20-%20IN%20%237FFE%20IO.gif"></td>
+		<td align="center" valign="top">
+			Early timings<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20Early%20Timings%20-%204%20-%20IN%20%237FFE%20IO.gif"><br>
+			Late timings<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20Late%20Timings%20-%204%20-%20IN%20%237FFE%20IO.gif">
+		</td>
 	</tr>
 	<tr>
 		<td align="center" valign="top">5: IN #7FFF IO</td>
 		<td align="center" valign="top">6: IN #FFFE IO</td>
 	</tr>
 	<tr>
-		<td align="center" valign="top"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20Early%20Timings%20-%205%20-%20IN%20%237FFF%20IO.gif"></td>
-		<td align="center" valign="top"><img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20Early%20Timings%20-%206%20-%20IN%20%23FFFE%20IO.gif"></td>
+		<td align="center" valign="top">
+			Early timings<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20Early%20Timings%20-%205%20-%20IN%20%237FFF%20IO.gif"><br>
+			Late timings<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20Late%20Timings%20-%205%20-%20IN%20%237FFF%20IO.gif">
+		</td>
+		<td align="center" valign="top">
+			Early timings<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20Early%20Timings%20-%206%20-%20IN%20%23FFFE%20IO.gif"><br>
+			Late timings<br>
+			<img src="https://zxe.io/depot/software/ZX%20Spectrum/screenshots/Timing%20Test%20v0.2%20%282007-09-25%29%28Rak,%20Patrik%29%20-%2048K%20Late%20Timings%20-%206%20-%20IN%20%23FFFE%20IO.gif">
+		</td>
 	</tr>
 	<tr>
 		<td align="center" valign="top">7: IN #FFFF IO</td>
