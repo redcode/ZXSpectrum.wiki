@@ -223,7 +223,7 @@
 
 ### v0.3: ZX Spectrum +2 (ES)
 
-[_Tested by Víctor Iborra_]
+_Tested by Víctor Iborra_
 
 <table>
 	<tr><th colspan="2" rowspan="2">48K mode</th></tr><tr></tr>
