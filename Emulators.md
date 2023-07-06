@@ -27,7 +27,7 @@
 * R80
 * RAZE &nbsp;[:octocat:](https://github.com/rodrigorc/raze)
 * [RealSpectrum](https://web.archive.org/web/20081016081659/http://www.ramsoft.bbk.org/realspec.html)
-* [Retro Virtual Machine](https://www.retrovirtualmachine.org)
+* [Retro Virtual Machine](https://www.retrovirtualmachine.org) &nbsp;[:octocat:](https://github.com/jcgamestoy/retrovm1)
 * RustZX &nbsp;[:octocat:](https://github.com/rustzx/rustzx)
 * [SINCLAIR](http://www.ugr.es/~pedrom/sinclair.htm)
 * sleepdart &nbsp;[:octocat:](https://github.com/wermipls/sleepdart)
