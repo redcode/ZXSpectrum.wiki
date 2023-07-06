@@ -77,7 +77,6 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [Quick & Dirty Benchmark](Quick-&-Dirty-Benchmark)
 * [[RST 38h]]
 * [[Screen Time]]
-* [[Screen Switch Test]]
 * [[Scroll2017]] <sup>128K</sup> &nbsp;:black_square_button:
 * [[SD Exerciser]]
 * [[Snap Test]]
@@ -94,6 +93,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Tape Test]]
 * [[Test de Detección de Emulador]]
 * [[Test INT]]
+* [[Test of Screen Switching Timings]]
 * [[Test SAA]] &nbsp;:sound:
 * [[Test Takts of INT]]
 * [[Test ULAs]]
