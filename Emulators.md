@@ -94,6 +94,7 @@
 
 * [Qaop](http://torinak.com/qaop)
 * [ZX Coder](https://zxcoder.org) &nbsp;[:octocat:](https://github.com/stever/zxcoder)
+* [ZX-Dream](http://zx.researcher.su/) &nbsp;[:octocat:](https://github.com/XMypuK/zx-dream)
 
 ## FPGA
 
