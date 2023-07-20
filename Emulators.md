@@ -89,6 +89,7 @@
 
 * [ESPectrum](https://zxespectrum.speccy.org/) &nbsp;[:octocat:](https://github.com/EremusOne/ZX-ESPectrum-IDF)
 * pico-zxspectrum &nbsp;[:octocat:](https://github.com/fruit-bat/pico-zxspectrum)
+* STECCY &nbsp;[:octocat:](https://github.com/ukw100/STECCY)
 
 ## Web
 
