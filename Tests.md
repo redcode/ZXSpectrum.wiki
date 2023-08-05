@@ -93,7 +93,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Tape Test]]
 * [[Test de Detección de Emulador]]
 * [[Test INT]]
-* [[Test of Screen Switching Timings]] <sup>128K</sup>
+* [[Test of Screen Switching Timings]]
 * [[Test SAA]] &nbsp;:sound:
 * [[Test Takts of INT]]
 * [[Test ULAs]]
