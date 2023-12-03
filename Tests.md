@@ -1,6 +1,6 @@
 For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://github.com/redcode/Z80/wiki/Tests). The full collection of ZX Spectrum tests can be downloaded from here:
 
-[<sub><sub><img src="https://zxe.io/software/ZXSpectrum/images/zip-icon.svg" height="24"/></sub></sub> **ZX Spectrum - Tests (2023-07-05).7z**](https://zxe.io/depot/download/ZX%20Spectrum%20-%20Tests%20(2023-07-05).7z) (20.7 MiB).
+[<sub><sub><img src="https://zxe.io/software/ZXSpectrum/images/zip-icon.svg" height="24"/></sub></sub> **ZX Spectrum - Tests (2023-12-03).7z**](https://zxe.io/depot/download/ZX%20Spectrum%20-%20Tests%20(2023-12-03).7z) (20.7 MiB).
 
 | Emoji  |  Meaning |
 | ------ | ---------------- |
