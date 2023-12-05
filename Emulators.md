@@ -2,6 +2,7 @@
 
 * Ameba
 * Bacteria
+* BitPrism &nbsp;[:octocat:](https://gitlab.com/thomassturm/bitprism)
 * CBSpeccy
 * [#CSpect](http://dailly.blogspot.com)
 * [EightyOne](https://web.archive.org/web/20180321175726/http://www.chuntey.com) &nbsp;[:octocat:](https://sourceforge.net/projects/eightyone-sinclair-emulator)
