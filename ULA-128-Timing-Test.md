@@ -32,18 +32,18 @@ https://www.youtube.com/watch?v=GyQKfH7avfM
 
 [_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1183803763169972305)
 
-48K mode
+48K mode  
 ![img](https://cdn.discordapp.com/attachments/689220116801650811/1183803762293358612/ula128_GSZ80_48.jpg)
 
-128K mode
+128K mode  
 ![img](https://cdn.discordapp.com/attachments/689220116801650811/1183803762884747385/ula128_GSZ80_128.jpg)
 
 ### ZX Spectrum +2 (ES, Z70500 Iss 3, CPU Zilog Z8400APS/8622)
 
 [_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1183834634233053284)
 
-48K mode
+48K mode  
 ![img](https://cdn.discordapp.com/attachments/689220116801650811/1183834633301917706/ula128_Zilog_48.jpg)
 
-128K mode
+128K mode  
 ![img](https://cdn.discordapp.com/attachments/689220116801650811/1183834633981415444/ula128_Zilog_128.jpg)
