@@ -28,7 +28,7 @@ https://www.youtube.com/watch?v=vVTb65WmSxU
 [_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1031307983352774736)  
 https://www.youtube.com/watch?v=GyQKfH7avfM
 
-### ZX Spectrum 128K (ES)
+### ZX Spectrum + 128K (ES, Version 2-1, CPU GSS Z8400APS/8511, ULA 7K010E5)
 
 [_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1183803763169972305)
 
