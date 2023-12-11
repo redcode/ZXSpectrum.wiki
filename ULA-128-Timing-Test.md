@@ -27,3 +27,13 @@ https://www.youtube.com/watch?v=vVTb65WmSxU
 
 [_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1031307983352774736)  
 https://www.youtube.com/watch?v=GyQKfH7avfM
+
+### ZX Spectrum 128K (ES)
+
+[Tested by Marta Sevillano Mancilla](https://discord.com/channels/654774470652723220/689220116801650811/1183803763169972305)
+
+48K mode
+![img](https://cdn.discordapp.com/attachments/689220116801650811/1183803762293358612/ula128_GSZ80_48.jpg)
+
+128K mode
+![img](https://cdn.discordapp.com/attachments/689220116801650811/1183803762884747385/ula128_GSZ80_128.jpg)
