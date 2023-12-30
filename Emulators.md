@@ -24,6 +24,7 @@
 * [MAME](https://mamedev.org) &nbsp;[:octocat:](https://github.com/mamedev/mame)
 * [Nuclear ZX](http://korpus.juls.savba.sk/~garabik/old/zx.html)
 * NUTRIA
+* PyZXSpectrum &nbsp;[:octocat:](https://github.com/folkertvanheusden/PyZXSpectrum)
 * QtSpecem &nbsp;[:octocat:](https://github.com/ruyrybeyro/QtSpecem)
 * R80
 * RAZE &nbsp;[:octocat:](https://github.com/rodrigorc/raze)
