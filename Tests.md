@@ -15,77 +15,77 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 | :octocat: | GitHub repo or Gist link |
 | :earth_africa: | Website link |
 
-* [[+2A/+3 Floating Bus Test|2A 3 Floating Bus Test]] <sup>+2A/+3</sup> &nbsp;:bus:
-* [[48K NEC Contention Test Suite]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light:
+* [[+2A/+3 Floating Bus Test|2A 3 Floating Bus Test]] <sup>+2A/+3</sup> &nbsp; :bus:
+* [[48K NEC Contention Test Suite]] <sup>48K</sup> &nbsp; :star: :vertical_traffic_light:
 * [[Aline]] &nbsp;[:octocat:](https://github.com/Liniya/intenseofficial-mirror) [:earth_africa:](https://intenseofficial.blogspot.com/2017/09/aline-colors-in-sync.html)
-* [[AMP16K]] &nbsp;:sound:
+* [[AMP16K]] &nbsp; :sound:
 * [[AY and CPU Detection]]
-* [[AY Detection]] &nbsp;[:earth_africa:](https://www.bytedelight.com/?p=6327)
+* [[AY Detection]] &nbsp; [:earth_africa:](https://www.bytedelight.com/?p=6327)
 * [[AY Undocumented Test]]
 * [[AY/YM Test]] <sup>128K</sup>
-* [[AYtest]] &nbsp;:sound:
+* [[AYtest]] &nbsp; :sound:
 * [[BASIC Border]] <sup>48K</sup>
-* [[BBG]] &nbsp;[:earth_africa:](https://zx48.8bitchip.info/zxse.php)
+* [[BBG]] &nbsp; [:earth_africa:](https://zx48.8bitchip.info/zxse.php)
 * [[Border Time]]
 * [[Border Test 2020]]
-* [[Bright Miner]] &nbsp;:tv:
-* [[Contention]] &nbsp;:vertical_traffic_light:
+* [[Bright Miner]] &nbsp; :tv:
+* [[Contention]] &nbsp; :vertical_traffic_light:
 * [[Crap1]] <sup>48K</sup>
-* [[Currah uSpeech Tests]] &nbsp;[:octocat:](https://github.com/maziac/currah_uspeech_tests)
-* [[DiagROM]] &nbsp;[:earth_africa:](https://retroleum.co.uk/diagrom)
+* [[Currah uSpeech Tests]] &nbsp; [:octocat:](https://github.com/maziac/currah_uspeech_tests)
+* [[DiagROM]] &nbsp; [:earth_africa:](https://retroleum.co.uk/diagrom)
 * [[DRAMfade]]
-* [[Errors]] &nbsp;[:earth_africa:](http://www.formauri.es/personal/pgimeno/spec/spec.html)
+* [[Errors]] &nbsp; [:earth_africa:](http://www.formauri.es/personal/pgimeno/spec/spec.html)
 * [[EX]] <sup>48K</sup>
 * [[FE Delay]]
-* [[Float+3]] <sup>+2A/+3</sup> &nbsp;:bus:
-* [[Float128K]] <sup>128K</sup> &nbsp;:bus:
-* [[Float48K]] <sup>48K</sup> &nbsp;:bus:
-* [[FloatFFD]] <sup>128K</sup> &nbsp;:bus:
-* [[Floating Spy]] &nbsp;:star: :bus:
-* [[FPGA48]] &nbsp;:black_square_button:
+* [[Float+3]] <sup>+2A/+3</sup> &nbsp; :bus:
+* [[Float128K]] <sup>128K</sup> &nbsp; :bus:
+* [[Float48K]] <sup>48K</sup> &nbsp; :bus:
+* [[FloatFFD]] <sup>128K</sup> &nbsp; :bus:
+* [[Floating Spy]] &nbsp; :star: :bus:
+* [[FPGA48]] &nbsp; :black_square_button:
 * [[FPGA128]]
 * [[Frame]] <sup>48K</sup>
 * [[Frame Test]]
 * [[Fuse Test]]
-* [[IM0-2]] <sup>48K</sup> &nbsp;:bus:
+* [[IM0-2]] <sup>48K</sup> &nbsp; :bus:
 * [[InFF]]
 * [[INT Tester]]
 * [[Interrupt Retriggering Test]]
-* [[IO Contend]] &nbsp;:vertical_traffic_light:
-* [[IR Contention]] <sup>48K</sup> &nbsp;:vertical_traffic_light: :snowman_with_snow: :black_square_button:
-* [[IR Contention 128]] <sup>128K/+2</sup> &nbsp;:vertical_traffic_light: :snowman_with_snow:
+* [[IO Contend]] &nbsp; :vertical_traffic_light:
+* [[IR Contention]] <sup>48K</sup> &nbsp; :vertical_traffic_light: :snowman_with_snow: :black_square_button:
+* [[IR Contention 128]] <sup>128K/+2</sup> &nbsp; :vertical_traffic_light: :snowman_with_snow:
 * [[Issue 2 Test]] <sup>48K</sup>
 * [[Issue 2-3]] <sup>48K</sup>
 * [[Issue 2-3 (BASIC)]] <sup>48K</sup>
-* [[Keyboard]] &nbsp;:joystick: [:earth_africa:](https://web.archive.org/web/20170605043142/http://wizard.ae.krakow.pl:80/~jb/qaop/tests.html)
-* [[KeyJoyTest]] &nbsp;:joystick:
+* [[Keyboard]] &nbsp; :joystick: [:earth_africa:](https://web.archive.org/web/20170605043142/http://wizard.ae.krakow.pl:80/~jb/qaop/tests.html)
+* [[KeyJoyTest]] &nbsp; :joystick:
 * [[Latency]]
-* [[LDIR-LDDR]] <sup>48K</sup> &nbsp;:vertical_traffic_light:
+* [[LDIR-LDDR]] <sup>48K</sup> &nbsp; :vertical_traffic_light:
 * [[MCTest2]]
 * [[MemTest+3]] <sup>+3</sup>
 * [[Micromira Electrónica]] <sup>48K</sup>
 * [[Minfo]]
 * [[Multicolor]]
 * [[Non-Standard Tape Test]]
-* [[OTIR-OTDR]] <sup>48K</sup> &nbsp;:vertical_traffic_light:
+* [[OTIR-OTDR]] <sup>48K</sup> &nbsp; :vertical_traffic_light:
 * [[Out48K]] <sup>48K</sup>
 * [[Out7FFC]] <sup>128K</sup>
 * [[OUTI Time]] <sup>128K</sup>
 * [[Pattern]] <sup>128K</sup>
-* [[Port Demonstration]] &nbsp;:joystick:
+* [[Port Demonstration]] &nbsp; :joystick:
 * [[Prefixes]]
 * [Quick & Dirty Benchmark](Quick-&-Dirty-Benchmark)
 * [[RST 38h]]
 * [[Screen Time]]
-* [[Scroll2017]] <sup>128K</sup> &nbsp;:black_square_button:
+* [[Scroll2017]] <sup>128K</sup> &nbsp; :black_square_button:
 * [[SD Exerciser]]
 * [[Snap Test]]
-* [[Snow]] &nbsp;:snowman_with_snow:
-* [[Snow R]] &nbsp;:snowman_with_snow:
-* [[Snow Tests]] &nbsp;:snowman_with_snow:
-* [[Snow48]] &nbsp;:snowman_with_snow:
-* [[Snow128N]] <sup>128K</sup> &nbsp;:snowman_with_snow:
-* [[Sound Test]] &nbsp;:sound:
+* [[Snow]] &nbsp; :snowman_with_snow:
+* [[Snow R]] &nbsp; :snowman_with_snow:
+* [[Snow Tests]] &nbsp; :snowman_with_snow:
+* [[Snow48]] &nbsp; :snowman_with_snow:
+* [[Snow128N]] <sup>128K</sup> &nbsp; :snowman_with_snow:
+* [[Sound Test]] &nbsp; :sound:
 * [[Speaker 2 EAR Test]]
 * [[Speed Test]] <sup>128K</sup>
 * [[Tact Meter]]
@@ -94,32 +94,32 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Test de Detección de Emulador]]
 * [[Test INT]]
 * [[Test of Screen Switching Timings]] <sup>128K</sup>
-* [[Test SAA]] &nbsp;:sound:
+* [[Test SAA]] &nbsp; :sound:
 * [[Test Takts of INT]]
 * [[Test ULAs]]
-* [[Time to First INT]] &nbsp;[:octocat:](https://gist.github.com/ped7g/30a497eda02d3c221eea0b54cf82a721)
-* [[Timing Test]] &nbsp;:star: :vertical_traffic_light:
-* [[TSTP3]] &nbsp;[:earth_africa:](http://www.formauri.es/personal/pgimeno/spec/spec.html)
-* [[ULA 128 Timing Test]] <sup>128K</sup> &nbsp;:star: :vertical_traffic_light: :black_square_button:
-* [[ULA 128E +3 Test|ULA 128E 3 Test]] <sup>+2A/+3</sup> &nbsp;:star: :vertical_traffic_light: :black_square_button:
-* [[ULA 48 Simple Test]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light: :black_square_button:
-* [[ULA Snow Crash]] &nbsp;:snowman_with_snow:
-* [[ULA Test 2]] &nbsp;[:earth_africa:](https://web.archive.org/web/20070702172401/http://wizard.ae.krakow.pl:80/~jb/qaop/tests.html)
-* [[ULA Test 3]] &nbsp;[:earth_africa:](https://web.archive.org/web/20120525114912/http://wizard.ae.krakow.pl:80/~jb/qaop/tests.html)
+* [[Time to First INT]] &nbsp; [:octocat:](https://gist.github.com/ped7g/30a497eda02d3c221eea0b54cf82a721)
+* [[Timing Test]] &nbsp; :star: :vertical_traffic_light:
+* [[TSTP3]] &nbsp; [:earth_africa:](http://www.formauri.es/personal/pgimeno/spec/spec.html)
+* [[ULA 128 Timing Test]] <sup>128K</sup> &nbsp; :star: :vertical_traffic_light: :black_square_button:
+* [[ULA 128E +3 Test|ULA 128E 3 Test]] <sup>+2A/+3</sup> &nbsp; :star: :vertical_traffic_light: :black_square_button:
+* [[ULA 48 Simple Test]] <sup>48K</sup> &nbsp; :star: :vertical_traffic_light: :black_square_button:
+* [[ULA Snow Crash]] &nbsp; :snowman_with_snow:
+* [[ULA Test 2]] &nbsp; [:earth_africa:](https://web.archive.org/web/20070702172401/http://wizard.ae.krakow.pl:80/~jb/qaop/tests.html)
+* [[ULA Test 3]] &nbsp; [:earth_africa:](https://web.archive.org/web/20120525114912/http://wizard.ae.krakow.pl:80/~jb/qaop/tests.html)
 * [[ULA Test 3 All]]
-* [[ULA Test 3 Modified]] &nbsp;[:earth_africa:](http://www.zxdesign.info/wideMemContention.shtml)
-* [[ULA vs SJS]] &nbsp;:joystick: [:octocat:](https://github.com/MrKWatkins/ZXSpectrumNextTests)
+* [[ULA Test 3 Modified]] &nbsp; [:earth_africa:](http://www.zxdesign.info/wideMemContention.shtml)
+* [[ULA vs SJS]] &nbsp; :joystick: [:octocat:](https://github.com/MrKWatkins/ZXSpectrumNextTests)
 * [[Z80 Speed]]
-* [[Z80 Test Program]] &nbsp;:star:
-* [[ZX FPS Counter]] &nbsp;[:octocat:](https://github.com/ref-xx/zx_fps_counter)
-* [[ZX Spectrum Diagnostics]] &nbsp;[:octocat:](https://github.com/brendanalford/zx-diagnostics)
-* [[ZX Spectrum Keyboard Tester]] &nbsp;:joystick: [:earth_africa:](http://nuclear.mutantstargoat.com/sw/zxkeybtest)
-* [[ZX Spectrum Timing Tests - 48K|ZX Spectrum Timing Tests 48K]] <sup>48K</sup> &nbsp;:star: :vertical_traffic_light: :bus: [:earth_africa:](https://www.zxspectrum4.net/op_timing.php)
-* [[ZX Spectrum Timing Tests - 128K|ZX Spectrum Timing Tests 128K]] <sup>128K</sup> &nbsp;:star: :vertical_traffic_light: [:earth_africa:](https://www.zxspectrum4.net/op_timing.php)
-* [[ZX-Uno PS/2 Keyboard Test]] &nbsp;:joystick:
+* [[Z80 Test Program]] &nbsp; :star:
+* [[ZX FPS Counter]] &nbsp; [:octocat:](https://github.com/ref-xx/zx_fps_counter)
+* [[ZX Spectrum Diagnostics]] &nbsp; [:octocat:](https://github.com/brendanalford/zx-diagnostics)
+* [[ZX Spectrum Keyboard Tester]] &nbsp; :joystick: [:earth_africa:](http://nuclear.mutantstargoat.com/sw/zxkeybtest)
+* [[ZX Spectrum Timing Tests - 48K|ZX Spectrum Timing Tests 48K]] <sup>48K</sup> &nbsp; :star: :vertical_traffic_light: :bus: [:earth_africa:](https://www.zxspectrum4.net/op_timing.php)
+* [[ZX Spectrum Timing Tests - 128K|ZX Spectrum Timing Tests 128K]] <sup>128K</sup> &nbsp; :star: :vertical_traffic_light: [:earth_africa:](https://www.zxspectrum4.net/op_timing.php)
+* [[ZX-Uno PS/2 Keyboard Test]] &nbsp; :joystick:
 * [[ZXTests]]
 
 The following test programs do not work. They are prototypes and are only included in the wiki for historical and preservation reasons:
 
-* [[Snow Contention]] &nbsp;:snowman_with_snow:
-* [[Snow Spy]] &nbsp;:snowman_with_snow:
+* [[Snow Contention]] &nbsp; :snowman_with_snow:
+* [[Snow Spy]] &nbsp; :snowman_with_snow:
