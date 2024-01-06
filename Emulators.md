@@ -70,6 +70,7 @@
 * zx (Ivan Kosarev) &nbsp;[:octocat:](https://github.com/kosarev/zx)
 * zx (Mario Rodríguez)
 * [ZX Miracle](https://spectrumcomputing.co.uk/forums/viewtopic.php?t=9100&sid=79382ed90a9d94a5ea0c0bbf14ec2c5a)
+* ZX Speculator &nbsp;[:octocat:](https://github.com/deanthecoder/ZXSpeculator)
 * [ZX Spectrum 4 .net](https://zxspectrum4.net)
 * ZX Spectrum-Emulator
 * ZX Spin
