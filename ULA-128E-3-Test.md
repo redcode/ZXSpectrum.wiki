@@ -43,7 +43,7 @@ Zilog CMOS<br>
 
 ## Results on real hardware
 
-### 2012-10-10: ZX Spectrum +2A (ES)
+### 2012-10-10: ZX Spectrum +2A (ES, CPU Zilog, SN S039755)
 
 [_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1036360860916006992)
 
