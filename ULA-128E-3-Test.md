@@ -43,6 +43,14 @@ Zilog CMOS<br>
 
 ## Results on real hardware
 
+### 2012-10-10: ZX Spectrum +2A (ES)
+
+[_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1036360860916006992)
+
+https://www.youtube.com/watch?v=nhwXkP58B04
+
+![img](https://cdn.discordapp.com/attachments/689220116801650811/1036360860614000670/vlcsnap-2022-10-30-20h27m36s111.png)
+
 ### 2012-10-10: ZX Spectrum +3 (ES)
 
 [_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1125166823109832724)
