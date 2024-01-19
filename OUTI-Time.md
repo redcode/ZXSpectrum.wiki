@@ -43,7 +43,6 @@ https://www.youtube.com/watch?v=0_p_eT-AJyE
 
 https://www.youtube.com/watch?v=BasrlAFE73Q
 
-
 ### 2021-12-08: ZX Spectrum +2
 
 [_Tested by Richard Chandler_](https://discord.com/channels/654774470652723220/689220116801650811/1097124141645176943)
