@@ -48,6 +48,7 @@
 * Spectrum 48K Emulator
 * [Spectrum Emulator, The](https://web.archive.org/web/20100104141038/http://code.google.com/p/specem/)
 * Speculator
+* Spiffy &nbsp;[:octocat:](https://github.com/ec429/spiffy)
 * [Spud](https://aquarius.je/emulators)
 * Swan &nbsp;[:octocat:](https://github.com/zoran-vucenovic/swan)
 * [UnrealSpeccy](http://dlcorp.nedopc.com/viewforum.php?f=27&sid=c2e0b4cf9d7cdb95a68ba8b6b923e608)
