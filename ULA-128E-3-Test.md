@@ -30,9 +30,8 @@
 
 ## Description
 
-## Notes
-
-* The 2012-10-10 version has a bug and when loaded on a real machine, or emulator using normal loading instead of flash loading, there is a [25% chance](https://discord.com/channels/654774470652723220/689220116801650811/1125169017397715006) of displaying an incorrect image.
+> [!IMPORTANT]
+> The 2012-10-10 version has a bug and when loaded on a real machine, or emulator using normal loading instead of flash loading, there is a [25% chance](https://discord.com/channels/654774470652723220/689220116801650811/1125169017397715006) of displaying an incorrect image.
 
 ## Expected results
 
@@ -47,16 +46,18 @@ Zilog CMOS<br>
 
 [_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1036360860916006992)
 
+128K mode  
+
 https://www.youtube.com/watch?v=nhwXkP58B04
 
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1036360860614000670/vlcsnap-2022-10-30-20h27m36s111.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/ULA%20128E%20+3%20Test%20%282012-10-10%29%28azesmbog%29%20-%20Testing%20%7B2022-10-30%7D%7BICEknight%7D%7BZX%20Spectrum%20+2A%20ES%3B%20CPU%20Zilog%3B%20SN%20S039755%7D%20128K%20mode.png)
 
 ### 2012-10-10: ZX Spectrum +3 (ES)
 
 [_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1125166823109832724)
 
 Displaying a correct screen (75% chance)  
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1125171219197599764/IMG_20230702_230606.jpg)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/ULA%20128E%20+3%20Test%20%282012-10-10%29%28azesmbog%29%20-%20Testing%20%7B2023-07-02%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+3%20ES%7D.jpg)
 
 Displaying an incorrect screen (25% chance)  
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1125166822635884575/IMG_20230702_224937.jpg)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/ULA%20128E%20+3%20Test%20%282012-10-10%29%28azesmbog%29%20-%20Testing%20%7B2023-07-02%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+3%20ES%7D%20incorrect%20screen.jpg)
