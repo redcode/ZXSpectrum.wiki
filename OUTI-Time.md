@@ -47,4 +47,4 @@ https://www.youtube.com/watch?v=BasrlAFE73Q
 
 [_Tested by Richard Chandler_](https://discord.com/channels/654774470652723220/689220116801650811/1097124141645176943)
 
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1097124141435469824/20230416_123843.jpg)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/OUTI%20Time%20%282021-12-08%29%28Woodmass,%20Mark%29%20-%20Testing%20%7B2023-04-16%7D%7BChandler,%20Richard%7D%7BZX%20Spectrum%20+2%7D.jpg)
