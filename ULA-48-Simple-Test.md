@@ -22,4 +22,4 @@ Zilog CMOS<br>
 
 [_Tested by Richard Chandler_](https://discord.com/channels/654774470652723220/689220116801650811/1104898685235626014)
 
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1104898685038497802/20230507_233218.jpg)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/ULA%2048%20Simple%20Test%20%282012-10-06%29%28azesmbog%29%20-%20Testing%20%7B2023-05-08%7D%7BChandler,%20Richard%7D%7BZX%20Spectrum%2048K%7D.jpg)
