@@ -15,15 +15,15 @@
 
 [_Tested by Guesser_](https://discord.com/channels/654774470652723220/689220116801650811/1094760014427717722)
 
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1094760014117343262/image.png)
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1094760036854677614/image.png)
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1094760055406088352/image.png)
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1094760080655794296/image.png)
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1094760105695793273/image.png)
-![img](https://cdn.discordapp.com/attachments/689220116801650811/1094760140252643431/image.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/FE%20Delay%20%282023-04-10%29%28Weiv%29%20-%20Testing%20%7B2023-04-10%7D%7BGuesser%7D%7BZX%20Spectrum%2048K%20Issue%202%3B%20CPU%20Zilog%20Z8400APS%3B%20ULA%205C112E%7D%20%5B1%20of%206%5D.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/FE%20Delay%20%282023-04-10%29%28Weiv%29%20-%20Testing%20%7B2023-04-10%7D%7BGuesser%7D%7BZX%20Spectrum%2048K%20Issue%202%3B%20CPU%20Zilog%20Z8400APS%3B%20ULA%205C112E%7D%20%5B2%20of%206%5D.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/FE%20Delay%20%282023-04-10%29%28Weiv%29%20-%20Testing%20%7B2023-04-10%7D%7BGuesser%7D%7BZX%20Spectrum%2048K%20Issue%202%3B%20CPU%20Zilog%20Z8400APS%3B%20ULA%205C112E%7D%20%5B3%20of%206%5D.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/FE%20Delay%20%282023-04-10%29%28Weiv%29%20-%20Testing%20%7B2023-04-10%7D%7BGuesser%7D%7BZX%20Spectrum%2048K%20Issue%202%3B%20CPU%20Zilog%20Z8400APS%3B%20ULA%205C112E%7D%20%5B4%20of%206%5D.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/FE%20Delay%20%282023-04-10%29%28Weiv%29%20-%20Testing%20%7B2023-04-10%7D%7BGuesser%7D%7BZX%20Spectrum%2048K%20Issue%202%3B%20CPU%20Zilog%20Z8400APS%3B%20ULA%205C112E%7D%20%5B5%20of%206%5D.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/FE%20Delay%20%282023-04-10%29%28Weiv%29%20-%20Testing%20%7B2023-04-10%7D%7BGuesser%7D%7BZX%20Spectrum%2048K%20Issue%202%3B%20CPU%20Zilog%20Z8400APS%3B%20ULA%205C112E%7D%20%5B6%20of%206%5D.png)
 
 ### ZX Spectrum 48K (Issue 6A, CPU SGS Z8400AB1)
 
 [_Tested by Guesser_](https://discord.com/channels/654774470652723220/689220116801650811/1094761871237714041)
 
-https://user-images.githubusercontent.com/355282/232308904-f5fb8c24-722e-4cfb-951c-505f1a03672b.mp4
+https://github.com/redcode/ZXSpectrum/assets/355282/a03bd839-3333-44de-ba71-e13e1348f655
