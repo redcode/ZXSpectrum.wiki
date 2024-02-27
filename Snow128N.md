@@ -20,7 +20,6 @@
 
 [_Tested by Richard Chandler_](https://discord.com/channels/654774470652723220/689220116801650811/1092898353102196888)
 
-https://user-images.githubusercontent.com/355282/232310077-ad895486-5320-403c-b744-af208afdb7a1.mp4
+https://github.com/redcode/ZXSpectrum/assets/355282/c2e6b5f8-e6eb-42f3-889b-fed4ade100d2
 
-https://user-images.githubusercontent.com/355282/232310089-0c80d355-16d9-4d05-8040-a5a073bcd078.mp4
-
+https://github.com/redcode/ZXSpectrum/assets/355282/46550443-e353-4767-b02d-845486185722
