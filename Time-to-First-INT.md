@@ -20,9 +20,9 @@
 
 [_Tested by Ricardo Martínez Cantero_](https://discord.com/channels/848534208129138738/975281163901997086/1011962264997339136)
 
-![img](https://cdn.discordapp.com/attachments/975281163901997086/1011962264754073690/0824133532S-Video.jpg)
-![img](https://cdn.discordapp.com/attachments/975281163901997086/1011975190546223144/01.jpg)
-![img](https://cdn.discordapp.com/attachments/975281163901997086/1011975190864998480/02.jpg)
-![img](https://cdn.discordapp.com/attachments/975281163901997086/1011975191104077874/03.jpg)
-![img](https://cdn.discordapp.com/attachments/975281163901997086/1011975191334752266/04.jpg)
-![img](https://cdn.discordapp.com/attachments/975281163901997086/1011975191548678226/05.jpg)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Time%20to%20First%20INT%20%282022-08-23%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2022-08-24%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%7D%20%5B1%5D.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Time%20to%20First%20INT%20%282022-08-23%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2022-08-24%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%7D%20%5B2%5D.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Time%20to%20First%20INT%20%282022-08-23%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2022-08-24%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%7D%20%5B3%5D.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Time%20to%20First%20INT%20%282022-08-23%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2022-08-24%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%7D%20%5B4%5D.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Time%20to%20First%20INT%20%282022-08-23%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2022-08-24%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%7D%20%5B5%5D.png)
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Time%20to%20First%20INT%20%282022-08-23%29%28Helcmanovsky,%20Peter%29%20-%20Testing%20%7B2022-08-24%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%2048K%7D%20%5B6%5D.png)
