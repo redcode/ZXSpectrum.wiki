@@ -101,6 +101,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Time to First INT]] &nbsp; [:octocat:](https://gist.github.com/ped7g/30a497eda02d3c221eea0b54cf82a721)
 * [[Timing Test]] &nbsp; :star: :vertical_traffic_light:
 * [[TSTP3]] &nbsp; [:earth_africa:](http://www.formauri.es/personal/pgimeno/spec/spec.html)
+* [[TZX Test Files]]
 * [[ULA 128 Timing Test]] <sup>128K</sup> &nbsp; :star: :vertical_traffic_light: :black_square_button:
 * [[ULA 128E +3 Test|ULA 128E 3 Test]] <sup>+2A/+3</sup> &nbsp; :star: :vertical_traffic_light: :black_square_button:
 * [[ULA 48 Simple Test]] <sup>48K</sup> &nbsp; :star: :vertical_traffic_light: :black_square_button:
