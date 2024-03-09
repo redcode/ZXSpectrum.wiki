@@ -8,7 +8,7 @@
 * DeZog - The Z80 Debugger &nbsp;[:octocat:](https://github.com/maziac/DeZog)
 * [Klive IDE](https://dotneteer.github.io/kliveide) &nbsp;[:octocat:](https://github.com/Dotneteer/kliveide)
 * [SpectNet IDE](https://dotneteer.github.io/spectnetide) &nbsp;[:octocat:](https://github.com/Dotneteer/spectnetide)
-* [Felix](https://github.com/adigostin/felix)
+* Felix &nbsp;[:octocat:](https://github.com/adigostin/felix)
 
 ### Reverse engineering
 
