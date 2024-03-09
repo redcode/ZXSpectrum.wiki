@@ -1,5 +1,6 @@
 * http://opensourcezx.untergrund.net
 * https://sinclair.wiki.zxnet.co.uk/wiki
+* https://www.sinclaircollection.site
 * https://speccy.cz
 * https://speccy.info
 * https://speccy.org
