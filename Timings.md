@@ -1,3 +1,11 @@
+| Model | Frame | Scanline | Paper line | Lateral border | HBLANK | INT    |
+| ----- | ----- | -------- | ---------- | -------------- | ------ | ------ |
+| ZX Spectrum |
+| ZX Spectrum (NTSC) |
+| ZX Spectrum + 128K |
+| ZX Spectrum +2A/+3/+2B/+3B |
+
+
 ### Issue 2
 
 [_Tested by Guesser_](https://discord.com/channels/654774470652723220/689220116801650811/1103339101245157446)
