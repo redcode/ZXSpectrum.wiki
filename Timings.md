@@ -1,7 +1,7 @@
-| Model                      | CPU Hz  | Frame    | Scanline | Paper line | Lateral border | HBLANK | INT          |
-| :------------------------- | ------: | -------: | -------: | ---------: | -------------: | -----: | -----------: |
-| ZX Spectrum                | 3500000 |    69888 |      224 |        128 |             24 |     48 | -14336 / 32  |
-| ZX Spectrum (NTSC)         |         |          |          |            |                |        |              |
+| Model                      | CPU Hz  | Frame    | Scanline | Paper line | Lateral border | HBLANK | INT        |
+| :------------------------- | ------: | -------: | -------: | ---------: | -------------: | -----: | ---------: |
+| ZX Spectrum                | 3500000 |    69888 |      224 |        128 |             24 |     48 | -14336/32  |
+| ZX Spectrum (NTSC)         |         |          |          |            |                |        |            |
 | ZX Spectrum + 128K         |
 | ZX Spectrum +2A/+3/+2B/+3B |
 
