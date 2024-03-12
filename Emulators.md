@@ -89,11 +89,12 @@
 * [zxsp](https://k1.spdns.de/Develop/Projects/zxsp-osx/Distributions/) &nbsp;[:octocat:](https://github.com/Megatokio/zxsp)
 * ZXSpectr
 
-## Embedded
+## Embedded / Bare Metal
 
 * [ESPectrum](https://zxespectrum.speccy.org/) &nbsp;[:octocat:](https://github.com/EremusOne/ZX-ESPectrum-IDF)
 * pico-zxspectrum &nbsp;[:octocat:](https://github.com/fruit-bat/pico-zxspectrum)
 * STECCY &nbsp;[:octocat:](https://github.com/ukw100/STECCY)
+* [ZXBaremulator](https://zxmini.speccy.org/es/index.html)
 
 ## Web
 
