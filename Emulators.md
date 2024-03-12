@@ -5,6 +5,7 @@
 * BitPrism &nbsp;[:octocat:](https://gitlab.com/thomassturm/bitprism)
 * CBSpeccy
 * [#CSpect](http://dailly.blogspot.com)
+* [DelphiSpec](https://www.zophar.net/sinclair/delphispec.html)
 * [EightyOne](https://web.archive.org/web/20180321175726/http://www.chuntey.com) &nbsp;[:octocat:](https://sourceforge.net/projects/eightyone-sinclair-emulator)
 * EmuZGL
 * [EmuZWin](https://web.archive.org/web/20061005014624/http://bonanzas.rinet.ru:80/apps/EmuZWin_Eng.htm)
