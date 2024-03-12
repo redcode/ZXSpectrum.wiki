@@ -34,6 +34,7 @@
 * [RealSpectrum](https://web.archive.org/web/20081016081659/http://www.ramsoft.bbk.org/realspec.html)
 * [Retro Virtual Machine](https://www.retrovirtualmachine.org) &nbsp;[:octocat:](https://github.com/jcgamestoy/retrovm1)
 * RustZX &nbsp;[:octocat:](https://github.com/rustzx/rustzx)
+* [Sinclairean](https://www.zophar.net/sinclair/sinclairean.html) <sup>[Zophar's Domain](https://www.zophar.net/sinclair/sinclairean.html)</sup>
 * [SINCLAIR](http://www.ugr.es/~pedrom/sinclair.htm)
 * sleepdart &nbsp;[:octocat:](https://github.com/wermipls/sleepdart)
 * [SoftSpectrum 48](https://softspectrum48.weebly.com)
@@ -76,7 +77,7 @@
 * [ZX Miracle](https://spectrumcomputing.co.uk/forums/viewtopic.php?t=9100&sid=79382ed90a9d94a5ea0c0bbf14ec2c5a)
 * ZX Speculator &nbsp;[:octocat:](https://github.com/deanthecoder/ZXSpeculator)
 * [ZX Spectrum 4 .net](https://zxspectrum4.net)
-* ZX Spectrum-Emulator
+* ZX-Spectrum Emulator <sup>[old-dos.ru](http://old-dos.ru/index.php?page=files&mode=files&do=show&id=101495)</sup>
 * ZX Spin
 * ZX-Emul
 * ZX-JAM
