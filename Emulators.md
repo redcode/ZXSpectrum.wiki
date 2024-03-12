@@ -13,6 +13,7 @@
 * Finspe
 * [Fuse](https://fuse-emulator.sourceforge.net)
 * [GLECK](https://web.archive.org/web/20071219144718/http://gleck.emuunlim.com:80/)
+* [Glukalka](http://www.sanarin.ru/glukalka/)
 * [InkSpector](http://www.inkland.org.uk/inkspector)
 * [KGB Spectrum Emulator](https://web.archive.org/web/19970110072718/http://www.cybercity.dk/users/ccc14241/home.html)
 * JASPE
