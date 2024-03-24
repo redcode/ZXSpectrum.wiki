@@ -42,3 +42,5 @@ TheMartian's addition:
 Recommendation for game writers — to avoid the snow effect you need to make sure that the interrupt vector does not get into the slow memory. It is safer and easiest to place it in addresses $8000… $BFFF (register I within $80… $BF) — on machines with snow it's always fast memory page.
 
 Weiv 2022-10-20
+
+Additional and updated information here: https://www.spectrumcomputing.co.uk/forums/viewtopic.php?t=8240
