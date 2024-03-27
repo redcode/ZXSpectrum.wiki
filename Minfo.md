@@ -19,3 +19,9 @@
 
 [_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1033453084422185040)  
 https://www.youtube.com/watch?v=pIEvZc6iFf8
+
+### ZX Soectrum +2 (ES)
+
+[_Tested by Víctor Iborra_](https://discord.com/channels/654774470652723220/689220116801650811/1222480949552349204)
+
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/Minfo%20%282011-08-20%29%28Bobrowski,%20Jan%29%20-%20Testing%20%7B2024-03-27%7D%7BIborra,%20Víctor%7D%7BZX%20Spectrum%20+2%20ES%7D.jpg)
