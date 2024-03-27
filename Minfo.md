@@ -20,7 +20,7 @@
 [_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1033453084422185040)  
 https://www.youtube.com/watch?v=pIEvZc6iFf8
 
-### ZX Soectrum +2 (ES)
+### ZX Spectrum +2 (ES)
 
 [_Tested by Víctor Iborra_](https://discord.com/channels/654774470652723220/689220116801650811/1222480949552349204)
 
