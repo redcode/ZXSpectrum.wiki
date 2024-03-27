@@ -35,6 +35,6 @@ https://www.youtube.com/watch?v=pIEvZc6iFf8
 
 ### ZX Spectrum +2A (ES, CPU Zilog)
 
-[_Tested by ICEknight_]()
+_Tested by ICEknight_
 
 https://www.youtube.com/watch?v=uy5YW-s5mWk
