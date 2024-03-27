@@ -45,3 +45,9 @@
 [_Tested by The Mighty Dopethrone_](https://worldofspectrum.org/forums/discussion/comment/927776/#Comment_927776)
 
 https://www.youtube.com/watch?v=ElT8Qv2V5xU
+
+### 2017-11-15: ZX Spectrum +2 (ES)
+
+[_Tested by Víctor Iborra_](https://discord.com/channels/654774470652723220/689220116801650811/1222476473236197376)
+
+[Video](https://zxe.io/depot/testing/ZX%20Spectrum/Test%20of%20Screen%20Switching%20Timings%20%282017-11-15%29%28Weiv%29%20-%20Testing%20%7B2024-03-27%7D%7BIborra,%20Víctor%7D%7BZX%20Spectrum%20+2%20ES%7D.mp4)
