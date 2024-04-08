@@ -155,3 +155,53 @@
 ## Description
 
 ## Expected results
+
+## Results on real hardware
+
+### Unnamed variation (2021-09-13): ZX Spectrum 48K (Issue 3, CPU NEC D780C-1, ULA 6C001E-6)
+
+_Tested by Jari Komppa_
+
+https://github.com/redcode/ZXSpectrum/assets/355282/5f57cc29-f117-466a-892d-502bd4db404e
+
+### var b2: ZX Spectrum 48K (Issue 3, CPU NEC D780C-1, ULA 6C001E-6)
+
+_Tested by Jari Komppa_
+
+https://github.com/redcode/ZXSpectrum/assets/355282/8788a6b4-4d4b-447f-8565-e05108183ed0
+
+### var b3: ZX Spectrum 48K (Issue 3, CPU NEC D780C-1, ULA 6C001E-6)
+
+_Tested by Jari Komppa_
+
+https://github.com/redcode/ZXSpectrum/assets/355282/18119e8e-1a3f-4a41-9260-9fd471c72f77
+
+### var b5: ZX Spectrum 48K (Issue 3, CPU NEC D780C-1, ULA 6C001E-6)
+
+_Tested by Jari Komppa_
+
+https://github.com/redcode/ZXSpectrum/assets/355282/5af3f5d9-b70a-4119-8344-631aee3ffd74
+
+### var b6: ZX Spectrum 48K (Issue 3, CPU NEC D780C-1, ULA 6C001E-6)
+
+_Tested by Jari Komppa_
+
+[Video](https://zxe.io/depot/testing/ZX%20Spectrum/Snow48%20%28var%20b6%29%20%282021-09-15%29%28azesmbog%29%20-%20Testing%20%7B2021-09-15%7D%7BKomppa,%20Jari%7D%7BZX%20Spectrum%2048K%20Issue%203%20%23001-158303%3B%20CPU%20NEC%20D780C-1%3B%20ULA%206C001E-6%7D.mp4)
+
+### var b7: ZX Spectrum 48K (Issue 3, CPU NEC D780C-1, ULA 6C001E-6)
+
+_Tested by Jari Komppa_
+
+[Video](https://zxe.io/depot/testing/ZX%20Spectrum/Snow48%20%28var%20b7%29%20%282021-09-16%29%28azesmbog%29%20-%20Testing%20%7B2021-09-16%7D%7BKomppa,%20Jari%7D%7BZX%20Spectrum%2048K%20Issue%203%20%23001-158303%3B%20CPU%20NEC%20D780C-1%3B%20ULA%206C001E-6%7D.mp4)
+
+### var b9: ZX Spectrum 48K (Issue 3, CPU NEC D780C-1, ULA 6C001E-6)
+
+_Tested by Jari Komppa_
+
+[Video](https://zxe.io/depot/testing/ZX%20Spectrum/Snow48%20%28var%20b9%29%20%282021-09-17%29%28azesmbog%29%20-%20Testing%20%7B2021-09-17%7D%7BKomppa,%20Jari%7D%7BZX%20Spectrum%2048K%20Issue%203%20%23001-158303%3B%20CPU%20NEC%20D780C-1%3B%20ULA%206C001E-6%7D.mp4)
+
+### var c0: ZX Spectrum 48K (Issue 3, CPU NEC D780C-1, ULA 6C001E-6)
+
+_Tested by Jari Komppa_
+
+[Video](https://zxe.io/depot/testing/ZX%20Spectrum/Snow48%20%28var%20c0%29%20%282021-09-18%29%28azesmbog%29%20-%20Testing%20%7B2021-09-18%7D%7BKomppa,%20Jari%7D%7BZX%20Spectrum%2048K%20Issue%203%20%23001-158303%3B%20CPU%20NEC%20D780C-1%3B%20ULA%206C001E-6%7D.mp4)
