@@ -82,6 +82,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[SD Exerciser]]
 * [[Snap Test]]
 * [[Snow]] &nbsp; :snowman_with_snow:
+* [[Snow Contention]] &nbsp; :snowman_with_snow:
 * [[Snow R]] &nbsp; :snowman_with_snow:
 * [[Snow Tests]] &nbsp; :snowman_with_snow:
 * [[Snow48]] &nbsp; :snowman_with_snow:
@@ -123,5 +124,4 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 
 The following test programs do not work. They are prototypes and are only included in the wiki for historical and preservation reasons:
 
-* [[Snow Contention]] &nbsp; :snowman_with_snow:
 * [[Snow Spy]] &nbsp; :snowman_with_snow:
