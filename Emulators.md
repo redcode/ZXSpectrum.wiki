@@ -45,6 +45,7 @@
 * [SpecEmu](https://specemu.zxe.io)
 * SpecIde &nbsp;[:octocat:](https://github.com/MartianGirl/SpecIde)
 * [Spectaculator](https://spectaculator.com)
+* Spectral &nbsp;[:octocat:](https://github.com/r-lyeh/spectral)
 * Spectramine
 * Spectre
 * SpectrEm
