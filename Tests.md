@@ -115,6 +115,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Z80 Speed]]
 * [[Z80 Test Program]] &nbsp; :star:
 * [[ZX FPS Counter]] &nbsp; [:octocat:](https://github.com/ref-xx/zx_fps_counter)
+* [[ZX Input Lag Test]] &nbsp; [:octocat:](https://github.com/dcrespo3d/ZX-Input-Lag-Test)
 * [[ZX Spectrum Diagnostics]] &nbsp; [:octocat:](https://github.com/brendanalford/zx-diagnostics)
 * [[ZX Spectrum Keyboard Tester]] &nbsp; :joystick: [:earth_africa:](http://nuclear.mutantstargoat.com/sw/zxkeybtest)
 * [[ZX Spectrum Timing Tests - 48K|ZX Spectrum Timing Tests 48K]] <sup>48K</sup> &nbsp; :star: :vertical_traffic_light: :bus: [:earth_africa:](https://www.zxspectrum4.net/op_timing.php)
