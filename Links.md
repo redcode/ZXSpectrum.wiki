@@ -6,6 +6,7 @@
 * https://speccy.org
 * https://speccy4ever.speccy.org
 * https://spectrumcomputing.co.uk
+* https://spectrumforeveryone.com
 * https://timexsinclair.com
 * https://tzxvault.org
 * https://vtrd.in
