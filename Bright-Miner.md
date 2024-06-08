@@ -10,3 +10,11 @@
 <sub><sup>(Discord post)</sup></sub>
 
 ## Description
+
+## Results on real hardware
+
+### ZX Spectrum +2
+
+[_Tested by ICEknight_](https://discord.com/channels/654774470652723220/689220116801650811/1248780795531759768)
+
+https://youtu.be/z6YZQ7PzfJg
