@@ -9,6 +9,7 @@
 * https://spectrumforeveryone.com
 * https://timexsinclair.com
 * https://tzxvault.org
+* https://vk.com/tapeversion
 * https://vtrd.in
 * https://worldofspectrum.net
 * https://worldofspectrum.org
