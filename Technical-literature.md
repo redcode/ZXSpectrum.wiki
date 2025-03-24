@@ -29,5 +29,13 @@
 ## Discussions, wikis and forum threads
 
 * [Sinclair Wiki](https://sinclair.wiki.zxnet.co.uk/wiki/Main_Page)
+* [Spectrum Computing](https://spectrumcomputing.co.uk/forums/)
+	* [Exact emulation of the Snow effect](https://spectrumcomputing.co.uk/forums/viewtopic.php?t=8240)
 * [World of Spectrum](https://worldofspectrum.org/forums/)
-	* [Contention and floating bus timing](https://worldofspectrum.org/forums/discussion/17551/contention-and-floating-bus-timing)
+	* [Contention and floating bus timing](https://worldofspectrum.org/forums/discussion/17551)
+	* [Exact emulation of the Snow effect](https://worldofspectrum.org/forums/discussion/60672)
+	* [Need help from people with a +2A/+3](https://worldofspectrum.org/forums/discussion/55142)
+	* [ULA RAS, CAS cycles, refresh and "snow effect"](https://worldofspectrum.org/forums/discussion/18225)
+	* [ULA snow effect](https://worldofspectrum.org/forums/discussion/46212)
+* [ZX-PK.ru: Speccy наш выбор](https://zx-pk.ru/forum.php)
+	* [Точная эмуляция эффекта снега](https://zx-pk.ru/threads/34737-tochnaya-emulyatsiya-effekta-snega.html)
