@@ -28,6 +28,8 @@
 
 ## Discussions, wikis and forum threads
 
+* [foro.speccy.org: El Foro del Spectrum](https://foro.speccy.org)
+	* [Spectrum +2A floating bus puerto](https://foro.speccy.org/viewtopic.php?t=4656)
 * [Sinclair Wiki](https://sinclair.wiki.zxnet.co.uk/wiki/Main_Page)
 * [Spectrum Computing](https://spectrumcomputing.co.uk/forums/)
 	* [Exact emulation of the Snow effect](https://spectrumcomputing.co.uk/forums/viewtopic.php?t=8240)
