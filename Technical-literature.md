@@ -35,6 +35,7 @@
 	* [Exact emulation of the Snow effect](https://spectrumcomputing.co.uk/forums/viewtopic.php?t=8240)
 * [World of Spectrum](https://worldofspectrum.org/forums/)
 	* [Contention and floating bus timing](https://worldofspectrum.org/forums/discussion/17551)
+	* [Detecting Spectrum models](https://worldofspectrum.org/forums/discussion/24242)
 	* [Exact emulation of the Snow effect](https://worldofspectrum.org/forums/discussion/60672)
 	* [Interrupt timings](https://worldofspectrum.org/forums/discussion/6960)
 	* [Need help from people with a +2A/+3](https://worldofspectrum.org/forums/discussion/55142)
