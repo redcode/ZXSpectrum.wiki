@@ -36,6 +36,7 @@
 * [World of Spectrum](https://worldofspectrum.org/forums/)
 	* [Contention and floating bus timing](https://worldofspectrum.org/forums/discussion/17551)
 	* [Exact emulation of the Snow effect](https://worldofspectrum.org/forums/discussion/60672)
+	* [Interrupt timings](https://worldofspectrum.org/forums/discussion/6960)
 	* [Need help from people with a +2A/+3](https://worldofspectrum.org/forums/discussion/55142)
 	* [ULA RAS, CAS cycles, refresh and "snow effect"](https://worldofspectrum.org/forums/discussion/18225)
 	* [ULA snow effect](https://worldofspectrum.org/forums/discussion/46212)
