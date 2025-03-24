@@ -1,4 +1,4 @@
-# Articles
+## Articles
 
 | Title | Date | Author |
 | --- | --- | --- |
@@ -7,7 +7,7 @@
 | [Harlequin](http://www.zxdesign.info/thebeginning.shtml) | 2007/2008 | Smith, Christopher David |
 | [The Definitive Programmer’s Guide to Using the Floating Bus Trick on the ZX Spectrum; or, How to Keep Your Bus Afloat](http://sky.relative-path.com/zx/floating_bus.html) | 2019-12-21 | Panov, Astamur |
 
-# Documents
+## Documents
 
 | Title | Edition | Date | Author | Download |
 | --- | --- | --- | --- | --- |
@@ -25,3 +25,9 @@
 | ZX Spectrum Video RAM Memory                                                        |              | 2005-08-29 | Nagy, Marián             | [pdf](https://zxe.io/depot/documents/technical/ZX%20Spectrum%20Video%20RAM%20Memory%20%282005-08-29%29%28Nagy,%20Marián%29%28en%29%5B%21%5D.pdf) |
 | ZX Spectrum Video RAM Memory                                                        |              | 2009-04-01 | Nagy, Marián             | [pdf](https://zxe.io/depot/documents/technical/ZX%20Spectrum%20Video%20RAM%20Memory%20%282009-04-01%29%28Nagy,%20Marián%29%28en%29%5B%21%5D.pdf) |
 | ZX Spectrum Video RAM Memory                                                        |              | 2016-02-22 | Nagy, Marián             | [pdf](https://zxe.io/depot/documents/technical/ZX%20Spectrum%20Video%20RAM%20Memory%20%282016-02-22%29%28Nagy,%20Marián%29%28en%29%5B%21%5D.pdf) |
+
+## Discussions, wikis and forum threads
+
+* [Sinclair Wiki](https://sinclair.wiki.zxnet.co.uk/wiki/Main_Page)
+* [World of Spectrum](https://worldofspectrum.org/forums/)
+	* [Contention and floating bus timing](https://worldofspectrum.org/forums/discussion/17551/contention-and-floating-bus-timing)
