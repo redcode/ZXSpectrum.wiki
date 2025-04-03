@@ -42,6 +42,7 @@
 * Spec 32
 * Spec256
 * [Speccy](http://fms.komkon.org/Speccy)
+* SpeccyDS &nbsp;[:octocat:](https://github.com/wavemotion-dave/SpeccyDS)
 * [SpecEmu](https://specemu.zxe.io)
 * SpecIde &nbsp;[:octocat:](https://github.com/MartianGirl/SpecIde)
 * [Spectaculator](https://spectaculator.com)
