@@ -62,6 +62,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Issue 2-3 (BASIC)]] <sup>48K</sup>
 * [[Keyboard]] &nbsp; :joystick: [:earth_africa:](https://web.archive.org/web/20170605043142/http://wizard.ae.krakow.pl:80/~jb/qaop/tests.html)
 * [[KeyJoyTest]] &nbsp; :joystick:
+* [[Keyview]]
 * [[Latency]]
 * [[LDIR-LDDR]] <sup>48K</sup> &nbsp; :vertical_traffic_light:
 * [[MCTest2]]
