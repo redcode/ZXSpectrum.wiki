@@ -19,6 +19,7 @@ Welcome to the ZXSpectrum wiki!
 * [[Snow effect]]
 * [[4 brights]]
 * [[Timings]]
+* [[Late timings]]
 
 ### Formats
 
