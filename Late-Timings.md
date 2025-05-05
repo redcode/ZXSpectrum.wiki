@@ -6,6 +6,6 @@ The details of this behavior were uncovered by [Marta Sevillano Mancilla](https:
 
 Please note that the interaction between the /RFSH line of the Z80 CPU and the ULA may not be the cause of this behavior, but it serves to describe the conditions under which late timings occur on 48K models. Additionally, this behavior is temperature-dependent: some machines tend to exhibit late timings when cold and shift to early timings as they warm up.
 
-## 128K models
+## +128K and +2 models
 
 The ULA emits the INT signal one T-state earlier. This is common on ZX Spectrum +2 (grey) models. ZX Spectrum +128K (toastrack) models can also exhibit this behavior occasionally, possibly due to temperature.
