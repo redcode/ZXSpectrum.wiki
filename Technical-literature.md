@@ -33,6 +33,7 @@
 * [Sinclair Wiki](https://sinclair.wiki.zxnet.co.uk/wiki/Main_Page)
 * [Spectrum Computing](https://spectrumcomputing.co.uk/forums/)
 	* [Exact emulation of the Snow effect](https://spectrumcomputing.co.uk/forums/viewtopic.php?t=8240)
+	* [Late timings of the 48K](https://spectrumcomputing.co.uk/forums/viewtopic.php?t=13469)
 * [World of Spectrum](https://worldofspectrum.org/forums/)
 	* [Contention and floating bus timing](https://worldofspectrum.org/forums/discussion/17551)
 	* [Exact emulation of the Snow effect](https://worldofspectrum.org/forums/discussion/60672)
