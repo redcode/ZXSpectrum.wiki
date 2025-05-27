@@ -1,11 +1,36 @@
 **Author:** Woodmass, Mark  
-**Release date:** 2025-05-26  
-**Links:** [Discord post](https://discord.com/channels/654774470652723220/689220116801650811/1376642411044016178)  
-**Download:**
-[tap](https://zxe.io/depot/software/ZX%20Spectrum/Snow%20Hold%20%28beta%29%20%282025-05-26%29%28Woodmass,%20Mark%29%5B%21%5D.tap)
-<sub><sup>(hosted)</sup></sub> -
-[tap](https://cdn.discordapp.com/attachments/689220116801650811/1376642410704015390/snowhold.tap)
-<sub><sup>(Discord post)</sup></sub>
+**License:** GPLv2
+
+<table>
+	<tr>
+		<th>Version</th>
+		<th>Release date</th>
+		<th>Links</th>
+		<th>Download</th>
+	<tr>
+	<tr>
+		<td></td>
+		<td>2025-05-27</td>
+		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/1376982350885556245">Discord post</a></td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Snow%20Hold%20%282025-05-27%29%28Woodmass,%20Mark%29%5B%21%5D.zip">zip</a>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="https://cdn.discordapp.com/attachments/689220116801650811/1376982350176452608/snowhold.zip">zip</a>
+			<sub><sup>(Discord post)</sup></sub>
+		</td>
+	</tr>
+	<tr>
+		<td>beta</td>
+		<td>2025-05-26</td>
+		<td><a href="https://discord.com/channels/654774470652723220/689220116801650811/1376642411044016178">Discord post</a></td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/Snow%20Hold%20%28beta%29%20%282025-05-26%29%28Woodmass,%20Mark%29%5B%21%5D.tap">tap</a>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="https://cdn.discordapp.com/attachments/689220116801650811/1376642410704015390/snowhold.tap">tap</a>
+			<sub><sup>(Discord post)</sup></sub>
+		</td>
+	</tr>
+</table>
 
 ## Description
 
