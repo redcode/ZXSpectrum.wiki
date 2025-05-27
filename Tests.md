@@ -86,11 +86,11 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Snap Test]]
 * [[Snow]] &nbsp; :snowman_with_snow:
 * [[Snow Contention]] &nbsp; :snowman_with_snow:
+* [[Snow Hold]] &nbsp; :snowman_with_snow:
 * [[Snow R]] &nbsp; :snowman_with_snow:
 * [[Snow Tests]] &nbsp; :snowman_with_snow:
 * [[Snow48]] &nbsp; :snowman_with_snow:
 * [[Snow128N]] <sup>128K</sup> &nbsp; :snowman_with_snow:
-* [[Snowhold]] &nbsp; :snowman_with_snow:
 * [[Sound Test]] &nbsp; :sound:
 * [[Speaker 2 EAR Test]]
 * [[Speed Test]] <sup>128K</sup>
