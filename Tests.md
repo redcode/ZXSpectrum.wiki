@@ -64,6 +64,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[KeyJoyTest]] &nbsp; :joystick:
 * [[Keyview]]
 * [[Latency]]
+* [[ld-bytes-emu-tests for ZX Spectrum 48 emulators]] &nbsp; [:octocat:](https://gitlab.com/jankos-projects/zx48k/-/tree/main/ld-bytes-emu-tests)
 * [[LDIR-LDDR]] <sup>48K</sup> &nbsp; :vertical_traffic_light:
 * [[MCTest2]]
 * [[MemTest+3]] <sup>+3</sup>
