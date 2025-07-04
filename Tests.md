@@ -17,8 +17,8 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 | :earth_africa: | Website link |
 
 * [[+2A/+3 Floating Bus Test|2A 3 Floating Bus Test]] <sup>+2A/+3</sup> &nbsp; :bus:
-* [[+2A/+3 Paging Tests|2A 3 Paging Tests]]
-* [[+2A/+3 Screen Switch Test|2A 3 Screen Switch Test]]
+* [[+2A/+3 Paging Tests|2A 3 Paging Tests]] <sup>+2A/+3</sup>
+* [[+2A/+3 Screen Switch Test|2A 3 Screen Switch Test]] <sup>+2A/+3</sup>
 * [[48K NEC Contention Test Suite]] <sup>48K</sup> &nbsp; :star: :vertical_traffic_light:
 * [[Aline]] &nbsp;[:octocat:](https://github.com/Liniya/intenseofficial-mirror) [:earth_africa:](https://intenseofficial.blogspot.com/2017/09/aline-colors-in-sync.html)
 * [[AMP16K]] &nbsp; :sound:
