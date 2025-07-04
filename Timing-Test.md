@@ -436,3 +436,51 @@ _Tested by Víctor Iborra_
 		<td align="center"><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2023-06-19%7D%7BGuesser%7D%7BZX%20Spectrum%20+3%7D%2048K%20mode%20-%208%20-%20128K%20Page%20RET.png"></td>
 	</tr>
 </table>
+
+### v0.3: ZX Spectrum +2A (ES)
+ 
+_Tested by Ricardo Martínez Cantero_
+
+<table>
+	<tr><th colspan="2" rowspan="2">48K mode</th></tr><tr></tr>
+	<tr>
+		<td align="center">Frame duration</td>
+		<td align="center">0: contended NOP</td>
+	</tr>
+	<tr>
+		<td align="center"><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2025-07-04%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%20+2A%20ES%7D%2048K%20mode%20-%20Frame%20Duration.png"></td>
+		<td align="center"><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2025-07-04%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%20+2A%20ES%7D%2048K%20mode%20-%200%20-%20Contended%20NOP.png"></td>
+	</tr>
+	<tr>
+		<td align="center">1: snow effect NOP</td>
+		<td align="center">2: IN #00FE IO</td>
+	</tr>
+	<tr>
+		<td align="center"><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2025-07-04%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%20+2A%20ES%7D%2048K%20mode%20-%201%20-%20Snow%20Effect%20NOP.png"></td>
+		<td align="center"><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2025-07-04%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%20+2A%20ES%7D%2048K%20mode%20-%202%20-%20IN%20%2300FE%20IO.png"></td>
+	</tr>
+	<tr>
+		<td align="center">3: IN #00FF IO</td>
+		<td align="center">4: IN #7FFE IO</td>
+	</tr>
+	<tr>
+		<td align="center"><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2025-07-04%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%20+2A%20ES%7D%2048K%20mode%20-%203%20-%20IN%20%2300FF%20IO.png"></td>
+		<td align="center"><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2025-07-04%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%20+2A%20ES%7D%2048K%20mode%20-%204%20-%20IN%20%237FFE%20IO.png"></td>
+	</tr>
+	<tr>
+		<td align="center">5: IN #7FFF IO</td>
+		<td align="center">6: IN #FFFE IO</td>
+	</tr>
+	<tr>
+		<td align="center"><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2025-07-04%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%20+2A%20ES%7D%2048K%20mode%20-%205%20-%20IN%20%237FFF%20IO.png"></td>
+		<td align="center"><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2025-07-04%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%20+2A%20ES%7D%2048K%20mode%20-%206%20-%20IN%20%23FFFE%20IO.png"></td>
+	</tr>
+	<tr>
+		<td align="center">7: IN #FFFF IO</td>
+		<td align="center">8: 128k page RET</td>
+	</tr>
+	<tr>
+		<td align="center"><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2025-07-04%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%20+2A%20ES%7D%2048K%20mode%20-%207%20-%20IN%20%23FFFF%20IO.png"></td>
+		<td align="center"><img src="https://zxe.io/depot/testing/ZX%20Spectrum/Timing%20Test%20v0.3%20%282013-12-09%29%28Rak,%20Patrik%29%20-%20Testing%20%7B2025-07-04%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%20+2A%20ES%7D%2048K%20mode%20-%208%20-%20128K%20Page%20RET.png"></td>
+	</tr>
+</table>
