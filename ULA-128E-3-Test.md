@@ -61,3 +61,9 @@ Displaying a correct screen (75% chance)
 
 Displaying an incorrect screen (25% chance)  
 ![img](https://zxe.io/depot/testing/ZX%20Spectrum/ULA%20128E%20+3%20Test%20%282012-10-10%29%28azesmbog%29%20-%20Testing%20%7B2023-07-02%7D%7BSevillano%20Mancilla,%20Marta%7D%7BZX%20Spectrum%20+3%20ES%7D%20incorrect%20screen.jpg)
+
+### 2012-10-07: ZX Spectrum +2A (ES)
+
+_Tested by Ricardo Martínez Cantero_
+
+![img](https://zxe.io/depot/testing/ZX%20Spectrum/ULA%20128E%20+3%20Test%20%282012-10-07%29%28azesmbog%29%20-%20Testing%20%7B2025-07-03%7D%7BMartínez%20Cantero,%20Ricardo%7D%7BZX%20Spectrum%20+2A%20ES%7D.jpg)
