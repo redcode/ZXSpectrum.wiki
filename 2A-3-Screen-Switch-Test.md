@@ -16,3 +16,11 @@
 ## Description
 
 ## Expected results
+
+## Results on real hardware
+
+### ZX Spectrum +2A (ES)
+
+_Tested by Ricardo Martínez Cantero_
+
+https://github.com/user-attachments/assets/5298ca14-beac-45b8-847a-ec8ddaf30e86
