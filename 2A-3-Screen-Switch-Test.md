@@ -53,3 +53,18 @@ _Tested by Ricardo Martínez Cantero_
 The test was loaded using a DivMMC.
 
 https://github.com/user-attachments/assets/5298ca14-beac-45b8-847a-ec8ddaf30e86
+
+
+### BASIC: ZX Spectrum +3
+
+[_Tested by Guesser_](https://discord.com/channels/654774470652723220/689220116801650811/1312519700013387878)
+
+Loaded in 48K mode, entered via USR 0:
+
+https://github.com/user-attachments/assets/0b37d7ec-a9bf-473c-8917-b84c142d079b
+
+Loaded in +3 mode:
+
+https://github.com/user-attachments/assets/b889263d-ba00-4199-91bd-646e13fcbb60
+
+
