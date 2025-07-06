@@ -61,10 +61,8 @@ https://github.com/user-attachments/assets/5298ca14-beac-45b8-847a-ec8ddaf30e86
 
 Loaded in 48K mode, entered via USR 0:
 
-https://github.com/user-attachments/assets/0b37d7ec-a9bf-473c-8917-b84c142d079b
+https://github.com/user-attachments/assets/647777c9-f38f-4b4c-ba2c-86af77951378
 
 Loaded in +3 mode:
 
-https://github.com/user-attachments/assets/b889263d-ba00-4199-91bd-646e13fcbb60
-
-
+https://github.com/user-attachments/assets/e64b17cb-f72f-45e0-8e7c-db2892fe6fe2
