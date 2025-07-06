@@ -54,6 +54,11 @@ The test was loaded using a DivMMC.
 
 https://github.com/user-attachments/assets/5298ca14-beac-45b8-847a-ec8ddaf30e86
 
+### BASIC: ZX Spectrum +2B (ES)
+
+[_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1312863717603676324)
+
+https://github.com/user-attachments/assets/814b03ee-93a5-4136-b245-d0ea510ef419
 
 ### BASIC: ZX Spectrum +3
 
@@ -66,3 +71,9 @@ https://github.com/user-attachments/assets/647777c9-f38f-4b4c-ba2c-86af77951378
 Loaded in +3 mode:
 
 https://github.com/user-attachments/assets/e64b17cb-f72f-45e0-8e7c-db2892fe6fe2
+
+### BASIC: ZX Spectrum +3 (ES)
+
+[_Tested by Marta Sevillano Mancilla_](https://discord.com/channels/654774470652723220/689220116801650811/1312861561458524200)
+
+https://github.com/user-attachments/assets/a4f7a09f-a73c-4855-ab8c-914e6bcfcb78
