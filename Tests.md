@@ -80,6 +80,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Port Demonstration]] &nbsp; :joystick:
 * [[Prefixes]]
 * [Quick & Dirty Benchmark](Quick-&-Dirty-Benchmark)
+* [[ROM Boundary Test]]
 * [[RST 38h]]
 * [[Screen Time]]
 * [[Scroll2017]] <sup>128K</sup> &nbsp; :black_square_button:
