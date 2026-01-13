@@ -13,6 +13,7 @@
 #### Hardware topics
 
 * [[4 brights]]
+* [[Machine models]]
 * [[Memory contention]]
 * [[Memory map]]
 * [[Floating bus]]
