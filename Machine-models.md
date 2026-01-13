@@ -13,7 +13,7 @@
 
 ## Sinclair Research / Beckman Innovation
 
-* ZX Spectrum 48K (Nordic)
+* ZX Spectrum (48K, Nordic)
 * ZX Spectrum 48K+
 
 ## Amstrad
