@@ -1,8 +1,8 @@
 ## Sinclair Research
 
-* ZX Spectrum 16K
-* ZX Spectrum 48K
-* ZX Spectrum 48K (NTSC)
+* ZX Spectrum (16K)
+* ZX Spectrum (48K)
+* ZX Spectrum (48K, NTSC)
 * ZX Spectrum +
 * ZX Spectrum + 128K
 
