@@ -1,112 +1,112 @@
 
-| Assembly              | T-states  | Prefix M1 | M1        | M2          | M3              | M4        | M5        |
-| --------------------- | --------- | --------- | --------- | ----------- | --------------- | --------- | --------- |
-| `ld J,K`              | 4         |           | f(pc)     |             |                 |           |           |
-| `ld O,P`              | 44        | f(pc)     | f(pc+1)   |             |                 |           |           |
-| `ld J,BYTE`           | 43        |           | f(pc)     | a(pc+1)     |                 |           |           |
-| `ld O,BYTE`           | 443       | f(pc)     | f(pc+1)   | a(pc+2)     |                 |           |           |
-| `ld J,(hl)`           | 43        |           | f(pc)     | r(hl)       |                 |           |           |
-| `ld J,(XY+OFFSET)`    | 44353     | f(pc)     | f(pc+1)   | a(pc+2)     | %:5             | r(EA)     |           |
-| `ld (hl),K`           | 43        |           | f(pc)     | w(hl)       |                 |           |           |
-| `ld (XY+OFFSET),K`    | 44353     | f(pc)     | f(pc+1)   | a(pc+2)     | %:5             | w(EA)     |           |
-| `ld (hl),BYTE`        | 433       |           | f(pc)     | r(pc+1)     | w(hl)           |           |           |
-| `ld (XY+OFFSET),BYTE` | 44353     | f(pc)     | f(pc+1)   | a(pc+2)     | a(pc+3):2       | w(EA)     |           |
-| `ld a,(bc)`           | 3         |           | f(pc)     | r(bc)       |                 |           |           |
-| `ld a,(de)`           | 3         |           | f(pc)     | r(de)       |                 |           |           |
-| `ld a,(WORD)`         | 4333      |           | f(pc)     | a(pc+1)     | a(pc+2)         | r(WORD)   |           |
-| `ld (bc),a`           | 43        |           | f(pc)     | w(bc)       |                 |           |           |
-| `ld (de),a`           | 43        |           | f(pc)     | w(de)       |                 |           |           |
-| `ld (WORD),a`         | 4333      |           | f(pc)     | a(pc+1)     | a(pc+2)         | w(WORD)   |           |
-| `ld a,i`              | 45        | f(pc)     | f(pc):1   |             |                 |           |           |
-| `ld a,r`              | 45        | f(pc)     | f(pc):1   |             |                 |           |           |
-| `ld i,a`              | 45        | f(pc)     | f(pc):1   |             |                 |           |           |
-| `ld r,a`              | 45        | f(pc)     | f(pc):1   |             |                 |           |           |
-| `ld SS,WORD`          | 433       |           | f(pc)     | a(pc+1)     | a(pc+2)         |           |           |
-| `ld XY,WORD`          | 4433      | f(pc)     | f(pc+1)   | a(pc+2)     | a(pc+3)         |           |           |
-| `ld hl,(WORD)`        | 43333     |           | f(pc)     | a(pc+1)     | a(pc+2)         | r(WORD)   | r(WORD+1) |
-| `ld SS,(WORD)`        | 443333    | f(pc)     | f(pc+1)   | a(pc+2)     | a(pc+3)         | r(WORD)   | r(WORD+1) |
-| `ld XY,(WORD)`        | 443333    | f(pc)     | f(pc+1)   | a(pc+2)     | a(pc+3)         | r(WORD)   | r(WORD+1) |
-| `ld (WORD),hl`        | 43333     |           | f(pc)     | a(pc+1)     | a(pc+2)         | w(WORD)   | w(WORD+1) |
-| `ld (WORD),SS`        | 443333    | f(pc)     | f(pc+1)   | a(pc+2)     | a(pc+3)         | w(WORD)   | w(WORD+1) |
-| `ld (WORD),XY`        | 443333    | f(pc)     | f(pc+1)   | a(pc+2)     | a(pc+3)         | w(WORD)   | w(WORD+1) |
-| `ld sp,hl`            | 6         |           | f(pc):2   |             |                 |           |           |
-| `ld sp,XY`            | 46        | f(pc)     | f(pc+1):2 |             |                 |           |           |
-| `push TT`             | 533       |           | f(pc):1   | w(sp-1)     | w(sp-2)         |           |           |
-| `push XY`             | 4533      | f(pc)     | f(pc+1):1 | w(sp-1)     | w(sp-2)         |           |           |
-| `pop TT`              | 433       |           | f(pc)     | r(sp)       | r(sp+1)         |           |           |
-| `pop XY`              | 4433      | f(pc)     | f(pc+1)   | r(sp)       | r(sp+1)         |           |           |
-| `ex de,hl`            | 4         |           | f(pc)     |             |                 |           |           |
-| `ex af,af'`           | 4         |           | f(pc)     |             |                 |           |           |
-| `exx`                 | 4         |           | f(pc)     |             |                 |           |           |
-| `ex (sp),hl`          | 43435     |           | f(pc)     | r(sp)       | r(sp+1):1       | w(sp+1)   | w(sp):2   |
-| `ex (sp),XY`          | 443435    | f(pc)     | f(pc+1)   | r(sp)       | r(sp+1):1       | w(sp+1)   | w(sp):2   |
-| `ldX`                 | 4435      | f(pc)     | f(pc+1)   | r(hl)       | w(de):2         |           |           |
-| `ldXr`                | 4435[5]   | f(pc)     | f(pc+1)   | r(hl)       | w(de):2         | [%:5]     |           |
-| `cpX`                 | 4435      | f(pc)     | f(pc+1)   | r(hl)       | %:5             |           |           |
-| `cpXr`                | 4435[5]   | f(pc)     | f(pc+1)   | r(hl)       | %:5             | [%:5]     |           |
-| `U [a,]K`             | 4         |           | f(pc)     |             |                 |           |           |
-| `U [a,]P`             | 44        | f(pc)     | f(pc+1)   |             |                 |           |           |
-| `U [a,]BYTE`          | 43        |           | f(pc)     | a(pc+1)     |                 |           |           |
-| `U [a,](hl)`          | 43        |           | f(pc)     | r(hl)       |                 |           |           |
-| `U [a,](XY+OFFSET)`   | 44353     | f(pc)     | f(pc+1)   | a(pc+2)     | %:5             | r(EA)     |           |
-| `V J`                 | 4         |           | f(pc)     |             |                 |           |           |
-| `V O`                 | 44        | f(pc)     | f(pc+1)   |             |                 |           |           |
-| `V (hl)`              | 443       |           | f(pc)     | r(hl):1     | write(hl)       |           |           |
-| `V (XY+OFFSET)`       | 443543    | f(pc)     | f(pc+1)   | a(pc+2)     | %:5             | r(EA):1   | w(EA)     |
-| `daa`                 | 4         |           | f(pc)     |             |                 |           |           |
-| `cpl`                 | 4         |           | f(pc)     |             |                 |           |           |
-| `neg`                 | 44        | f(pc)     | f(pc+1)   |             |                 |           |           |
-| `ccf`                 | 4         |           | f(pc)     |             |                 |           |           |
-| `scf`                 | 4         |           | f(pc)     |             |                 |           |           |
-| `nop`                 | 4         |           | f(pc)     |             |                 |           |           |
-| `halt`                | 4         |           | f(pc)     |             |                 |           |           |
-| `di`                  | 4         |           | f(pc)     |             |                 |           |           |
-| `ei`                  | 4         |           | f(pc)     |             |                 |           |           |
-| `im 0`                | 44        | f(pc)     | f(pc+1)   |             |                 |           |           |
-| `im 1`                | 44        | f(pc)     | f(pc+1)   |             |                 |           |           |
-| `im 2`                | 44        | f(pc)     | f(pc+1)   |             |                 |           |           |
-| `add hl,SS`           | 443       |           | f(pc)     | %:4         | %:3             |           |           |
-| `adc hl,SS`           | 4443      | f(pc)     | f(pc+1)   | %:4         | %:3             |           |           |
-| `sbc hl,SS`           | 4443      | f(pc)     | f(pc+1)   | %:4         | %:3             |           |           |
-| `add XY,WW`           | 4443      | f(pc)     | f(pc+1)   | %:4         | %:3             |           |           |
-| `inc SS`              | 6         |           | f(pc):2   |             |                 |           |           |
-| `inc XY`              | 46        | f(pc)     | f(pc+1):2 |             |                 |           |           |
-| `dec SS`              | 6         |           | f(pc):2   |             |                 |           |           |
-| `dec XY`              | 46        | f(pc)     | f(pc+1):2 |             |                 |           |           |
-| `rlca`                | 4         |           | f(pc)     |             |                 |           |           |
-| `rla`                 | 4         |           | f(pc)     |             |                 |           |           |
-| `rrca`                | 4         |           | f(pc)     |             |                 |           |           |
-| `rra`                 | 4         |           | f(pc)     |             |                 |           |           |
-| `G K`                 | 44        | f(pc)     | f(pc+1)   |             |                 |           |           |
-| `G (hl)`              | 4443      | f(pc)     | f(pc+1)   | r(hl):1     | w(hl)           |           |           |
-| `rld`                 | 44343     | f(pc)     | f(pc+1)   | r(hl)       | %:4             | w(hl)     |           |
-| `rrd`                 | 44343     | f(pc)     | f(pc+1)   | r(hl)       | %:4             | w(hl)     |           |
-| `bit N,K`             | 44        | f(pc)     | f(pc+1)   |             |                 |           |           |
-| `bit N,(hl)`          | 444       | f(pc)     | f(pc+1)   | r(hl):1     |                 |           |           |
-| `M N,K`               | 44        | f(pc)     | f(pc+1)   |             |                 |           |           |
-| `M N,(hl)`            | 4443      | f(pc)     | f(pc+1)   | r(hl):1     | w(hl)           |           |           |
-| `jp WORD`             | 433       |           | f(pc)     | a(pc+1)     | a(pc+2)         |           |           |
-| `jp Z,WORD`           | 433       |           | f(pc)     | a(pc+1)     | a(pc+2)         |           |           |
-| `jr OFFSET`           | 435       |           | f(pc)     | a(pc+1)     | %:5             |           |           |
-| `jr Z,OFFSET`         | 43[5]     |           | f(pc)     | a(pc+1)     | [%:5]           |           |           |
-| `jp (hl)`             | 4         |           | f(pc)     |             |                 |           |           |
-| `jp (XY)`             | 44        |           | f(pc)     |             |                 |           |           |
-| `djnz OFFSET`         | 53[5]     |           | f(pc):1   | a(pc+1)     | [%:5]           |           |           |
-| `call WORD`           | 43433     |           | f(pc)     | a(pc+1)     | a(pc+2):1       | w(sp-1)   | w(sp-2)   |
-| `call Z,WORD`         | 433/43433 |           | f(pc)     | a(pc+1)     | a(pc+2)[:1]     | [w(sp-1)] | [w(sp-2)] |
-| `ret`                 | 433       |           | f(pc)     | r(sp)       | r(sp+1)         |           |           |
-| `ret Z`               | 5[33]     |           | f(pc):1   | [read(sp)]  | [r(sp+1)]       |           |           |
-| `reti/retn`           | 4433      | f(pc)     | f(pc+1)   | r(sp)       | r(sp+1)         |           |           |
-| `rst N`               | 533       |           | f(pc):1   | w(sp-1)     | w(sp-2)         |           |           |
-| `in a,(BYTE)`         | 434       |           | f(pc)     | a(pc+1)     | i((a<<8)\|BYTE) |           |           |
-| `in J,(c)`            | 444       | f(pc)     | f(pc+1)   | i(bc)       |                 |           |           |
-| `in (c)`              | 444       | f(pc)     | f(pc+1)   | i(bc)       |                 |           |           |
-| `inX`                 | 4543      | f(pc)     | f(pc+1):1 | i(bc)       | w(hl)           |           |           |
-| `inXr`                | 4543[5]   | f(pc)     | f(pc+1):1 | i(bc)       | w(hl)           | [%:5]     |           |
-| `out (BYTE),a`        | 434       |           | f(pc)     | a(pc+1)     | o((a<<8)\|BYTE) |           |           |
-| `out (c),J`           | 444       | f(pc)     | f(pc+1)   | o(bc)       |                 |           |           |
-| `out (c),0`           | 444       | f(pc)     | f(pc+1)   | o(bc)       |                 |           |           |
-| `outX`                | 4534      | f(pc)     | f(pc+1):1 | r(hl)       | o(bc)           |           |           |
-| `otXr`                | 4534[5]   | f(pc)     | f(pc+1):1 | r(hl)       | o(bc)           | [%:5]     |           |
+| Assembly | T-states | Prefix M1 | M1 | M2 | M3 | M4 | M5 |
+| -------- | -------- | --------- | -- | -- | -- | -- | -- |
+| <code>ld&nbsp;J,K</code> | 4 | | f(pc) | | | | |
+| <code>ld&nbsp;O,P</code> | 44 | f(pc) | f(pc+1) | | | | |
+| <code>ld&nbsp;J,BYTE</code> | 43 | | f(pc) | a(pc+1) | | | |
+| <code>ld&nbsp;O,BYTE</code> | 443 | f(pc) | f(pc+1) | a(pc+2) | | | |
+| <code>ld&nbsp;J,(hl)</code> | 43 | | f(pc) | r(hl) | | | |
+| <code>ld&nbsp;J,(XY+OFFSET)</code> | 44353 | f(pc) | f(pc+1) | a(pc+2) | %:5 | r(EA) | |
+| <code>ld&nbsp;(hl),K</code> | 43 | | f(pc) | w(hl) | | | |
+| <code>ld&nbsp;(XY+OFFSET),K</code> | 44353 | f(pc) | f(pc+1) | a(pc+2) | %:5 | w(EA) | |
+| <code>ld&nbsp;(hl),BYTE</code> | 433 | | f(pc) | r(pc+1) | w(hl) | | |
+| <code>ld&nbsp;(XY+OFFSET),BYTE</code> | 44353 | f(pc) | f(pc+1) | a(pc+2) | a(pc+3):2 | w(EA) | |
+| <code>ld&nbsp;a,(bc)</code> | 3 | | f(pc) | r(bc) | | | |
+| <code>ld&nbsp;a,(de)</code> | 3 | | f(pc) | r(de) | | | |
+| <code>ld&nbsp;a,(WORD)</code> | 4333 | | f(pc) | a(pc+1) | a(pc+2) | r(WORD) | |
+| <code>ld&nbsp;(bc),a</code> | 43 | | f(pc) | w(bc) | | | |
+| <code>ld&nbsp;(de),a</code> | 43 | | f(pc) | w(de) | | | |
+| <code>ld&nbsp;(WORD),a</code> | 4333 | | f(pc) | a(pc+1) | a(pc+2) | w(WORD) | |
+| <code>ld&nbsp;a,i</code> | 45 | f(pc) | f(pc):1 | | | | |
+| <code>ld&nbsp;a,r</code> | 45 | f(pc) | f(pc):1 | | | | |
+| <code>ld&nbsp;i,a</code> | 45 | f(pc) | f(pc):1 | | | | |
+| <code>ld&nbsp;r,a</code> | 45 | f(pc) | f(pc):1 | | | | |
+| <code>ld&nbsp;SS,WORD</code> | 433 | | f(pc) | a(pc+1) | a(pc+2) | | |
+| <code>ld&nbsp;XY,WORD</code> | 4433 | f(pc) | f(pc+1) | a(pc+2) | a(pc+3) | | |
+| <code>ld&nbsp;hl,(WORD)</code> | 43333 | | f(pc) | a(pc+1) | a(pc+2) | r(WORD) | r(WORD+1) |
+| <code>ld&nbsp;SS,(WORD)</code> | 443333 | f(pc) | f(pc+1) | a(pc+2) | a(pc+3) | r(WORD) | r(WORD+1) |
+| <code>ld&nbsp;XY,(WORD)</code> | 443333 | f(pc) | f(pc+1) | a(pc+2) | a(pc+3) | r(WORD) | r(WORD+1) |
+| <code>ld&nbsp;(WORD),hl</code> | 43333 | | f(pc) | a(pc+1) | a(pc+2) | w(WORD) | w(WORD+1) |
+| <code>ld&nbsp;(WORD),SS</code> | 443333 | f(pc) | f(pc+1) | a(pc+2) | a(pc+3) | w(WORD) | w(WORD+1) |
+| <code>ld&nbsp;(WORD),XY</code> | 443333 | f(pc) | f(pc+1) | a(pc+2) | a(pc+3) | w(WORD) | w(WORD+1) |
+| <code>ld&nbsp;sp,hl</code> | 6 | | f(pc):2 | | | | |
+| <code>ld&nbsp;sp,XY</code> | 46 | f(pc) | f(pc+1):2 | | | | |
+| <code>push&nbsp;TT</code> | 533 | | f(pc):1 | w(sp-1) | w(sp-2) | | |
+| <code>push&nbsp;XY</code> | 4533 | f(pc) | f(pc+1):1 | w(sp-1) | w(sp-2) | | |
+| <code>pop&nbsp;TT</code> | 433 | | f(pc) | r(sp) | r(sp+1) | | |
+| <code>pop&nbsp;XY</code> | 4433 | f(pc) | f(pc+1) | r(sp) | r(sp+1) | | |
+| <code>ex&nbsp;de,hl</code> | 4 | | f(pc) | | | | |
+| <code>ex&nbsp;af,af'</code> | 4 | | f(pc) | | | | |
+| <code>exx</code> | 4 | | f(pc) | | | | |
+| <code>ex&nbsp;(sp),hl</code> | 43435 | | f(pc) | r(sp) | r(sp+1):1 | w(sp+1) | w(sp):2 |
+| <code>ex&nbsp;(sp),XY</code> | 443435 | f(pc) | f(pc+1) | r(sp) | r(sp+1):1 | w(sp+1) | w(sp):2 |
+| <code>ldX</code> | 4435 | f(pc) | f(pc+1) | r(hl) | w(de):2 | | |
+| <code>ldXr</code> | 4435[5] | f(pc) | f(pc+1) | r(hl) | w(de):2 | [%:5] | |
+| <code>cpX</code> | 4435 | f(pc) | f(pc+1) | r(hl) | %:5 | | |
+| <code>cpXr</code> | 4435[5] | f(pc) | f(pc+1) | r(hl) | %:5 | [%:5] | |
+| <code>U&nbsp;[a,]K</code> | 4 | | f(pc) | | | | |
+| <code>U&nbsp;[a,]P</code> | 44 | f(pc) | f(pc+1) | | | | |
+| <code>U&nbsp;[a,]BYTE</code> | 43 | | f(pc) | a(pc+1) | | | |
+| <code>U&nbsp;\[a,\](hl)</code> | 43 | | f(pc) | r(hl) | | | |
+| <code>U&nbsp;\[a,\](XY+OFFSET)</code> | 44353 | f(pc) | f(pc+1) | a(pc+2) | %:5 | r(EA) | |
+| <code>V&nbsp;J</code> | 4 | | f(pc) | | | | |
+| <code>V&nbsp;O</code> | 44 | f(pc) | f(pc+1) | | | | |
+| <code>V&nbsp;(hl)</code> | 443 | | f(pc) | r(hl):1 | write(hl) | | |
+| <code>V&nbsp;(XY+OFFSET)</code> | 443543 | f(pc) | f(pc+1) | a(pc+2) | %:5 | r(EA):1 | w(EA) |
+| <code>daa</code> | 4 | | f(pc) | | | | |
+| <code>cpl</code> | 4 | | f(pc) | | | | |
+| <code>neg</code> | 44 | f(pc) | f(pc+1) | | | | |
+| <code>ccf</code> | 4 | | f(pc) | | | | |
+| <code>scf</code> | 4 | | f(pc) | | | | |
+| <code>nop</code> | 4 | | f(pc) | | | | |
+| <code>halt</code> | 4 | | f(pc) | | | | |
+| <code>di</code> | 4 | | f(pc) | | | | |
+| <code>ei</code> | 4 | | f(pc) | | | | |
+| <code>im&nbsp;0</code> | 44 | f(pc) | f(pc+1) | | | | |
+| <code>im&nbsp;1</code> | 44 | f(pc) | f(pc+1) | | | | |
+| <code>im&nbsp;2</code> | 44 | f(pc) | f(pc+1) | | | | |
+| <code>add&nbsp;hl,SS</code> | 443 | | f(pc) | %:4 | %:3 | | |
+| <code>adc&nbsp;hl,SS</code> | 4443 | f(pc) | f(pc+1) | %:4 | %:3 | | |
+| <code>sbc&nbsp;hl,SS</code> | 4443 | f(pc) | f(pc+1) | %:4 | %:3 | | |
+| <code>add&nbsp;XY,WW</code> | 4443 | f(pc) | f(pc+1) | %:4 | %:3 | | |
+| <code>inc&nbsp;SS</code> | 6 | | f(pc):2 | | | | |
+| <code>inc&nbsp;XY</code> | 46 | f(pc) | f(pc+1):2 | | | | |
+| <code>dec&nbsp;SS</code> | 6 | | f(pc):2 | | | | |
+| <code>dec&nbsp;XY</code> | 46 | f(pc) | f(pc+1):2 | | | | |
+| <code>rlca</code> | 4 | | f(pc) | | | | |
+| <code>rla</code> | 4 | | f(pc) | | | | |
+| <code>rrca</code> | 4 | | f(pc) | | | | |
+| <code>rra</code> | 4 | | f(pc) | | | | |
+| <code>G&nbsp;K</code> | 44 | f(pc) | f(pc+1) | | | | |
+| <code>G&nbsp;(hl)</code> | 4443 | f(pc) | f(pc+1) | r(hl):1 | w(hl) | | |
+| <code>rld</code> | 44343 | f(pc) | f(pc+1) | r(hl) | %:4 | w(hl) | |
+| <code>rrd</code> | 44343 | f(pc) | f(pc+1) | r(hl) | %:4 | w(hl) | |
+| <code>bit&nbsp;N,K` | 44 | f(pc) | f(pc+1) | | | | |
+| <code>bit&nbsp;N,(hl)</code> | 444 | f(pc) | f(pc+1) | r(hl):1 | | | |
+| <code>M&nbsp;N,K</code> | 44 | f(pc) | f(pc+1) | | | | |
+| <code>M&nbsp;N,(hl)</code> | 4443 | f(pc) | f(pc+1) | r(hl):1 | w(hl) | | |
+| <code>jp&nbsp;WORD</code> | 433 | | f(pc) | a(pc+1) | a(pc+2) | | |
+| <code>jp&nbsp;Z,WORD</code> | 433 | | f(pc) | a(pc+1) | a(pc+2) | | |
+| <code>jr&nbsp;OFFSET</code> | 435 | | f(pc) | a(pc+1) | %:5 | | |
+| <code>jr&nbsp;Z,OFFSET</code> | 43[5] | | f(pc) | a(pc+1) | [%:5] | | |
+| <code>jp&nbsp;(hl)</code> | 4 | | f(pc) | | | | |
+| <code>jp&nbsp;(XY)</code> | 44 | | f(pc) | | | | |
+| <code>djnz&nbsp;OFFSET</code> | 53[5] | | f(pc):1 | a(pc+1) | [%:5] | | |
+| <code>call&nbsp;WORD</code> | 43433 | | f(pc) | a(pc+1) | a(pc+2):1 | w(sp-1) | w(sp-2) |
+| <code>call&nbsp;Z,WORD</code> | 433/43433 | | f(pc) | a(pc+1) | a(pc+2)[:1] | [w(sp-1)] | [w(sp-2)] |
+| <code>ret</code> | 433 | | f(pc) | r(sp) | r(sp+1) | | |
+| <code>ret&nbsp;Z</code> | 5[33] | | f(pc):1 | [read(sp)] | [r(sp+1)] | | |
+| <code>reti/retn</code> | 4433 | f(pc) | f(pc+1) | r(sp) | r(sp+1) | | |
+| <code>rst&nbsp;N</code> | 533 | | f(pc):1 | w(sp-1) | w(sp-2) | | |
+| <code>in&nbsp;a,(BYTE)</code> | 434 | | f(pc) | a(pc+1) | i((a<<8)\|BYTE) | | |
+| <code>in&nbsp;J,(c)</code> | 444 | f(pc) | f(pc+1) | i(bc) | | | |
+| <code>in&nbsp;(c)</code> | 444 | f(pc) | f(pc+1) | i(bc) | | | |
+| <code>inX</code> | 4543 | f(pc) | f(pc+1):1 | i(bc) | w(hl) | | |
+| <code>inXr</code> | 4543[5] | f(pc) | f(pc+1):1 | i(bc) | w(hl) | [%:5] | |
+| <code>out&nbsp;(BYTE),a</code> | 434 | | f(pc) | a(pc+1) | o((a<<8)\|BYTE) | | |
+| <code>out&nbsp;(c),J</code> | 444 | f(pc) | f(pc+1) | o(bc) | | | |
+| <code>out&nbsp;(c),0</code> | 444 | f(pc) | f(pc+1) | o(bc) | | | |
+| <code>outX</code> | 4534 | f(pc) | f(pc+1):1 | r(hl) | o(bc) | | |
+| <code>otXr</code> | 4534[5] | f(pc) | f(pc+1):1 | r(hl) | o(bc) | [%:5] | |
 
 
