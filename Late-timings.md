@@ -11,4 +11,4 @@ This behavior is temperature-dependent: some machines tend to exhibit late timin
 
 ## Sinclair ZX Spectrum +128K and +2 models
 
-The INT signal begins 1 T-state earlier. This is common on ZX Spectrum +2 (grey) models. ZX Spectrum +128K (toastrack) models can also exhibit this behavior occasionally, possibly due to temperature.
+The INT signal begins 1 T-state earlier. This is common on [[ZX Spectrum +2|Machine models#zx-spectrum-2]] (grey) models. [[ZX Spectrum +128K|Machine models#zx-spectrum--128k]] (toastrack) models can also exhibit this behavior occasionally, possibly due to temperature.
