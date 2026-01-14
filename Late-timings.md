@@ -4,7 +4,10 @@ The [[ULA]] starts emitting the INT signal 1 T-state earlier if /RFSH is low dur
 
 The details of this behavior were [uncovered](https://spectrumcomputing.co.uk/forums/viewtopic.php?t=13469) by [Marta Sevillano Mancilla](https://github.com/MartianGirl) (aka MartianGirl and TheMartian) in May 2025. Weiv reportedly emulated this behavior some time earlier, but never shared an explanation of how it worked with the community.
 
-Please note that the interaction between the /RFSH line of the Z80 CPU and the ULA may not be the actual cause of this behavior, but it is useful to describe the conditions under which late timings occur on Sinclair 16K/48K models. Additionally, this behavior is temperature-dependent: some machines tend to exhibit late timings when cold and shift to early timings as they warm up.
+> [!IMPORTANT]
+> Please note that the interaction between the /RFSH line of the Z80 CPU and the ULA may not be the actual cause of this behavior, but it is useful to describe the conditions under which late timings occur on Sinclair 16K/48K models.
+
+This behavior is temperature-dependent: some machines tend to exhibit late timings when cold and shift to early timings as they warm up.
 
 ## Sinclair ZX Spectrum +128K and +2 models
 
