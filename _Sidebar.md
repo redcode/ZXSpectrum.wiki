@@ -23,7 +23,7 @@
 * [[Timings]]
 * [[ULA]]
 
-#### Formats
+#### File formats
 
 * **Tape image**
 	* [[PZX]]
