@@ -14,10 +14,9 @@
 
 * [[4 brights]]
 * [[Machine models]]
-* [[Memory contention]]
+* [[Memory and I/O contention]]
 * [[Memory map]]
 * [[Floating bus]]
-* [[I/O contention|IO contention]]
 * [[Late timings]]
 * [[Snow effect]]
 * [[Timings]]
