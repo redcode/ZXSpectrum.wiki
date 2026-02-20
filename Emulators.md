@@ -106,6 +106,7 @@
 ## Web
 
 * [Qaop](http://torinak.com/qaop)
+* [SpectREM Web](https://web-spec.retrotech71.co.uk) &nbsp;[:octocat:](https://github.com/mikedaley/web-spec)
 * [ZX Coder](https://zxcoder.org) &nbsp;[:octocat:](https://github.com/stever/zxcoder)
 * [ZX-Dream](http://zx.researcher.su/) &nbsp;[:octocat:](https://github.com/XMypuK/zx-dream)
 
