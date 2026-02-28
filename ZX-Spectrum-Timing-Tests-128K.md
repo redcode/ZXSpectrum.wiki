@@ -15,6 +15,11 @@
 
 ## Expected results
 
+> [!NOTE]
+> This test was likely written on a ZX Spectrum +2, a model that, unlike the ZX Spectrum + 128K (Toastrack), typically has late timings. This explains why it fails with early timings.
+>
+> The errors shown in the early timings screenshot are normal and consistent with those observed on real hardware in Toastrack models with early timings.
+
 <table>
 	<tr>
 		<td>Early timings</td>
