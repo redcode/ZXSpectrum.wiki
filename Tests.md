@@ -96,7 +96,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Sound Test]] &nbsp; :sound:
 * [[Speaker 2 EAR Test]]
 * [[Speed Test]] <sup>128K</sup>
-* [Tact Meter](https://spectrumcomputing.co.uk/entry/17614/ZX-Spectrum/Tact_Meter)
+* [Tact Meter](https://worldofspectrum.org/archive/software/utilities/tact-meter-vyacheslav-v-strunov)
 * [[Tape Edge]]
 * [[Tape Test]]
 * [[Test de Detección de Emulador]]
