@@ -77,7 +77,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Out7FFC]] <sup>128K</sup>
 * [[OUTI Time]] <sup>128K</sup>
 * [[Pattern]] <sup>128K</sup>
-* [Port Demonstration](https://worldofspectrum.org/archive/software/utilities/port-demonstration-vyacheslav-v-strunov) &nbsp; :joystick:
+* [Port Demonstration](https://zxart.ee/eng/software/system-software/programming/testy/port-demonstration/) &nbsp; :joystick:
 * [[Prefixes]]
 * [Quick & Dirty Benchmark](Quick-&-Dirty-Benchmark)
 * [[ROM Boundary Test]]
@@ -96,7 +96,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Sound Test]] &nbsp; :sound:
 * [[Speaker 2 EAR Test]]
 * [[Speed Test]] <sup>128K</sup>
-* [Tact Meter](https://worldofspectrum.org/archive/software/utilities/tact-meter-vyacheslav-v-strunov)
+* [Tact Meter](https://zxart.ee/eng/software/system-software/programming/testy/tact-meter/)
 * [[Tape Edge]]
 * [[Tape Test]]
 * [[Test de Detección de Emulador]]
