@@ -77,7 +77,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Out7FFC]] <sup>128K</sup>
 * [[OUTI Time]] <sup>128K</sup>
 * [[Pattern]] <sup>128K</sup>
-* [[Port Demonstration]] &nbsp; :joystick:
+* [Port Demonstration](https://worldofspectrum.org/archive/software/utilities/port-demonstration-vyacheslav-v-strunov) &nbsp; :joystick:
 * [[Prefixes]]
 * [Quick & Dirty Benchmark](Quick-&-Dirty-Benchmark)
 * [[ROM Boundary Test]]
