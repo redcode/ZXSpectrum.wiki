@@ -13,6 +13,19 @@
 	<tr>
 	<tr>
 		<td>v1.1</td>
+		<td>2026-06-03</td>
+		<td>
+			<a href="https://github.com/MrKWatkins/ZXSpectrumNextTests/tree/6042ebdad1a4ece44fa0ff7feee5bbd1d122dd54">GitHub commit</a>
+		</td>
+		<td>
+			<a href="https://zxe.io/depot/software/ZX%20Spectrum/ULA%20vs%20SJS%20v1.1%20%282026-06-03%29%28Helcmanovsky,%20Peter%29%5BGitHub%206042ebdad1a4ece44fa0ff7feee5bbd1d122dd54%5D%5Be%5D.tar.xz">tar.xz</a>
+			<sub><sup>(hosted)</sup></sub> -
+			<a href="https://github.com/MrKWatkins/ZXSpectrumNextTests/archive/6042ebdad1a4ece44fa0ff7feee5bbd1d122dd54.zip">zip</a>
+			<sub><sup>(GitHub)</sup></sub>
+		</td>
+	</tr>
+	<tr>
+		<td>v1.1</td>
 		<td>2023-04-22</td>
 		<td>
 			<a href="https://discord.com/channels/654774470652723220/654776387118563379/1099369570545967104">Discord post</a>,
