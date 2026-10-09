@@ -45,8 +45,8 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Float48K]] <sup>48K</sup> &nbsp; :bus:
 * [[FloatFFD]] <sup>128K</sup> &nbsp; :bus:
 * [[Floating Spy]] &nbsp; :star: :bus:
-* [[FPGA48]] &nbsp; :black_square_button:
-* [[FPGA128]]
+* [[FPGA 48K]] &nbsp; :black_square_button:
+* [[FPGA 128K]]
 * [[Frame]] <sup>48K</sup>
 * [[Frame Test]]
 * [[Fuse Test]]
