@@ -32,6 +32,7 @@ For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://g
 * [[Border Time]]
 * [[Border Test 2020]]
 * [[Bright Miner]] &nbsp; :tv:
+* [[Colour Panels]] &nbsp; [:earth_africa:](http://torinak.com/~jb/zx/)
 * [[Contention]] &nbsp; :vertical_traffic_light:
 * [[Crap1]] <sup>48K</sup>
 * [[Currah uSpeech Tests]] &nbsp; [:octocat:](https://github.com/maziac/currah_uspeech_tests)
