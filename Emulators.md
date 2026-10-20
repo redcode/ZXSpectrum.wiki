@@ -82,7 +82,7 @@
 * ZX Speculator &nbsp;[:octocat:](https://github.com/deanthecoder/ZXSpeculator)
 * [ZX Spectrum 4 .net](https://zxspectrum4.net)
 * ZX-Spectrum Emulator <sup>[old-dos.ru](http://old-dos.ru/index.php?page=files&mode=files&do=show&id=101495)</sup>
-* ZX Spin
+* ZXSpin
 * ZX-Emul
 * ZX-JAM
 * ZX-Live
