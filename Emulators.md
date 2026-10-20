@@ -51,6 +51,7 @@
 * Spectramine
 * Spectre
 * SpectrEm
+* Spectron &nbsp;[:octocat:](https://github.com/oldbit-com/Spectron)
 * [Spectrum / VGASpec](http://formauri.es/personal/pgimeno/spec/spec.html)
 * Spectrum 48K Emulator
 * [Spectrum Emulator, The](https://web.archive.org/web/20100104141038/http://code.google.com/p/specem/)
