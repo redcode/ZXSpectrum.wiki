@@ -36,8 +36,6 @@ emaint sync --repo zxe
 emerge dev-util/emudev-zxspectrum-tests
 ```
 
-The package managers install the tests to `/opt/homebrew/share/emudev/ZX Spectrum/Software` on macOS and `/usr/share/emudev/ZX Spectrum/Software` on Linux.
-
 ## Master List
 
 | Emoji  |  Meaning |
