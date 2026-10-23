@@ -8,7 +8,7 @@ For CPU-specific or primarily CPU-oriented tests, see the [Z80 Wiki](https://git
 
 ## Download and installation
 
-The full collection can be downloaded directly or installed through a package manager. AI agents and anyone who wants to integrate the tests into CI pipelines, scripts, or build systems should consider the Linux and macOS packages. The package managers install the tests to `/opt/homebrew/share/emudev/ZX Spectrum/Software` on macOS and `/usr/share/emudev/ZX Spectrum/Software` on Linux.
+The full collection can be downloaded directly or installed through a package manager. AI agents and anyone who wants to integrate the tests into CI pipelines, scripts, or build systems should consider the macOS and Linux packages. The package managers install the tests to `/opt/homebrew/share/emudev/ZX Spectrum/Software` on macOS and `/usr/share/emudev/ZX Spectrum/Software` on Linux.
 
 ### :package: Direct download
 
