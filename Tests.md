@@ -12,8 +12,9 @@ The full collection can be downloaded directly or installed through a package ma
 
 ### :package: Direct download
 
-[**ZX Spectrum - Tests (2026-10-09).7z**](https://zxe.io/depot/download/ZX%20Spectrum%20-%20Tests%20(2026-10-09).7z) (21.1 MiB).  
-[**ZX Spectrum - Tests (2026-10-09).zip**](https://zxe.io/depot/download/ZX%20Spectrum%20-%20Tests%20(2026-10-09).zip) (32.4 MiB).
+[**ZX Spectrum - Tests (2026-10-09).7z**](https://zxe.io/depot/download/ZX%20Spectrum%20-%20Tests%20(2026-10-09).7z) (21.1 MiB)  
+[**ZX Spectrum - Tests (2026-10-09).zip**](https://zxe.io/depot/download/ZX%20Spectrum%20-%20Tests%20(2026-10-09).zip) (32.4 MiB)
+
 
 The latest version is always available at  
 [`https://zxe.io/depot/download/ZX%20Spectrum%20-%20Tests.7z`](https://zxe.io/depot/download/ZX%20Spectrum%20-%20Tests.7z)  
