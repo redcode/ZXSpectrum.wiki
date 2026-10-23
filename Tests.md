@@ -2,7 +2,7 @@
 
 This page indexes the ZX Spectrum test collection. The collection is the result of an ongoing effort to gather test programs from forums, Discord servers, websites, and other sources; some of those pages disappeared long ago, and their tests could only be recovered through the [Internet Archive](https://web.archive.org). It is, or at least aims to be, the largest more or less organised collection of ZX Spectrum tests on the Internet.
 
-The authors of these tests rarely paid much attention to the names or versions of their programs. We have therefore made our best effort to rename every file according to the [TOSEC Naming Convention](https://www.tosecdev.org/tosec-naming-convention), to determine each test's publication date, author, and the original website or URL where it was posted, and to preserve the original file modification dates. All of this is done for historical and preservation purposes.
+The authors of these tests rarely paid much attention to the names or versions of their programs. We have therefore made our best effort to rename every file according to the [TOSEC Naming Convention](https://www.tosecdev.org/tosec-naming-convention), to determine each test's publication date, author, and the original website or URL where it was posted, as well as to preserve the original file modification dates. All of this is done for historical and preservation purposes.
 
 For CPU-specific or primarily CPU-oriented tests, see the [Z80 Wiki](https://github.com/redcode/Z80/wiki/Tests).
 
