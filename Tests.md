@@ -1,7 +1,29 @@
 For CPU-specific or primarily CPU-oriented tests, visit the [Z80 Wiki](https://github.com/redcode/Z80/wiki/Tests). The full collection of ZX Spectrum tests can be downloaded from here:
 
+## Packages
+
 [<sub><sub><img src="https://zxe.io/software/ZXSpectrum/assets/images/zip-icon.svg" height="24"/></sub></sub> **ZX Spectrum - Tests (2026-10-09).7z**](https://zxe.io/depot/download/ZX%20Spectrum%20-%20Tests%20(2026-10-09).7z) (21.1 MiB).  
 [<sub><sub><img src="https://zxe.io/software/ZXSpectrum/assets/images/zip-icon.svg" height="24"/></sub></sub> **ZX Spectrum - Tests (2026-10-09).zip**](https://zxe.io/depot/download/ZX%20Spectrum%20-%20Tests%20(2026-10-09).zip) (32.4 MiB).
+
+### :beer: Homebrew
+```shell
+brew install redcode/zxe/emudev-zxspectrum-tests
+```
+### :penguin: Debian/Ubuntu
+```shell
+curl -L https://zxe.io/scripts/add-zxe-apt-repo.sh | sudo sh
+sudo apt update
+sudo apt install emudev-zxspectrum-tests
+```
+### :cow: Gentoo
+```shell
+eselect repository add zxe git https://github.com/redcode/zxe-gentoo-overlay.git
+emaint sync --repo zxe
+emerge dev-util/emudev-zxspectrum-tests
+```
+The tests will be installed in `/opt/homebrew/share/emudev/ZX Spectrum/Software` on macOS, and in `/usr/share/emudev/ZX Spectrum/Software` on Linux.
+
+## Master List
 
 | Emoji  |  Meaning |
 | ------ | ---------------- |
