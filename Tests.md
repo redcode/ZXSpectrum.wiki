@@ -6,12 +6,18 @@ The authors of these tests rarely paid much attention to the names or versions o
 
 For CPU-specific or primarily CPU-oriented tests, see the [Z80 Wiki](https://github.com/redcode/Z80/wiki/Tests).
 
-## Packages
+## Download and installation
 
-The full collection of ZX Spectrum tests can be downloaded from here:
+The full collection can be downloaded directly or installed through a package manager. AI agents and anyone who wants to integrate the tests into CI pipelines, scripts, or build systems should consider the Linux and macOS packages. The package managers install the tests to `/opt/homebrew/share/emudev/ZX Spectrum/Software` on macOS and `/usr/share/emudev/ZX Spectrum/Software` on Linux.
 
-[<sub><sub><img src="https://zxe.io/software/ZXSpectrum/assets/images/zip-icon.svg" height="24"/></sub></sub> **ZX Spectrum - Tests (2026-10-09).7z**](https://zxe.io/depot/download/ZX%20Spectrum%20-%20Tests%20(2026-10-09).7z) (21.1 MiB).  
-[<sub><sub><img src="https://zxe.io/software/ZXSpectrum/assets/images/zip-icon.svg" height="24"/></sub></sub> **ZX Spectrum - Tests (2026-10-09).zip**](https://zxe.io/depot/download/ZX%20Spectrum%20-%20Tests%20(2026-10-09).zip) (32.4 MiB).
+### :package: Direct download
+
+[**ZX Spectrum - Tests (2026-10-09).7z**](https://zxe.io/depot/download/ZX%20Spectrum%20-%20Tests%20(2026-10-09).7z) (21.1 MiB).  
+[**ZX Spectrum - Tests (2026-10-09).zip**](https://zxe.io/depot/download/ZX%20Spectrum%20-%20Tests%20(2026-10-09).zip) (32.4 MiB).
+
+The latest version is always available at  
+[`https://zxe.io/depot/download/ZX%20Spectrum%20-%20Tests.7z`](https://zxe.io/depot/download/ZX%20Spectrum%20-%20Tests.7z)  
+[`https://zxe.io/depot/download/ZX%20Spectrum%20-%20Tests.zip`](https://zxe.io/depot/download/ZX%20Spectrum%20-%20Tests.zip)
 
 ### :beer: Homebrew
 ```shell
@@ -29,7 +35,8 @@ eselect repository add zxe git https://github.com/redcode/zxe-gentoo-overlay.git
 emaint sync --repo zxe
 emerge dev-util/emudev-zxspectrum-tests
 ```
-The tests will be installed in `/opt/homebrew/share/emudev/ZX Spectrum/Software` on macOS, and in `/usr/share/emudev/ZX Spectrum/Software` on Linux.
+
+The package managers install the tests to `/opt/homebrew/share/emudev/ZX Spectrum/Software` on macOS and `/usr/share/emudev/ZX Spectrum/Software` on Linux.
 
 ## Master List
 
