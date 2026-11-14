@@ -39,6 +39,7 @@
 * sleepdart &nbsp;[:octocat:](https://github.com/wermipls/sleepdart)
 * [SoftSpectrum 48](https://softspectrum48.weebly.com)
 * SPEC
+* Spec &nbsp;[:octocat:](https://github.com/olatov/spec)
 * Spec 32
 * Spec256
 * specbolt &nbsp;[:octocat:](https://github.com/mattgodbolt/specbolt)
